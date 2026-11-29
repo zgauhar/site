@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A bloating chart over a cycle rising before the period, next to a bowel symptom card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7d9d4"/><stop offset="1" stop-color="#eaa99f"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="80" r="190" fill="#fff" opacity=".18"/><circle cx="90" cy="600" r="150" fill="#fff" opacity=".18"/>
+<rect x="90" y="90" width="600" height="450" rx="30" fill="#fff"/>
+<text x="130" y="150" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="32" fill="#9b3d52">Bloating through the cycle</text>
+<g stroke="#f4ece9" stroke-width="2"><path d="M130 220 H650"/><path d="M130 290 H650"/><path d="M130 360 H650"/><path d="M130 430 H650"/></g>
+<rect x="130" y="180" width="80" height="250" fill="#e9857d" opacity=".25"/><rect x="570" y="180" width="80" height="250" fill="#e9857d" opacity=".25"/>
+<path d="M130 250 L170 280 L210 360 L260 400 L320 410 L380 400 L430 380 L480 330 L530 270 L570 230 L610 210 L650 240" fill="none" stroke="#9b3d52" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="DM Sans,Arial,sans-serif" font-size="22" fill="#9b8a8c"><text x="130" y="470">Day 1</text><text x="390" y="470" text-anchor="middle">Day 14</text><text x="650" y="470" text-anchor="end">Day 28</text>
+<text x="130" y="510">Shaded: days around the period</text></g>
+<rect x="730" y="150" width="380" height="330" rx="30" fill="#fff"/>
+<text x="770" y="205" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#9b3d52">Today, day 27</text>
+<g font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#55604f">
+<text x="770" y="265">Bloating</text><text x="1070" y="265" text-anchor="end" fill="#172018" font-weight="700">7 / 10</text>
+<text x="770" y="315">Bowel pain</text><text x="1070" y="315" text-anchor="end" fill="#172018" font-weight="700">5 / 10</text>
+<text x="770" y="365">Bowels</text><text x="1070" y="365" text-anchor="end" fill="#172018">Constipated</text>
+<text x="770" y="415">Bleeding</text><text x="1070" y="415" text-anchor="end" fill="#172018">No</text>
+</g>
+</svg>
