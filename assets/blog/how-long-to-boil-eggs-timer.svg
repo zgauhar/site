@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Four halved boiled eggs from runny to hard yolk with times of 6, 7, 8 and 10 minutes">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf1d8"/><stop offset="1" stop-color="#f6cf84"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="560" r="200" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="100" font-size="48" fill="#172018">How long to boil eggs</text>
+<g transform="translate(180 320)"><ellipse rx="105" ry="135" fill="#fff" stroke="#e8dcc4" stroke-width="4"/><circle cy="15" r="62" fill="#f6a21a"/><circle cy="15" r="62" fill="#ffb92e" opacity=".9"/><path d="M-30 65 C-30 95 -5 100 0 80 C5 105 35 100 32 64 Z" fill="#ffb92e"/></g>
+<g transform="translate(460 320)"><ellipse rx="105" ry="135" fill="#fff" stroke="#e8dcc4" stroke-width="4"/><circle cy="15" r="62" fill="#f2b33d"/><circle cy="15" r="40" fill="#f59f12"/></g>
+<g transform="translate(740 320)"><ellipse rx="105" ry="135" fill="#fff" stroke="#e8dcc4" stroke-width="4"/><circle cy="15" r="62" fill="#f4c35a"/><circle cy="15" r="22" fill="#f2a92a"/></g>
+<g transform="translate(1020 320)"><ellipse rx="105" ry="135" fill="#fff" stroke="#e8dcc4" stroke-width="4"/><circle cy="15" r="62" fill="#f7d77a"/></g>
+<g font-size="40" fill="#236a63"><text x="180" y="520">6 min</text><text x="460" y="520">7 min</text><text x="740" y="520">8 min</text><text x="1020" y="520">10 min</text></g>
+<g font-size="26" fill="#55604f" font-family="DM Sans,Arial,sans-serif" font-weight="500"><text x="180" y="565">Runny</text><text x="460" y="565">Jammy</text><text x="740" y="565">Soft-set</text><text x="1020" y="565">Hard</text></g>
+</g></svg>

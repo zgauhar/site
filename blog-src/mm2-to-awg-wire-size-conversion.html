@@ -1,0 +1,62 @@
+<!--meta
+{"slug": "mm2-to-awg-wire-size-conversion", "title": "mm² to AWG: wire size conversion chart and why it is not a like-for-like swap", "description": "Convert metric wire sizes in mm² to AWG and back: 1.5 mm² is about 15 AWG, 2.5 mm² about 13 AWG. Full chart, formula, and why the current rating differs.", "category": "electrical", "date": "2026-11-30", "app": "cable-calc", "excerpt": "Metric cable is sold by cross-section in mm², American wire by gauge number. The sizes never line up exactly, so here is the chart, the formula and what to watch for.", "imageAlt": "Illustration of two cable cross-sections side by side labelled 2.5 mm² and 13 AWG with a conversion arrow between them", "keywords": ["mm2 to awg", "awg to mm2", "wire size conversion chart", "2.5 mm2 to awg", "1.5 mm2 awg equivalent", "awg vs mm2", "metric wire gauge"], "faq": [{"q": "What AWG is 2.5 mm²?", "a": "The nearest gauge by cross-section is 13 AWG (2.63 mm²). 13 AWG is rarely sold, so in practice the choice is 14 AWG (2.08 mm², smaller) or 12 AWG (3.31 mm², larger). If the cable has to carry the same current, go to the larger size and check it against the standard you work to."}, {"q": "What AWG is 1.5 mm²?", "a": "The nearest is 15 AWG (1.65 mm²). Between the common sizes it sits between 16 AWG (1.31 mm²) and 14 AWG (2.08 mm²)."}, {"q": "How do you convert AWG to mm²?", "a": "The diameter in millimetres is 0.127 × 92^((36 − n) / 39), where n is the gauge number (use 0 for 1/0, −1 for 2/0 and so on). The cross-section is π / 4 × diameter². For example, 12 AWG has a diameter of 2.05 mm and a cross-section of 3.31 mm²."}, {"q": "Can I use the AWG current rating for the metric cable?", "a": "No. Current ratings come from the standard and the installation method: the US NEC tables for AWG building wire and IEC 60364 or the national wiring rules for metric cable. Size the cable under the rules of the country where it is installed."}], "seoTitle": "mm² to AWG: Wire Size Conversion Chart"}
+-->
+<p class="lead"><strong>Metric wire sizes in mm² and American Wire Gauge (AWG) never match exactly: 1.5 mm² is closest to 15 AWG, 2.5 mm² to 13 AWG, 4 mm² to 11 AWG and 6 mm² to 9 AWG.</strong> Those odd gauges are rarely sold, so a real swap means going one size up or down. And a conversion only matches the copper area: the current a cable may carry depends on the wiring rules where it is installed, not on the size alone.</p>
+
+<h2>mm² to AWG chart</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Metric size</th><th>Nearest AWG</th><th>Area of that AWG</th><th>Common AWG sizes either side</th></tr></thead>
+<tbody>
+<tr><td>0.5 mm²</td><td>20 AWG</td><td>0.52 mm²</td><td>20 AWG</td></tr>
+<tr><td>0.75 mm²</td><td>18 AWG</td><td>0.82 mm²</td><td>18 AWG</td></tr>
+<tr><td>1 mm²</td><td>17 AWG</td><td>1.04 mm²</td><td>18 AWG (0.82) / 16 AWG (1.31)</td></tr>
+<tr><td>1.5 mm²</td><td>15 AWG</td><td>1.65 mm²</td><td>16 AWG (1.31) / 14 AWG (2.08)</td></tr>
+<tr><td>2.5 mm²</td><td>13 AWG</td><td>2.63 mm²</td><td>14 AWG (2.08) / 12 AWG (3.31)</td></tr>
+<tr><td>4 mm²</td><td>11 AWG</td><td>4.17 mm²</td><td>12 AWG (3.31) / 10 AWG (5.26)</td></tr>
+<tr><td>6 mm²</td><td>9 AWG</td><td>6.63 mm²</td><td>10 AWG (5.26) / 8 AWG (8.37)</td></tr>
+<tr><td>10 mm²</td><td>7 AWG</td><td>10.5 mm²</td><td>8 AWG (8.37) / 6 AWG (13.3)</td></tr>
+<tr><td>16 mm²</td><td>5 AWG</td><td>16.8 mm²</td><td>6 AWG (13.3) / 4 AWG (21.2)</td></tr>
+<tr><td>25 mm²</td><td>3 AWG</td><td>26.7 mm²</td><td>4 AWG (21.2) / 2 AWG (33.6)</td></tr>
+<tr><td>35 mm²</td><td>2 AWG</td><td>33.6 mm²</td><td>2 AWG (33.6) / 1 AWG (42.4)</td></tr>
+<tr><td>50 mm²</td><td>1/0 AWG</td><td>53.5 mm²</td><td>1/0 AWG</td></tr>
+<tr><td>70 mm²</td><td>2/0 AWG</td><td>67.4 mm²</td><td>2/0 (67.4) / 3/0 (85.0)</td></tr>
+<tr><td>95 mm²</td><td>3/0 AWG</td><td>85.0 mm²</td><td>3/0 (85.0) / 4/0 (107.2)</td></tr>
+<tr><td>120 mm²</td><td>4/0 AWG</td><td>107.2 mm²</td><td>4/0 (107.2) / 250 kcmil (126.7)</td></tr>
+</tbody></table></div>
+<p>Areas are worked out from the AWG formula below and rounded. Above 4/0, American cable is sized in kcmil (thousands of circular mils): 1 kcmil is about 0.507 mm².</p>
+
+<h2>AWG to mm² chart</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>AWG</th><th>Diameter</th><th>Area</th><th>Nearest metric size</th></tr></thead>
+<tbody>
+<tr><td>18</td><td>1.02 mm</td><td>0.82 mm²</td><td>0.75 mm²</td></tr>
+<tr><td>16</td><td>1.29 mm</td><td>1.31 mm²</td><td>1.5 mm²</td></tr>
+<tr><td>14</td><td>1.63 mm</td><td>2.08 mm²</td><td>2.5 mm² (1.5 mm² is smaller)</td></tr>
+<tr><td>12</td><td>2.05 mm</td><td>3.31 mm²</td><td>4 mm² (2.5 mm² is smaller)</td></tr>
+<tr><td>10</td><td>2.59 mm</td><td>5.26 mm²</td><td>6 mm² (4 mm² is smaller)</td></tr>
+<tr><td>8</td><td>3.26 mm</td><td>8.37 mm²</td><td>10 mm² (6 mm² is smaller)</td></tr>
+<tr><td>6</td><td>4.11 mm</td><td>13.3 mm²</td><td>16 mm² (10 mm² is smaller)</td></tr>
+<tr><td>4</td><td>5.19 mm</td><td>21.2 mm²</td><td>25 mm² (16 mm² is smaller)</td></tr>
+</tbody></table></div>
+<p>The diameter is that of a solid conductor. Stranded wire of the same gauge has the same copper area but a slightly larger overall diameter.</p>
+
+<h2>The formula</h2>
+<p>For a gauge number <em>n</em> (use 0 for 1/0, −1 for 2/0, −2 for 3/0 and −3 for 4/0):</p>
+<ul>
+<li>Diameter in mm = 0.127 × 92<sup>(36 − n) / 39</sup></li>
+<li>Area in mm² = π / 4 × diameter²</li>
+</ul>
+<p>Every 3 gauge numbers down roughly doubles the area, and every 6 doubles the diameter. Example: 12 AWG → 0.127 × 92<sup>24/39</sup> = 2.05 mm → 3.31 mm².</p>
+
+<h2>Why a converted size is not automatically safe</h2>
+<ul>
+<li><strong>Different rules, different ratings.</strong> AWG building wire is rated with the US NEC tables; metric cable with IEC 60364 or national rules such as BS 7671. The same copper area can be allowed a different current under each.</li>
+<li><strong>The installation method matters.</strong> Cable in insulation, in conduit or bunched with other circuits carries less. See <a href="circuit-breaker-size-for-cable.html">matching the breaker to the cable</a> for how the rating, the load and the breaker fit together.</li>
+<li><strong>Rounding down is the risky direction.</strong> Swapping 2.5 mm² for 14 AWG gives you 17% less copper. If you have to convert, go to the larger size, then check it properly.</li>
+<li><strong>Long runs need a voltage drop check</strong> whatever the size: see <a href="voltage-drop-cable-too-long.html">why a cable that carries the current can still be too long</a>.</li>
+<li><strong>Imported cable and appliances</strong> must still meet the rules where they are installed. A size that was fine in one country's instructions is not proof it is fine in yours.</li>
+</ul>
+<p>Electrical work is regulated in many countries. Ask a qualified electrician if you are not sure, and follow your local rules.</p>
+
+<h2>Size metric cable in seconds</h2>
+<p><a href="../cable-calc.html">Cable Calc</a> sizes cable in mm² to IEC 60364: current rating with temperature and grouping derating, breaker rating and voltage drop on one screen. It works offline, so you can use it on site. It is built for metric cable, not for the US NEC. In the browser, the free <a href="../cable-size-calculator.html">cable size calculator</a> and <a href="../voltage-drop-calculator.html">voltage drop calculator</a> do the same sums. More guides are in our <a href="electrical/">electrical and cables section</a>.</p>
