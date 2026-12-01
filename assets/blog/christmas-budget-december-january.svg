@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A Christmas budget split into gifts, food, travel and extras next to a protected January bills block">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f2ef"/><stop offset="1" stop-color="#a9d3cb"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="90" cy="590" r="160" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700">
+<text x="600" y="90" font-size="46" fill="#174a45" text-anchor="middle">Christmas budget</text>
+<rect x="90" y="140" width="640" height="400" rx="30" fill="#fff"/>
+<g font-size="28" fill="#172018">
+<text x="130" y="205">Gifts</text><rect x="330" y="182" width="250" height="30" rx="15" fill="#e0703a"/><text x="690" y="205" text-anchor="end">300</text>
+<text x="130" y="265">Food</text><rect x="330" y="242" width="125" height="30" rx="15" fill="#f2b33d"/><text x="690" y="265" text-anchor="end">150</text>
+<text x="130" y="325">Travel</text><rect x="330" y="302" width="42" height="30" rx="15" fill="#236a63"/><text x="690" y="325" text-anchor="end">50</text>
+<text x="130" y="385">Extras</text><rect x="330" y="362" width="34" height="30" rx="15" fill="#9bb8b1"/><text x="690" y="385" text-anchor="end">40</text>
+<text x="130" y="445">Buffer</text><rect x="330" y="422" width="50" height="30" rx="15" fill="#cfe3de"/><text x="690" y="445" text-anchor="end">60</text>
+</g>
+<text x="130" y="505" font-size="26" fill="#174a45">= 25 a day for 24 days</text>
+<rect x="780" y="190" width="330" height="300" rx="30" fill="#174a45"/>
+<g transform="translate(945 280)"><rect x="-38" y="-10" width="76" height="62" rx="10" fill="#f2b33d"/><path d="M-24 -10 V-30 A24 24 0 0 1 24 -30 V-10" fill="none" stroke="#f2b33d" stroke-width="10"/></g>
+<text x="945" y="400" font-size="32" fill="#fff" text-anchor="middle">January bills</text>
+<text x="945" y="445" font-size="24" fill="#cfe3de" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="500">set aside first</text>
+</g></svg>
