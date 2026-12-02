@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A duck egg on a 28-day timeline with candling on days 7, 14 and 21, cooling from day 10 and lockdown on day 25">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf1dc"/><stop offset="1" stop-color="#f2c98a"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="80" r="190" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="92" font-size="46" fill="#172018">Duck eggs: 28 days at 37.5 °C</text>
+<ellipse cx="190" cy="300" rx="95" ry="122" fill="#e7f0e4" stroke="#172018" stroke-width="5"/>
+<ellipse cx="160" cy="250" rx="22" ry="34" fill="#fff" opacity=".7"/>
+<rect x="330" y="300" width="780" height="20" rx="10" fill="#172018"/>
+<rect x="330" y="300" width="290" height="20" rx="10" fill="#f6d28b"/>
+<rect x="608" y="300" width="417" height="20" fill="#8ec5d6"/>
+<rect x="1025" y="300" width="85" height="20" rx="10" fill="#b04a1c"/>
+<g fill="#e08a2c" stroke="#172018" stroke-width="4"><circle cx="525" cy="310" r="16"/><circle cx="720" cy="310" r="16"/><circle cx="915" cy="310" r="16"/></g>
+<g font-size="26" fill="#172018"><text x="330" y="380">Day 0</text><text x="525" y="380">7</text><text x="720" y="380">14</text><text x="915" y="380">21</text><text x="1025" y="380">25</text><text x="1110" y="380">28</text></g>
+<g font-size="26" fill="#55604f" font-family="DM Sans,Arial,sans-serif" font-weight="500">
+<text x="720" y="250">Candle ● · cool &amp; mist from day 10</text>
+</g>
+<rect x="330" y="440" width="380" height="110" rx="22" fill="#fff"/><text x="520" y="485" font-size="26" fill="#172018">Humidity 50–55%</text><text x="520" y="525" font-size="22" fill="#55604f" font-family="DM Sans,Arial,sans-serif" font-weight="500">until lockdown</text>
+<rect x="740" y="440" width="370" height="110" rx="22" fill="#b04a1c"/><text x="925" y="485" font-size="26" fill="#fff">Lockdown day 25</text><text x="925" y="525" font-size="22" fill="#fbf1dc" font-family="DM Sans,Arial,sans-serif" font-weight="500">65–75% · Muscovy: 32 / 35</text>
+<text x="190" y="490" font-size="28" fill="#172018">Duck egg</text>
+</g></svg>

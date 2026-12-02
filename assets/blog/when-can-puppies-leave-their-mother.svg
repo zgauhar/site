@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A puppy timeline from birth to 12 weeks with weaning from 3 to 4 weeks and go-home day at 8 weeks">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f2ee"/><stop offset="1" stop-color="#a9cfc6"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="90" cy="590" r="160" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="92" font-size="46" fill="#172018">When puppies go home</text>
+<rect x="100" y="330" width="1000" height="22" rx="11" fill="#172018"/>
+<rect x="350" y="320" width="83" height="42" rx="21" fill="#f6d28b" stroke="#172018" stroke-width="5"/>
+<rect x="767" y="316" width="333" height="50" rx="25" fill="#236a63" stroke="#172018" stroke-width="5"/>
+<g font-size="26" fill="#172018"><text x="100" y="410">Birth</text><text x="350" y="410">3 wk</text><text x="600" y="410">6 wk</text><text x="767" y="410">8 wk</text><text x="1100" y="410">12 wk</text></g>
+<rect x="250" y="175" width="280" height="90" rx="22" fill="#fff"/><text x="390" y="217" font-size="28" fill="#172018">Weaning</text><text x="390" y="250" font-size="22" fill="#55604f" font-family="DM Sans,Arial,sans-serif" font-weight="500">starts 3–4 wk</text><path d="M390 265 V318" stroke="#172018" stroke-width="5"/>
+<rect x="760" y="175" width="350" height="90" rx="22" fill="#fff"/><text x="935" y="217" font-size="28" fill="#236a63">Go home</text><text x="935" y="250" font-size="22" fill="#55604f" font-family="DM Sans,Arial,sans-serif" font-weight="500">8 wk+ · toy breeds 10–12</text><path d="M935 265 V314" stroke="#172018" stroke-width="5"/>
+<g transform="translate(560 505)" stroke="#172018" stroke-width="5"><ellipse cx="0" cy="20" rx="72" ry="40" fill="#fff"/><path d="M-70 8 q-34 -12 -30 -44" fill="none"/><ellipse cx="-30" cy="58" rx="12" ry="9" fill="#fff"/><ellipse cx="40" cy="58" rx="12" ry="9" fill="#fff"/><circle cx="72" cy="-18" r="40" fill="#fff"/><ellipse cx="108" cy="-6" rx="22" ry="16" fill="#fff"/><circle cx="126" cy="-10" r="7" fill="#172018" stroke="none"/><path d="M42 -48 q-26 6 -22 52 q14 6 24 -10 z" fill="#e9b26a"/><path d="M94 -50 q18 10 12 40" fill="none" stroke-width="4"/><circle cx="84" cy="-24" r="5" fill="#172018" stroke="none"/></g>
+</g></svg>
