@@ -115,7 +115,7 @@ if (appsSection) {
       url: SITE + link,
       image: SITE + icon,
       applicationCategory: CATEGORY[name] || "UtilitiesApplication",
-      operatingSystem: name === "Hatch Day" ? "Android, iOS" : "Android",
+      operatingSystem: ["Hatch Day", "Relisto", "Endly"].includes(name) ? "Android, iOS" : "Android",
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       publisher: { "@id": SITE + "#org" }
     });

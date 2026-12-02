@@ -23,8 +23,8 @@ const APPS = {
     cta: "See what you can spend today", text: "Add income and bills once and Daily Budget shows a daily allowance, carries unspent money forward and explains every step. No bank login, no ads. Free on Android." },
   "hatch-day": { name: "Hatch Day", page: "hatch-day.html", icon: "assets/hatch/icon-192.png", id: "com.mintwave.hatchday", ios: "https://apps.apple.com/app/id6823774178",
     cta: "Track every hatch from set to lockdown", text: "Hatch countdown for 11 species, daily temperature and humidity targets, and turning, candling and lockdown reminders. Free on Android and iPhone, works offline." },
-  endly: { name: "Endly", page: "endly.html", icon: "assets/endly/icon-192.png", id: "com.mintwave.endly",
-    cta: "A private endometriosis symptom diary", text: "Endly is on Google Play: log pain in 10 seconds, see your patterns and bring a clear report to your doctor. No ads, no analytics." },
+  endly: { name: "Endly", page: "endly.html", icon: "assets/endly/icon-192.png", id: "com.mintwave.endly", ios: "https://apps.apple.com/app/id6826784591",
+    cta: "A private endometriosis symptom diary", text: "Endly is on Google Play and the App Store: log pain in 10 seconds, see your patterns and bring a clear report to your doctor. No ads, no analytics." },
   multitimer: { name: "MultiTimer", page: "multitimer.html", icon: "assets/multitimer/icon-192.png", id: "com.mintwave.multitimer",
     cta: "Run several timers at once", text: "Countdowns, stopwatches and Pomodoro timers side by side, with exact alarms that ring even when the phone is asleep. Free on Android, no ads, no account." },
   "days-until": { name: "Days Until", page: "days-until.html", icon: "assets/days-until/icon-192.png", id: "com.mintwave.daysuntil",
@@ -170,7 +170,7 @@ ${ps.length ? `<div class="post-list">\n${ps.map(p => card(p, "../../")).join("\
 
 // Posts
 const words = html => html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
-const appLd = a => ({ "@type": "SoftwareApplication", name: a.name, url: SITE + a.page, applicationCategory: "UtilitiesApplication", operatingSystem: "Android" });
+const appLd = a => ({ "@type": "SoftwareApplication", name: a.name, url: SITE + a.page, applicationCategory: "UtilitiesApplication", operatingSystem: a.ios ? "Android, iOS" : "Android" });
 posts.forEach((p, idx) => {
   const c = catBy[p.category], a = APPS[p.app];
   const url = `blog/${p.slug}.html`;
