@@ -1,0 +1,46 @@
+<!--meta
+{"slug": "cable-size-garden-room-shed-supply", "title": "What size cable to a garden room or shed? Sizing a long outdoor supply", "description": "Cable size for a garden room, shed or garage supply on 16, 20, 32 or 40 A: a chart by run length, the voltage drop maths, and what changes for buried cable.", "category": "electrical", "date": "2026-12-04", "app": "cable-calc", "excerpt": "A garden room 30 m from the house rarely runs out of current capacity first. It runs out of voltage. Here is how to size the supply cable for the distance, with a chart for 16 to 40 A.", "imageAlt": "Illustration of a house and a garden room joined by an underground armoured cable, labelled 30 m, 32 A and 10 mm²", "keywords": ["cable size for garden room", "shed supply cable size", "SWA cable size for outbuilding", "cable size for garage supply", "32 A supply to garden office", "outbuilding sub-main cable size", "voltage drop long cable run"], "faq": [{"q": "What size cable do I need for a garden room 30 m away?", "a": "For a 32 A supply 30 m away, 6 mm² copper keeps the voltage drop to about 3.1 %, and 10 mm² brings it to about 1.9 %. Most designers choose 10 mm² so the drop in the rest of the installation still fits under the limit. A 20 A supply over the same distance needs 4 mm²."}, {"q": "Is 6 mm² SWA enough for a 32 A garden room supply?", "a": "It carries 32 A easily, so on runs up to about 28 m, 6 mm² keeps the drop under 3 %. Beyond that the voltage drop on 6 mm² passes 3 %, and at 50 m it passes 5 %, so a longer run needs 10 mm² or 16 mm²."}, {"q": "What is the maximum voltage drop for a supply to an outbuilding?", "a": "IEC 60364-5-52 Annex G (and BS 7671 Appendix 4) recommends at most 3 % for lighting and 5 % for other uses, measured from the origin of the installation to the furthest point. The supply cable to the outbuilding shares that allowance with the circuits inside it, so it should use only part of it."}, {"q": "Do I need an electrician to run power to a shed?", "a": "In most countries, yes. In England and Wales a new circuit, including one to an outbuilding, is notifiable building work under Part P. The earthing arrangement, RCD protection and burial depth also need a qualified electrician's decision on site."}], "seoTitle": "Cable Size to a Garden Room or Shed: Long-Run Chart"}
+-->
+<p class="lead"><strong>For a supply to a garden room, shed or garage, the cable size is usually set by voltage drop, not current. As a rule of thumb for a 230 V single-phase supply: 20 A needs 2.5 mm² up to about 19 m and 4 mm² up to about 30 m; 32 A needs 6 mm² up to about 28 m and 10 mm² up to about 48 m; beyond that, go to 16 mm².</strong> These sizes keep the drop in the supply cable to about 3 %, leaving room for the circuits inside the outbuilding. The chart below gives sizes for 16, 20, 32 and 40 A at 10 to 60 m.</p>
+
+<h2>Why long runs need a bigger cable</h2>
+<p>A cable has two limits. It must carry the current without getting too hot (its current-carrying capacity), and it must not lose too much voltage along the way (voltage drop). On a run inside the house the first limit usually decides. On a 30 or 50 m run down the garden, the second one does: a 6 mm² cable carries 32 A with plenty to spare, but over 50 m it loses more than 5 % of the voltage.</p>
+<p>The voltage drop recommendations in IEC 60364-5-52 Annex G (repeated in BS 7671 Appendix 4) are <strong>3 % for lighting and 5 % for other uses</strong>, measured from the origin of the installation, usually the meter, to the furthest point. The supply cable to the outbuilding is only one part of that path. The circuits inside the garden room add their own drop, so the supply cable should not use the whole 5 %. Many designers aim for about 3 % or less in the supply cable. <a href="voltage-drop-cable-too-long.html">Why a cable that carries the current can still be too long</a> explains the effect in more detail.</p>
+
+<h2>Cable size chart for an outbuilding supply</h2>
+<p>Copper conductors, 230 V single-phase, voltage drop in the supply cable at the full breaker current kept to 3 % or less, with the cable clipped or in air for the current check. Use the breaker rating as the design current, because the supply has to carry whatever the outbuilding draws up to that point.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Breaker</th><th>10 m</th><th>20 m</th><th>30 m</th><th>40 m</th><th>50 m</th><th>60 m</th></tr></thead>
+<tbody>
+<tr><td>16 A</td><td>2.5 mm²</td><td>2.5 mm²</td><td>4 mm²</td><td>6 mm²</td><td>6 mm²</td><td>10 mm²</td></tr>
+<tr><td>20 A</td><td>2.5 mm²</td><td>4 mm²</td><td>4 mm²</td><td>6 mm²</td><td>10 mm²</td><td>10 mm²</td></tr>
+<tr><td>32 A</td><td>4 mm²</td><td>6 mm²</td><td>10 mm²</td><td>10 mm²</td><td>16 mm²</td><td>16 mm²</td></tr>
+<tr><td>40 A</td><td>6 mm²</td><td>6 mm²</td><td>10 mm²</td><td>16 mm²</td><td>16 mm²</td><td>16 mm²</td></tr>
+</tbody></table></div>
+<p>This chart covers voltage drop only. Buried cable, grouping with other cables, thermal insulation and hot ambient temperatures all lower the current a cable can carry, so the current check still has to be done for the actual route. If you accept up to 5 % in the supply cable instead of 3 %, some sizes drop one step, but there is then very little room left for the circuits inside the outbuilding.</p>
+
+<h2>Worked example: a 32 A garden office 30 m away</h2>
+<p>A garden office with a heater, a kettle and a computer, fed from a 32 A breaker in the house, 30 m of cable away.</p>
+<ol>
+<li><strong>Current check.</strong> 4 mm² copper carries 36 A clipped direct (PVC, reference method C), so even 4 mm² passes this step.</li>
+<li><strong>Voltage drop on 6 mm².</strong> ΔU = 2 × 0.0225 Ω·mm²/m × 30 m ÷ 6 mm² × 32 A ≈ 7.2 V, which is 3.1 % of 230 V. That is already more than the 3 % target, before the garden office's own circuits.</li>
+<li><strong>Voltage drop on 10 mm².</strong> The same sum gives about 4.3 V, or 1.9 %. That leaves 3 % for the sockets and lights inside, within the 5 % total.</li>
+<li><strong>Result:</strong> 10 mm² copper on a 32 A breaker.</li>
+</ol>
+<p>The 0.0225 Ω·mm²/m is the resistivity of copper at its operating temperature, the value Annex G uses. The 2 is for the two conductors of a single-phase circuit: the current goes out and comes back.</p>
+
+<h2>Buried cable and armoured cable</h2>
+<p>Most supplies to outbuildings run underground in steel wire armoured (SWA) cable, or in ducting. A few things change for buried cable:</p>
+<ul>
+<li><strong>Current-carrying capacity.</strong> Cable buried directly in the ground or in ducts uses reference methods D1 and D2, with their own tables and correction factors for soil thermal resistivity and depth. Long runs are still usually limited by voltage drop, but check the buried rating as well.</li>
+<li><strong>Burial depth and marking.</strong> Local rules set the depth and require warning tape above the cable. In UK gardens around 600 mm is common practice; check what applies where you live.</li>
+<li><strong>Earthing.</strong> Whether the armour can serve as the protective conductor, whether a separate earth core is needed, and whether the outbuilding stays on the house's earthing system or gets its own earth electrode (TT) depends on the supply type and the building. This is a decision for the electrician on site.</li>
+<li><strong>RCD protection.</strong> Sockets, and in many countries cables buried without earthed armour or mechanical protection, need 30 mA RCD protection.</li>
+</ul>
+
+<h2>Three-phase and bigger loads</h2>
+<p>A workshop with a welder, a sauna or a heat pump in an outbuilding can need more than 40 A. On three-phase, the drop per phase is about half the single-phase figure for the same current, so the same cable reaches roughly twice as far. For sizing a specific load, see the free <a href="../cable-size-calculator.html">cable size calculator</a>, the <a href="../heat-pump-cable-size.html">heat pump cable size</a> and <a href="../sauna-heater-cable-size.html">sauna heater cable size</a> pages, and <a href="circuit-breaker-size-for-cable.html">how to match the breaker to the cable</a>.</p>
+
+<h2>Check your own run with Cable Calc</h2>
+<p><a href="../cable-calc.html">Cable Calc</a> works out the cable size from the current or power, the length and the installation method, using the IEC 60364-5-52 tables, and shows the voltage drop in volts and percent for each size. You can also check an existing cable with the free <a href="../voltage-drop-calculator.html">voltage drop calculator</a>. Cable Calc covers cables in air and in walls (methods A1 to E), not buried cable, so for an underground run use it for the voltage drop and have the buried rating checked separately. More guides are in <a href="electrical/">electrical and cables</a>.</p>
+<p>This article is general information. Electrical work on a fixed installation must be designed, installed and tested by a qualified electrician under your local wiring rules.</p>
