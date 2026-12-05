@@ -1707,6 +1707,28 @@ a {
   }
 }
 
+/* Hero: Google Play and App Store side by side. The Play PNG has built-in padding, so the
+   App Store SVG is sized to the Play badge's visible height. */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.app-store-button img {
+  display: block;
+  width: auto;
+  height: 44px;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .app-store-button img {
+    height: 21px;
+  }
+}
+
 
 /* =========================================================
    OUR APPS (home page)

@@ -73,18 +73,34 @@
     ${esc(s.subtitle)}
   </p>
 
-  <a
-    class="google-play-button"
-    href="https://play.google.com/store/apps/developer?id=MintWave+Studio"
-    aria-label="Get it on Google Play"
-  >
-    <img
-      src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-      alt="Get it on Google Play"
-      loading="eager"
-      decoding="async"
+  <div class="store-badges">
+    <a
+      class="google-play-button"
+      href="https://play.google.com/store/apps/developer?id=MintWave+Studio"
+      aria-label="Get it on Google Play"
     >
-  </a>
+      <img
+        src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+        alt="Get it on Google Play"
+        loading="eager"
+        decoding="async"
+      >
+    </a>
+    <a
+      class="app-store-button"
+      href="https://apps.apple.com/developer/id6823774180"
+      aria-label="Download on the App Store"
+    >
+      <img
+        src="assets/badges/app-store-black.svg"
+        alt="Download on the App Store"
+        width="120"
+        height="40"
+        loading="eager"
+        decoding="async"
+      >
+    </a>
+  </div>
 
 </div>
           <!--
