@@ -6,6 +6,17 @@
 <title>Days Until Calculator: How Many Days Until a Date?</title>
 <meta name="description" content="Free days until calculator: count the days, weeks, working days and hours until any date, such as Christmas, New Year, a passport expiry or a deadline.">
 <link rel="canonical" href="https://www.mintwavestudio.com/days-until-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.mintwavestudio.com/days-until-calculator.html">
+<link rel="alternate" hreflang="de" href="https://www.mintwavestudio.com/de/tage-bis-rechner.html">
+<link rel="alternate" hreflang="es" href="https://www.mintwavestudio.com/es/calculadora-dias-hasta.html">
+<link rel="alternate" hreflang="fi" href="https://www.mintwavestudio.com/fi/paivia-jaljella-laskuri.html">
+<link rel="alternate" hreflang="fr" href="https://www.mintwavestudio.com/fr/calcul-jours-restants.html">
+<link rel="alternate" hreflang="it" href="https://www.mintwavestudio.com/it/calcolo-giorni-mancanti.html">
+<link rel="alternate" hreflang="nl" href="https://www.mintwavestudio.com/nl/dagen-tot-berekenen.html">
+<link rel="alternate" hreflang="pl" href="https://www.mintwavestudio.com/pl/kalkulator-ile-dni-do.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.mintwavestudio.com/pt/calculadora-dias-ate.html">
+<link rel="alternate" hreflang="tr" href="https://www.mintwavestudio.com/tr/kac-gun-kaldi-hesaplama.html">
+<link rel="alternate" hreflang="x-default" href="https://www.mintwavestudio.com/days-until-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MintWave Studio">
 <meta property="og:title" content="Days Until Calculator: How Many Days Until a Date?">
@@ -19,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261109c">
 <link rel="stylesheet" href="pages.css?v=20261109d">
-<script src="site-chrome.js?v=20261109c" defer></script>
+<script src="site-chrome.js?v=20261205c" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Days until calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","url":"https://www.mintwavestudio.com/days-until-calculator.html","publisher":{"@type":"Organization","name":"MintWave Studio","url":"https://www.mintwavestudio.com/"},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mintwavestudio.com/"},{"@type":"ListItem","position":2,"name":"Apps","item":"https://www.mintwavestudio.com/apps.html"},{"@type":"ListItem","position":3,"name":"Days Until","item":"https://www.mintwavestudio.com/days-until.html"},{"@type":"ListItem","position":4,"name":"Days until calculator","item":"https://www.mintwavestudio.com/days-until-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are the days counted?","acceptedAnswer":{"@type":"Answer","text":"The result is the number of calendar days from the start date to the target date, not counting the start day. Tomorrow is 1 day away."}},{"@type":"Question","name":"What are working days?","acceptedAnswer":{"@type":"Answer","text":"Monday to Friday between the two dates, counting the target date but not the start date. Public holidays aren't removed because they differ by country."}},{"@type":"Question","name":"Can I get reminded before a date?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Days Until app counts down to expiry and renewal dates (food, medicine, passports, licences) and reminds you 30 days, 1 week and 1 day before."}}]}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.mintwavestudio.com/days-until-calculator.html#webpage","url":"https://www.mintwavestudio.com/days-until-calculator.html","dateModified":"2026-10-26","inLanguage":"en","isPartOf":{"@id":"https://www.mintwavestudio.com/#org"}}</script>
 </head>
@@ -77,10 +88,14 @@
 <p>Yes. The <a href="days-until.html">Days Until app</a> counts down to expiry and renewal dates (food, medicine, passports, licences) and reminds you 30 days, 1 week and 1 day before.</p>
 <p class="note updated">Last updated: <time datetime="2026-10-26">October 26, 2026</time></p>
 </main>
+<script type="application/json" id="du-i18n">{"locale": "", "day": "{n} day", "days": "{n} days", "future": "{date}.", "today": "That's today: {date}.", "past": "{date} was {n} days ago.", "weeks": "{w} w {d} d"}</script>
 <script>
 (() => {
   const f = document.getElementById("du");
   const $ = id => document.getElementById(id);
+  const T = JSON.parse(document.getElementById("du-i18n").textContent);
+  const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
+  const nf = n => n.toLocaleString(T.locale || undefined);
   const iso = d => new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())).toISOString().slice(0, 10);
   const utc = s => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
   const today = new Date();
@@ -104,12 +119,12 @@
       if (wd !== 0 && wd !== 6) work++;
     }
     const target = new Date(utc(b));
-    const label = target.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-    $("du-days").textContent = abs.toLocaleString() + (abs === 1 ? " day" : " days");
-    $("du-sub").textContent = days > 0 ? label + "." : days === 0 ? "That's today: " + label + "." : label + " was " + abs.toLocaleString() + " days ago.";
-    $("du-weeks").textContent = Math.floor(abs / 7) + " w " + (abs % 7) + " d";
-    $("du-work").textContent = work.toLocaleString();
-    $("du-hours").textContent = (abs * 24).toLocaleString();
+    const label = target.toLocaleDateString(T.locale || undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+    $("du-days").textContent = fill(abs === 1 ? T.day : T.days, { n: nf(abs) });
+    $("du-sub").textContent = fill(days > 0 ? T.future : days === 0 ? T.today : T.past, { date: label, n: nf(abs) });
+    $("du-weeks").textContent = fill(T.weeks, { w: Math.floor(abs / 7), d: abs % 7 });
+    $("du-work").textContent = nf(work);
+    $("du-hours").textContent = nf(abs * 24);
   }
   f.elements.quick.addEventListener("change", () => {
     const q = QUICK[f.elements.quick.value];

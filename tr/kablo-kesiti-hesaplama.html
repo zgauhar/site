@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kablo kesiti hesaplama (IEC 60364): mm², düzeltme faktörleri &amp; sigorta</title>
+<meta name="description" content="IEC 60364-5-52'ye göre bakır kablolar için ücretsiz kablo kesiti hesaplayıcı: düzeltme faktörleri, sigorta değeri ve gerilim düşümü. Tek faz, üç faz ve DC için mm² cinsinden kesit.">
+<link rel="canonical" href="https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html">
+<link rel="alternate" hreflang="en" href="https://www.mintwavestudio.com/cable-size-calculator.html">
+<link rel="alternate" hreflang="de" href="https://www.mintwavestudio.com/de/kabelquerschnitt-rechner.html">
+<link rel="alternate" hreflang="es" href="https://www.mintwavestudio.com/es/calculadora-seccion-cable.html">
+<link rel="alternate" hreflang="fr" href="https://www.mintwavestudio.com/fr/calcul-section-cable.html">
+<link rel="alternate" hreflang="it" href="https://www.mintwavestudio.com/it/calcolo-sezione-cavo.html">
+<link rel="alternate" hreflang="nl" href="https://www.mintwavestudio.com/nl/kabeldikte-berekenen.html">
+<link rel="alternate" hreflang="pl" href="https://www.mintwavestudio.com/pl/kalkulator-przekroju-przewodu.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.mintwavestudio.com/pt/calculadora-bitola-de-cabo.html">
+<link rel="alternate" hreflang="tr" href="https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html">
+<link rel="alternate" hreflang="x-default" href="https://www.mintwavestudio.com/cable-size-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MintWave Studio">
+<meta property="og:title" content="Kablo kesiti hesaplama (IEC 60364): mm², düzeltme faktörleri &amp; sigorta">
+<meta property="og:description" content="IEC 60364-5-52'ye göre bakır kablolar için ücretsiz kablo kesiti hesaplayıcı: düzeltme faktörleri, sigorta değeri ve gerilim düşümü. Tek faz, üç faz ve DC için mm² cinsinden kesit.">
+<meta property="og:url" content="https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html">
+<meta property="og:image" content="https://www.mintwavestudio.com/assets/cable-calc/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/cable-calc/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261109c">
+<link rel="stylesheet" href="../pages.css?v=20261109d">
+<script src="../site-chrome.js?v=20261205c" defer></script>
+<script src="../assets/cable-calc/calc.js?v=20261021a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Kablo kesiti hesaplama (IEC 60364)", "inLanguage": "tr", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "url": "https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "MintWave Studio", "url": "https://www.mintwavestudio.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://www.mintwavestudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Uygulamalar", "item": "https://www.mintwavestudio.com/apps.html"}, {"@type": "ListItem", "position": 3, "name": "Cable Calc", "item": "https://www.mintwavestudio.com/cable-calc.html"}, {"@type": "ListItem", "position": 4, "name": "Kablo kesiti hesaplama", "item": "https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Düzeltme (derating) ne demek?", "acceptedAnswer": {"@type": "Answer", "text": "Tablo değeri 30 °C hava ve tek bir devre varsayar. Daha sıcak hava veya bir arada gruplanmış birçok yüklü devre kablonun ısı atmasını engeller; bu yüzden kapasite 1'den küçük düzeltme faktörleriyle çarpılır ve daha büyük kesit gerekebilir."}}, {"@type": "Question", "name": "Sigorta neden yükümden büyük?", "acceptedAnswer": {"@type": "Answer", "text": "Sigortalar standart değerlerde gelir; 14 A'lik bir yük 16 A sigorta alır. Kablo daha sonra yalnız yükü değil sigorta değerini taşıyacak şekilde seçilir, böylece sigorta onu aşırı yüke karşı korur (Ib ≤ In ≤ Iz)."}}, {"@type": "Question", "name": "Hesaplayıcı hangi standardı kullanıyor?", "acceptedAnswer": {"@type": "Answer", "text": "IEC 60364-5-52: akım taşıma kapasitesi için Ek B, gerilim düşümü için Ek G; 1,5 ile 120 mm² arası bakır iletkenler için. ABD NEC'i veya AWG kesitleri için yapılmamıştır."}}, {"@type": "Question", "name": "Sonuca kontrol etmeden güvenebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. IEC 60364'e dayalı yol göstericidir. Her zaman standardı, kablo üreticisinin verilerini ve ulusal yönetmeliğini kontrol et. Tasarımın sorumluluğu tesisatçıdadır."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html#webpage", "url": "https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html", "dateModified": "2026-10-26", "inLanguage": "tr", "isPartOf": {"@id": "https://www.mintwavestudio.com/#org"}}</script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="page narrow">
+<nav class="breadcrumb" aria-label="Sayfa yolu"><a href="../">Ana sayfa</a> › <a href="../apps.html">Uygulamalar</a> › <a href="../cable-calc.html">Cable Calc</a> › Kablo kesiti hesaplama</nav>
+<h1>Kablo kesiti hesaplama (IEC 60364)</h1>
+<p class="lead">Yükü, uzunluğu ve döşeme şeklini gir. Hesaplayıcı sigortayı seçer, sıcaklık ve gruplama faktörlerini uygular, gerilim düşümünü kontrol eder ve gereken bakır kablo kesitini mm² olarak gösterir. <a href="../cable-calc.html">Cable Calc uygulamasıyla</a> aynı yöntemi kullanır.</p>
+<form class="calc" data-calc="size" novalidate>
+  <div class="calc-mode" role="radiogroup" aria-label="Besleme sistemi">
+    <label><input type="radio" name="sys" value="1" checked><span>Tek faz</span></label>
+    <label><input type="radio" name="sys" value="3"><span>Üç faz</span></label>
+    <label><input type="radio" name="sys" value="dc"><span>DC</span></label>
+  </div>
+  <div class="calc-fields">
+    <label class="field">Yük<input type="number" name="load" value="20" min="0" step="any" inputmode="decimal"></label>
+    <label class="field">Yük birimi<select name="unit"><option value="a" selected>Amper (A)</option><option value="kw">Kilovat (kW)</option></select></label>
+    <label class="field">Gerilim (V)<input type="number" name="u" value="230" min="1" step="any" inputmode="decimal"></label>
+    <label class="field">Güç faktörü cos φ<input type="number" name="pf" value="1" min="0" max="1" step="0.01" inputmode="decimal"></label>
+    <label class="field">Kablo uzunluğu (m)<input type="number" name="l" value="15" min="0" step="any" inputmode="decimal"></label>
+    <label class="field">Yalıtım<select name="ins"><option value="pvc" selected>PVC (70 °C)</option><option value="xlpe">XLPE / EPR (90 °C)</option></select></label>
+    <label class="field">Döşeme şekli<select name="method"><option value="A1">A1: yalıtımlı duvarda boru içinde tek damarlı iletkenler</option><option value="A2">A2: yalıtımlı duvarda boru içinde çok damarlı kablo</option><option value="B1">B1: duvar üstünde boru içinde tek damarlı iletkenler</option><option value="B2">B2: duvar üstünde boru içinde çok damarlı kablo</option><option value="C" selected>C: doğrudan duvara sabitlenmiş kablo</option><option value="E">E: açık havada veya delikli kablo tavasında çok damarlı kablo</option></select></label>
+    <label class="field">Ortam sıcaklığı (°C)<input type="number" name="amb" value="30" step="any" inputmode="decimal"></label>
+    <label class="field">Gruplanmış devre sayısı<input type="number" name="grp" value="1" min="1" max="20" step="1" inputmode="numeric"></label>
+    <label class="field">Gerilim düşümü sınırı (%)<input type="number" name="lim" value="3" min="0.1" step="any" inputmode="decimal"></label>
+  </div>
+  <div class="calc-result" aria-live="polite">
+    <div class="result-hero"><span class="label">Kablo kesiti (bakır)</span><span class="date" data-out="size">–</span></div>
+    <p class="result-sub" data-out="sub"></p>
+    <div class="targets">
+      <div class="target"><div class="k">Sigorta anma akımı In</div><div class="v" data-out="breaker">–</div></div>
+      <div class="target"><div class="k">Düzeltme sonrası akım taşıma kapasitesi Iz</div><div class="v" data-out="iz">–</div></div>
+      <div class="target"><div class="k">Gerilim düşümü</div><div class="v" data-out="drop">–</div></div>
+      <div class="target"><div class="k">Belirleyen</div><div class="v" data-out="rule">–</div></div>
+    </div>
+  </div>
+</form>
+<script type="application/json" id="calc-i18n">{"invalid": "Her alana pozitif bir sayı gir.", "errTemp": "Bu yalıtım bu ortam sıcaklığında kullanılamaz.", "errGroup": "Gruplama tablosu 20 devrede biter.", "errLarge": "120 mm² veya 250 A sigortanın üstü: paralel kablolar veya ayrıntılı bir tasarım kullan.", "sub": "Yük akımı Ib = {ib} A · sıcaklık faktörü {kt} · gruplama faktörü {kg}", "ruleDrop": "Gerilim düşümü (yalnız akım: {cap})", "ruleCap": "Akım taşıma kapasitesi", "pct": "%{n}"}</script>
+<p class="note">Bakır iletkenler, 30 °C'de IEC 60364-5-52 Ek B akım taşıma kapasiteleri, Tablo B.52.14'ten sıcaklık faktörleri (bir sonraki 5 °C basamağına yuvarlanır) ve Tablo B.52.17'den gruplanmış devreler için gruplama faktörleri. Sigorta, yük akımına eşit veya büyük en küçük standart değerdir ve kablo, düzeltmeden sonra en az bu değeri taşımalıdır (Ib ≤ In ≤ Iz). Kapsam dışı: toprağa gömülü kablolar (D yöntemi), alüminyum, arıza döngüsü açma süreleri ve kısa devre kontrolleri. Yalnızca yol göstericidir: standardı, kablo üreticisinin verilerini ve ulusal yönetmeliğini (Türkiye'de Elektrik İç Tesisleri Yönetmeliği) kontrol et. Tasarımın sorumluluğu tesisatçıdadır.</p>
+<aside class="app-cta">
+  <img class="app-icon" src="../assets/cable-calc/icon-192.png" alt="Cable Calc uygulama simgesi" width="72" height="72">
+  <div>
+    <h2>Şantiyeye yanında götür</h2>
+    <p>Cable Calc aynı hesaplayıcıyı çevrimdışı sunar; ayrıca arıza döngüsü empedansı kontrolü, motor devreleri, kayıtlı projeler ve PDF raporları vardır. <a class="cta-link" href="../cable-calc.html">Cable Calc hakkında</a></p>
+    <div class="badges"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mintwave.cablecalc&amp;hl=tr&amp;referrer=utm_source%3Dmintwavestudio%26utm_medium%3Dweb%26utm_campaign%3Dcable_size_calculator"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" alt="Cable Calc'ı Google Play'den indir" width="180" height="70"></a><span class="soon">iPhone sürümü yakında.</span></div>
+  </div>
+</aside>
+<h2>Kesit nasıl seçilir</h2>
+<ol>
+<li><strong>Sigorta.</strong> Yük akımı Ib'ye eşit veya büyük en küçük standart değer In (6, 10, 13, 16, 20, 25, 32, 40, 50, 63 A …).</li>
+<li><strong>Akım taşıma kapasitesi.</strong> Tablo kapasitesi, sıcaklık ve gruplama faktörleriyle çarpıldığında en az In olan en küçük kablo. Böylece Ib ≤ In ≤ Iz sağlanır.</li>
+<li><strong>Gerilim düşümü.</strong> Uzunluk boyunca düşümü senin sınırın içinde kalan en küçük kablo (IEC 60364-5-52 Ek G).</li>
+</ol>
+<p>Önerilen kesit 2. ve 3. adımların büyük olanıdır ve hesaplayıcı hangisinin belirlediğini gösterir.</p>
+<h2>Çözümlü örnek</h2>
+<p>20 A tek fazlı bir devre, duvara doğrudan sabitlenmiş (C yöntemi) 15 m PVC kablo, 30 °C, tek başına: sigorta 20 A ve 2,5 mm² 27 A taşır, bu yeterli. 15 m'deki düşüm %2,3'tür, %3 sınırının içindedir; sonuç <strong>2,5 mm²</strong>. Onu 35 °C'de üç başka devreyle grupla; faktörler (0,94 × 0,65) kapasiteyi düşürür ve <strong>4 mm²</strong> gerekir. Tek başına bırak ama hattı 45 m yap; bu kez gerilim düşümü belirler: <strong>6 mm²</strong> (yalnız akım için 2,5 mm² yeterdi).</p>
+<h2>16, 20, 32 veya 40 amper için hangi kablo kesiti?</h2>
+<p>30 °C'de, başka devreyle gruplanmamış PVC kablo için sigorta değerini taşıyan en küçük bakır kesit. Bunlar yalnızca akım kapasitesidir: uzun hatlar gerilim düşümü nedeniyle daha büyük kesit ister, sıcaklık veya gruplama da değerleri değiştirir; kendi durumun için hesaplayıcıyı kullan.</p>
+<h3>Tek faz veya DC (2 yüklü iletken)</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">Sigorta</th><th scope="col">A1 (yalıtımlı duvar)</th><th scope="col">B1 (duvarda boru)</th><th scope="col">C (duvara sabit)</th><th scope="col">E (açık hava / tava)</th></tr></thead><tbody><tr><td>10 A</td><td>1,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td></tr><tr><td>16 A</td><td>2,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td></tr><tr><td>20 A</td><td>4 mm²</td><td>2,5 mm²</td><td>2,5 mm²</td><td>1,5 mm²</td></tr><tr><td>25 A</td><td>4 mm²</td><td>4 mm²</td><td>2,5 mm²</td><td>2,5 mm²</td></tr><tr><td>32 A</td><td>6 mm²</td><td>4 mm²</td><td>4 mm²</td><td>4 mm²</td></tr><tr><td>40 A</td><td>10 mm²</td><td>6 mm²</td><td>6 mm²</td><td>4 mm²</td></tr><tr><td>50 A</td><td>16 mm²</td><td>10 mm²</td><td>10 mm²</td><td>6 mm²</td></tr><tr><td>63 A</td><td>25 mm²</td><td>16 mm²</td><td>10 mm²</td><td>10 mm²</td></tr></tbody></table></div>
+<h3>Üç faz (3 yüklü iletken)</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">Sigorta</th><th scope="col">A1 (yalıtımlı duvar)</th><th scope="col">B1 (duvarda boru)</th><th scope="col">C (duvara sabit)</th><th scope="col">E (açık hava / tava)</th></tr></thead><tbody><tr><td>10 A</td><td>1,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td></tr><tr><td>16 A</td><td>2,5 mm²</td><td>2,5 mm²</td><td>1,5 mm²</td><td>1,5 mm²</td></tr><tr><td>20 A</td><td>4 mm²</td><td>2,5 mm²</td><td>2,5 mm²</td><td>2,5 mm²</td></tr><tr><td>25 A</td><td>6 mm²</td><td>4 mm²</td><td>4 mm²</td><td>2,5 mm²</td></tr><tr><td>32 A</td><td>10 mm²</td><td>6 mm²</td><td>4 mm²</td><td>4 mm²</td></tr><tr><td>40 A</td><td>10 mm²</td><td>10 mm²</td><td>6 mm²</td><td>6 mm²</td></tr><tr><td>50 A</td><td>16 mm²</td><td>10 mm²</td><td>10 mm²</td><td>10 mm²</td></tr><tr><td>63 A</td><td>25 mm²</td><td>16 mm²</td><td>16 mm²</td><td>16 mm²</td></tr></tbody></table></div>
+<h2>Döşeme şekilleri</h2>
+<ul>
+<li>A1: yalıtımlı duvarda boru içinde tek damarlı iletkenler</li>
+<li>A2: yalıtımlı duvarda boru içinde çok damarlı kablo</li>
+<li>B1: duvar üstünde boru içinde tek damarlı iletkenler</li>
+<li>B2: duvar üstünde boru içinde çok damarlı kablo</li>
+<li>C: doğrudan duvara sabitlenmiş kablo</li>
+<li>E: açık havada veya delikli kablo tavasında çok damarlı kablo</li>
+</ul>
+<p>Isı yalıtımıyla çevrili bir kablo (A1, A2) ısısını atamaz, bu yüzden en az akımı taşır. Açık havada (E) en fazlasını taşır.</p>
+<h2>Sorular</h2>
+<h3>Düzeltme (derating) ne demek?</h3>
+<p>Tablo değeri 30 °C hava ve tek bir devre varsayar. Daha sıcak hava veya bir arada gruplanmış birçok yüklü devre kablonun ısı atmasını engeller; bu yüzden kapasite 1'den küçük düzeltme faktörleriyle çarpılır ve daha büyük kesit gerekebilir.</p>
+<h3>Sigorta neden yükümden büyük?</h3>
+<p>Sigortalar standart değerlerde gelir; 14 A'lik bir yük 16 A sigorta alır. Kablo daha sonra yalnız yükü değil sigorta değerini taşıyacak şekilde seçilir, böylece sigorta onu aşırı yüke karşı korur (Ib ≤ In ≤ Iz).</p>
+<h3>Hesaplayıcı hangi standardı kullanıyor?</h3>
+<p>IEC 60364-5-52: akım taşıma kapasitesi için Ek B, gerilim düşümü için Ek G; 1,5 ile 120 mm² arası bakır iletkenler için. ABD NEC'i veya AWG kesitleri için yapılmamıştır.</p>
+<h3>Sonuca kontrol etmeden güvenebilir miyim?</h3>
+<p>Hayır. IEC 60364'e dayalı yol göstericidir. Her zaman standardı, kablo üreticisinin verilerini ve ulusal yönetmeliğini kontrol et. Tasarımın sorumluluğu tesisatçıdadır.</p>
+<h2>Diğer ücretsiz araçlar</h2>
+<ul class="link-list">
+<li><a href="../tr/gerilim-dusumu-hesaplama.html">Gerilim düşümü hesaplama</a>: volt, % ve sınırın içindeki en küçük kesit</li>
+<li><a href="../tr/elektrikli-arac-sarj-kablo-kesiti.html">Elektrikli araç şarj cihazı kablo kesiti</a>: 7,4 kW, 11 kW ve 22 kW şarj cihazları</li>
+<li><a href="../tr/sauna-isitici-kablo-kesiti.html">Sauna ısıtıcısı kablo kesiti</a>: 4,5 ile 10,5 kW arası üç fazlı ısıtıcılar</li>
+<li><a href="../tr/isi-pompasi-kablo-kesiti.html">Isı pompası kablo kesiti</a>: kılavuzdaki sigortaya göre kablo seçimi</li>
+</ul>
+<p class="note updated">Son güncelleme: <time datetime="2026-10-26">26 Ekim 2026</time></p>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
