@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A calendar page with days crossed off as no-spend days and a jar of saved coins beside it">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef6ea"/><stop offset="1" stop-color="#bfdcae"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="560" r="200" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="600" y="90" font-size="50" fill="#172018">No-spend challenge</text></g>
+<g transform="translate(110 140)">
+<rect width="620" height="440" rx="20" fill="#fff" stroke="#d6e4cf" stroke-width="4"/>
+<rect width="620" height="70" rx="20" fill="#236a63"/><rect y="50" width="620" height="20" fill="#236a63"/>
+<text x="310" y="48" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="32" fill="#fff" text-anchor="middle">7-day challenge</text>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#55604f" text-anchor="middle">
+<g transform="translate(0 110)">
+<rect x="40" y="0" width="120" height="120" rx="14" fill="#eef6ea"/><text x="100" y="45">1</text><path d="M70 60 l60 40 M130 60 l-60 40" stroke="#4b9a5a" stroke-width="10" stroke-linecap="round"/>
+<rect x="180" y="0" width="120" height="120" rx="14" fill="#eef6ea"/><text x="240" y="45">2</text><path d="M210 60 l60 40 M270 60 l-60 40" stroke="#4b9a5a" stroke-width="10" stroke-linecap="round"/>
+<rect x="320" y="0" width="120" height="120" rx="14" fill="#eef6ea"/><text x="380" y="45">3</text><path d="M350 60 l60 40 M410 60 l-60 40" stroke="#4b9a5a" stroke-width="10" stroke-linecap="round"/>
+<rect x="460" y="0" width="120" height="120" rx="14" fill="#fdf1d8"/><text x="520" y="45">4</text><circle cx="520" cy="85" r="18" fill="#f2b33d"/>
+</g>
+<g transform="translate(70 250)">
+<rect x="40" y="0" width="120" height="120" rx="14" fill="#eef6ea"/><text x="100" y="45">5</text><path d="M70 60 l60 40 M130 60 l-60 40" stroke="#4b9a5a" stroke-width="10" stroke-linecap="round"/>
+<rect x="180" y="0" width="120" height="120" rx="14" fill="#f4f6f3"/><text x="240" y="45">6</text>
+<rect x="320" y="0" width="120" height="120" rx="14" fill="#f4f6f3"/><text x="380" y="45">7</text>
+</g></g></g>
+<g transform="translate(930 360)">
+<rect x="-110" y="-150" width="220" height="40" rx="10" fill="#8fb7a8"/>
+<path d="M-120 -110 H120 V150 C120 175 100 190 80 190 H-80 C-100 190 -120 175 -120 150 Z" fill="#e3f1f6" stroke="#9cc3d3" stroke-width="6" opacity=".95"/>
+<g fill="#f2b33d" stroke="#d6921a" stroke-width="4"><ellipse cx="-50" cy="160" rx="45" ry="14"/><ellipse cx="45" cy="160" rx="45" ry="14"/><ellipse cx="0" cy="135" rx="45" ry="14"/><ellipse cx="-40" cy="110" rx="45" ry="14"/><ellipse cx="40" cy="105" rx="45" ry="14"/><ellipse cx="0" cy="80" rx="45" ry="14"/></g>
+</g>
+</svg>
