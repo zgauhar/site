@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="An incubator with eggs by a frosty window, a thermometer showing a warm room and snowflakes outside">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf5e6"/><stop offset="1" stop-color="#f3dfbd"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="600" y="90" font-size="48" fill="#172018">Hatching eggs in winter</text></g>
+<rect x="760" y="140" width="340" height="300" rx="18" fill="#cfe3ec" stroke="#fff" stroke-width="14"/>
+<line x1="930" y1="140" x2="930" y2="440" stroke="#fff" stroke-width="12"/><line x1="760" y1="290" x2="1100" y2="290" stroke="#fff" stroke-width="12"/>
+<g stroke="#fff" stroke-width="6" stroke-linecap="round">
+<g transform="translate(845 215)"><path d="M0 -32V32M-28 -16L28 16M-28 16L28 -16"/></g>
+<g transform="translate(1015 365)"><path d="M0 -26V26M-22 -13L22 13M-22 13L22 -13"/></g>
+<g transform="translate(1020 205)"><path d="M0 -18V18M-15 -9L15 9M-15 9L15 -9"/></g>
+<g transform="translate(840 370)"><path d="M0 -18V18M-15 -9L15 9M-15 9L15 -9"/></g></g>
+<rect x="760" y="430" width="340" height="40" rx="10" fill="#e2c79a"/>
+<rect x="150" y="230" width="520" height="290" rx="34" fill="#ffffff" stroke="#236a63" stroke-width="8"/>
+<rect x="190" y="270" width="440" height="170" rx="20" fill="#fff6e0" stroke="#e2c79a" stroke-width="5"/>
+<g fill="#f6e3c4" stroke="#d9b98a" stroke-width="4"><ellipse cx="270" cy="370" rx="42" ry="54"/><ellipse cx="370" cy="370" rx="42" ry="54"/><ellipse cx="470" cy="370" rx="42" ry="54"/><ellipse cx="560" cy="375" rx="36" ry="48"/></g>
+<rect x="250" y="462" width="180" height="40" rx="12" fill="#236a63"/>
+<text x="340" y="491" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="26" fill="#fff" text-anchor="middle">37.5 °C</text>
+<circle cx="580" cy="482" r="16" fill="#f0a040"/>
+<g transform="translate(100 150)"><rect x="-16" y="0" width="32" height="300" rx="16" fill="#fff" stroke="#55604f" stroke-width="5"/><rect x="-7" y="120" width="14" height="190" rx="7" fill="#d9534f"/><circle cx="0" cy="320" r="30" fill="#d9534f" stroke="#55604f" stroke-width="5"/></g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="34" fill="#236a63"><text x="410" y="585">Room 20–25 °C</text><text x="930" y="545">Dry heated air</text></g>
+</svg>
