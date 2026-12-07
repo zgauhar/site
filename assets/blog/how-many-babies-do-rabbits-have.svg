@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A dwarf, a medium and a large rabbit, each with a row of kits showing typical litter sizes">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6ec"/><stop offset="1" stop-color="#dbe6c9"/></linearGradient>
+<g id="kit"><ellipse cx="0" cy="0" rx="22" ry="14" fill="#f2c6b8"/><circle cx="18" cy="-6" r="10" fill="#f2c6b8"/><ellipse cx="20" cy="-16" rx="4" ry="8" fill="#e8a99a"/></g>
+<g id="rab"><ellipse cx="0" cy="0" rx="60" ry="44" fill="#9b8a7a"/><circle cx="52" cy="-30" r="30" fill="#9b8a7a"/><ellipse cx="48" cy="-82" rx="10" ry="32" fill="#9b8a7a"/><ellipse cx="66" cy="-80" rx="10" ry="30" fill="#8a7a6a"/><circle cx="64" cy="-34" r="4" fill="#172018"/><circle cx="-60" cy="-4" r="12" fill="#fff"/></g></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="600" y="88" font-size="48" fill="#172018">How many kits?</text></g>
+<use href="#rab" transform="translate(200 330) scale(0.7)"/>
+<use href="#rab" transform="translate(590 320) scale(1.0)"/>
+<use href="#rab" transform="translate(970 310) scale(1.35)"/>
+<g transform="translate(160 450)"><use href="#kit"/><use href="#kit" x="60"/><use href="#kit" x="30" y="36"/></g>
+<g transform="translate(500 450)"><use href="#kit"/><use href="#kit" x="56"/><use href="#kit" x="112"/><use href="#kit" x="168"/><use href="#kit" x="28" y="36"/><use href="#kit" x="84" y="36"/><use href="#kit" x="140" y="36"/></g>
+<g transform="translate(830 450)"><use href="#kit"/><use href="#kit" x="56"/><use href="#kit" x="112"/><use href="#kit" x="168"/><use href="#kit" x="224"/><use href="#kit" x="28" y="36"/><use href="#kit" x="84" y="36"/><use href="#kit" x="140" y="36"/><use href="#kit" x="196" y="36"/><use href="#kit" x="252" y="36"/></g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="36" fill="#236a63"><text x="200" y="560">2–4</text><text x="600" y="560">4–8</text><text x="975" y="560">8–12</text></g>
+<g font-family="DM Sans,Arial,sans-serif" font-weight="500" text-anchor="middle" font-size="24" fill="#55604f"><text x="200" y="596">Dwarf</text><text x="600" y="596">Medium</text><text x="975" y="596">Meat breeds</text></g>
+</svg>

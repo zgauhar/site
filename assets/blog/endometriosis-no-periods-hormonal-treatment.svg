@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A calendar with no period days marked, a pain scale and a pill strip">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf1ee"/><stop offset="1" stop-color="#efd3cc"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="600" y="88" font-size="46" fill="#172018">No periods, still in pain?</text></g>
+<rect x="110" y="140" width="460" height="400" rx="26" fill="#fff" stroke="#d9a79a" stroke-width="6"/>
+<rect x="110" y="140" width="460" height="70" rx="26" fill="#c9675a"/><rect x="110" y="180" width="460" height="30" fill="#c9675a"/>
+<g fill="#f3e4e0"><circle cx="160" cy="250" r="20"/><circle cx="225" cy="250" r="20"/><circle cx="290" cy="250" r="20"/><circle cx="355" cy="250" r="20"/><circle cx="420" cy="250" r="20"/><circle cx="485" cy="250" r="20"/>
+<circle cx="160" cy="320" r="20"/><circle cx="290" cy="320" r="20"/><circle cx="355" cy="320" r="20"/><circle cx="485" cy="320" r="20"/>
+<circle cx="160" cy="390" r="20"/><circle cx="225" cy="390" r="20"/><circle cx="355" cy="390" r="20"/><circle cx="420" cy="390" r="20"/><circle cx="485" cy="390" r="20"/>
+<circle cx="225" cy="460" r="20"/><circle cx="290" cy="460" r="20"/><circle cx="420" cy="460" r="20"/><circle cx="485" cy="460" r="20"/></g>
+<g fill="#e0913a"><circle cx="225" cy="320" r="20"/><circle cx="420" cy="320" r="20"/><circle cx="290" cy="390" r="20"/><circle cx="160" cy="460" r="20"/><circle cx="355" cy="460" r="20"/></g>
+<g transform="translate(660 170)">
+<rect width="430" height="150" rx="24" fill="#fff" stroke="#d9a79a" stroke-width="5"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" text-anchor="middle">
+<rect x="20" y="45" width="70" height="70" rx="14" fill="#9cc8a8"/><text x="55" y="92" fill="#172018">0</text>
+<rect x="100" y="45" width="70" height="70" rx="14" fill="#e8d07a"/><text x="135" y="92" fill="#172018">3</text>
+<rect x="180" y="45" width="70" height="70" rx="14" fill="#e0913a"/><text x="215" y="92" fill="#fff">5</text>
+<rect x="260" y="45" width="70" height="70" rx="14" fill="#c9675a"/><text x="295" y="92" fill="#fff">7</text>
+<rect x="340" y="45" width="70" height="70" rx="14" fill="#8e3b3b"/><text x="375" y="92" fill="#fff">9</text></g></g>
+<g transform="translate(700 380)"><rect width="350" height="150" rx="30" fill="#e7e2f3" stroke="#a99ccc" stroke-width="5"/>
+<g fill="#fff" stroke="#a99ccc" stroke-width="4"><circle cx="60" cy="50" r="22"/><circle cx="125" cy="50" r="22"/><circle cx="190" cy="50" r="22"/><circle cx="255" cy="50" r="22"/><circle cx="60" cy="105" r="22"/><circle cx="125" cy="105" r="22"/><circle cx="190" cy="105" r="22"/><circle cx="255" cy="105" r="22"/></g>
+<g fill="#a99ccc"><circle cx="60" cy="50" r="14"/><circle cx="125" cy="50" r="14"/><circle cx="190" cy="50" r="14"/></g></g>
+<g font-family="DM Sans,Arial,sans-serif" font-weight="600" text-anchor="middle" font-size="28" fill="#55604f"><text x="340" y="590">Pain days, not cycle days</text><text x="875" y="590">Track the treatment</text></g>
+</svg>
