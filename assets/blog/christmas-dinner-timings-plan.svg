@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration of a roast turkey with a row of timers for potatoes, parsnips, pigs in blankets and sprouts counting down to 2 pm">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf1d8"/><stop offset="1" stop-color="#f6cf84"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1110" cy="80" r="180" fill="#fff" opacity=".35"/>
+<g transform="translate(70 70)">
+<ellipse cx="200" cy="250" rx="210" ry="40" fill="#fff"/>
+<path d="M40 225c0-110 80-170 165-170s160 60 160 170z" fill="#c9773a"/>
+<path d="M80 200c10-80 60-120 125-120" fill="none" stroke="#e8a35f" stroke-width="18" stroke-linecap="round"/>
+<path d="M330 120l55-45" stroke="#c9773a" stroke-width="34" stroke-linecap="round"/><circle cx="392" cy="68" r="20" fill="#fff"/>
+<path d="M60 130l-40-50" stroke="#c9773a" stroke-width="34" stroke-linecap="round"/><circle cx="14" cy="72" r="20" fill="#fff"/>
+<g fill="#236a63"><path d="M150 250c-20-30 10-40 25-25 10-25 45-15 30 15z"/><circle cx="280" cy="248" r="10" fill="#e0703a"/><circle cx="300" cy="244" r="10" fill="#e0703a"/></g>
+<text x="200" y="350" text-anchor="middle" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="44" fill="#172018">Serve at 14:00</text>
+</g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<g transform="translate(560 70)"><rect width="270" height="230" rx="26" fill="#fff"/><circle cx="135" cy="90" r="56" fill="none" stroke="#eef1ea" stroke-width="16"/><circle cx="135" cy="90" r="56" fill="none" stroke="#e0703a" stroke-width="16" stroke-linecap="round" stroke-dasharray="352" stroke-dashoffset="120" transform="rotate(-90 135 90)"/><text x="135" y="102" font-size="30" fill="#172018">31:40</text><text x="135" y="195" font-size="30" fill="#172018">Potatoes</text></g>
+<g transform="translate(860 70)"><rect width="270" height="230" rx="26" fill="#fff"/><circle cx="135" cy="90" r="56" fill="none" stroke="#eef1ea" stroke-width="16"/><circle cx="135" cy="90" r="56" fill="none" stroke="#f2b33d" stroke-width="16" stroke-linecap="round" stroke-dasharray="352" stroke-dashoffset="150" transform="rotate(-90 135 90)"/><text x="135" y="102" font-size="30" fill="#172018">24:15</text><text x="135" y="195" font-size="30" fill="#172018">Parsnips</text></g>
+<g transform="translate(560 330)"><rect width="270" height="230" rx="26" fill="#fff"/><circle cx="135" cy="90" r="56" fill="none" stroke="#eef1ea" stroke-width="16"/><circle cx="135" cy="90" r="56" fill="none" stroke="#236a63" stroke-width="16" stroke-linecap="round" stroke-dasharray="352" stroke-dashoffset="200" transform="rotate(-90 135 90)"/><text x="135" y="102" font-size="30" fill="#172018">12:05</text><text x="135" y="195" font-size="30" fill="#172018">Pigs</text></g>
+<g transform="translate(860 330)"><rect width="270" height="230" rx="26" fill="#174a45"/><circle cx="135" cy="90" r="56" fill="none" stroke="#2c5f59" stroke-width="16"/><circle cx="135" cy="90" r="56" fill="none" stroke="#f2b33d" stroke-width="16" stroke-linecap="round" stroke-dasharray="352" stroke-dashoffset="300" transform="rotate(-90 135 90)"/><text x="135" y="102" font-size="30" fill="#fff">03:20</text><text x="135" y="195" font-size="30" fill="#fff">Sprouts</text></g>
+</g>
+</svg>

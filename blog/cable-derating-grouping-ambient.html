@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cable Derating: Grouping and Ambient Temperature</title>
+<meta name="description" content="A cable&#39;s table rating assumes ideal conditions. IEC 60364 ambient and grouping factors, a worked example where 2.5 mm² becomes 4 mm², and a checklist.">
+<meta name="keywords" content="cable derating, cable grouping factor, ambient temperature correction factor, cable current rating, IEC 60364-5-52 correction factors, bunched cables derating, cable in hot loft">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" type="application/rss+xml" title="MintWave Studio Blog" href="../blog/feed.xml">
+<link rel="canonical" href="https://www.mintwavestudio.com/blog/cable-derating-grouping-ambient.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MintWave Studio">
+<meta property="og:title" content="Cable Derating: Grouping and Ambient Temperature">
+<meta property="og:description" content="A cable&#39;s table rating assumes ideal conditions. IEC 60364 ambient and grouping factors, a worked example where 2.5 mm² becomes 4 mm², and a checklist.">
+<meta property="og:url" content="https://www.mintwavestudio.com/blog/cable-derating-grouping-ambient.html">
+<meta property="og:image" content="https://www.mintwavestudio.com/assets/blog/cable-derating-grouping-ambient.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cable Derating: Grouping and Ambient Temperature">
+<meta name="twitter:description" content="A cable&#39;s table rating assumes ideal conditions. IEC 60364 ambient and grouping factors, a worked example where 2.5 mm² becomes 4 mm², and a checklist.">
+<meta name="twitter:image" content="https://www.mintwavestudio.com/assets/blog/cable-derating-grouping-ambient.png">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:section" content="Electrical &amp; cables">
+
+<link rel="icon" href="../assets/brand/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261205a">
+<link rel="stylesheet" href="../pages.css?v=20261205a">
+<script src="../site-chrome.js?v=20261205a" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Cable derating: how grouping and ambient temperature shrink a cable's current rating","description":"A cable's table rating assumes ideal conditions. IEC 60364 ambient and grouping factors, a worked example where 2.5 mm² becomes 4 mm², and a checklist.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","articleSection":"Electrical & cables","keywords":"cable derating, cable grouping factor, ambient temperature correction factor, cable current rating, IEC 60364-5-52 correction factors, bunched cables derating, cable in hot loft","wordCount":765,"mainEntityOfPage":"https://www.mintwavestudio.com/blog/cable-derating-grouping-ambient.html","image":{"@type":"ImageObject","url":"https://www.mintwavestudio.com/assets/blog/cable-derating-grouping-ambient.png","width":1200,"height":630,"caption":"Cable cross-section with heat waves and a bundle of grouped cables, illustrating current-rating derating"},"author":{"@id":"https://www.mintwavestudio.com/#org"},"publisher":{"@id":"https://www.mintwavestudio.com/#org"},"about":{"@type":"SoftwareApplication","name":"Cable Calc","url":"https://www.mintwavestudio.com/cable-calc.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Android"},"isPartOf":{"@type":"Blog","url":"https://www.mintwavestudio.com/blog/"}},{"@type":"Organization","name":"MintWave Studio","url":"https://www.mintwavestudio.com/","@id":"https://www.mintwavestudio.com/#org"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mintwavestudio.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mintwavestudio.com/blog/"},{"@type":"ListItem","position":3,"name":"Electrical & cables","item":"https://www.mintwavestudio.com/blog/electrical/"},{"@type":"ListItem","position":4,"name":"Cable derating: how grouping and ambient temperature shrink a cable's current rating","item":"https://www.mintwavestudio.com/blog/cable-derating-grouping-ambient.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is cable derating?","acceptedAnswer":{"@type":"Answer","text":"Derating is reducing a cable's tabulated current rating to suit the real installation. Higher ambient temperature, grouping with other loaded circuits and thermal insulation all make the cable run hotter, so it may carry less current than the table shows."}},{"@type":"Question","name":"What is the grouping factor for 4 circuits?","acceptedAnswer":{"@type":"Answer","text":"For circuits bunched in air, on a surface or enclosed, IEC 60364-5-52 gives 0.65 for four circuits. Spaced in a single layer on a wall the factor is better, and other arrangements have their own tables."}},{"@type":"Question","name":"What is the correction factor for 40 °C ambient?","acceptedAnswer":{"@type":"Answer","text":"For PVC-insulated cable (70 °C) in air the factor at 40 °C is 0.87, against a 30 °C reference. XLPE (90 °C) cable is less affected, at about 0.91."}},{"@type":"Question","name":"Do I multiply the derating factors together?","acceptedAnswer":{"@type":"Answer","text":"Yes. The tabulated rating is multiplied by every factor that applies, such as ambient temperature and grouping, and the result must be at least the rating of the protective device."}}]}]}</script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="page narrow">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Blog</a> › <a href="electrical/">Electrical &amp; cables</a> › Cable derating: how grouping and ambient temperature shrink a cable&#39;s current rating</nav>
+<p class="post-meta"><a class="tag" href="electrical/">Electrical &amp; cables</a> · <time datetime="2026-12-08">8 December 2026</time></p>
+<h1>Cable derating: how grouping and ambient temperature shrink a cable&#39;s current rating</h1>
+<figure class="post-hero"><img src="../assets/blog/cable-derating-grouping-ambient.svg" alt="Cable cross-section with heat waves and a bundle of grouped cables, illustrating current-rating derating" width="1200" height="630"></figure>
+<p class="lead">The current rating printed in a cable table is a best case: one circuit, a mild ambient temperature, heat free to escape. Real installs are rarely that kind. Put several circuits in one conduit or run cables through a hot loft and the same cable carries less. That reduction is called derating, and skipping it is one of the commonest ways to under-size a cable.</p>
+
+<h2>Why heat sets the limit</h2>
+<p>A cable's rating is really a temperature limit. Current heats the conductor, and the insulation can only take so much: 70 °C for PVC, 90 °C for XLPE. The tabulated current is the value at which the conductor reaches that limit in the reference conditions. If the surroundings are warmer, or neighbouring cables add their own heat, there is less margin left for the current to use, so the allowed current falls.</p>
+
+<h2>The two corrections that matter most</h2>
+<p>IEC 60364-5-52 gives correction factors you multiply together. The two that change results most often are ambient temperature and grouping.</p>
+
+<h3>Ambient temperature</h3>
+<p>The reference is 30 °C in air. Above that, the factor for PVC insulation drops quickly:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Ambient</th><th>PVC (70 °C)</th></tr></thead>
+<tbody>
+<tr><td>30 °C</td><td>1.00</td></tr>
+<tr><td>35 °C</td><td>0.94</td></tr>
+<tr><td>40 °C</td><td>0.87</td></tr>
+<tr><td>45 °C</td><td>0.79</td></tr>
+<tr><td>50 °C</td><td>0.71</td></tr>
+</tbody></table></div>
+<p>Roof spaces, boiler rooms, plant rooms and cables in direct sun can easily reach 40 °C or more. XLPE cable tolerates more heat, so its factors are gentler at the same ambient: about 0.91 at 40 °C and 0.82 at 50 °C.</p>
+
+<h3>Grouping</h3>
+<p>Cables carrying load heat each other. The more circuits that share a route, the lower the factor. For circuits bunched in air, on a surface or enclosed, the standard gives:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Circuits grouped</th><th>Factor</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1.00</td></tr>
+<tr><td>2</td><td>0.80</td></tr>
+<tr><td>3</td><td>0.70</td></tr>
+<tr><td>4</td><td>0.65</td></tr>
+<tr><td>5</td><td>0.60</td></tr>
+<tr><td>6</td><td>0.57</td></tr>
+</tbody></table></div>
+<p>Spacing the cables out in a single layer on a wall improves these figures (0.85 for two circuits, 0.79 for three), which is one reason a tidy tray beats a crowded conduit.</p>
+
+<h2>A worked example</h2>
+<p>Four 20 A circuits run bunched together, clipped to the same wall in a 35 °C plant room: PVC-insulated copper, installation method C. Take the tabulated currents for two loaded conductors: 2.5 mm² is 27 A, 4 mm² is 36 A.</p>
+<p>Combined factor = 0.94 (ambient) × 0.65 (four circuits) = <strong>0.61</strong>.</p>
+<p>The cable must satisfy I<sub>z</sub> ≥ I<sub>n</sub>, so the tabulated rating has to be at least 20 / 0.61 ≈ <strong>32.7 A</strong>.</p>
+<ul>
+<li>2.5 mm²: 27 A is below 32.7 A, so it fails, even though 27 A comfortably covers a 20 A breaker on its own.</li>
+<li>4 mm²: 36 A is above 32.7 A, so it passes.</li>
+</ul>
+<p>The derating alone moved this installation up one size. Voltage drop is checked separately and can push it higher again.</p>
+
+<h2>Other conditions that change the rating</h2>
+<ul>
+<li><strong>Installation method.</strong> Clipped direct, in conduit in insulation and buried in ground all have different base ratings, and some methods have their own factors.</li>
+<li><strong>Soil thermal resistivity</strong> for buried cables. Dry, sandy ground carries heat away poorly.</li>
+<li><strong>Harmonics.</strong> Large non-linear loads add current in the neutral, which can force a bigger neutral or a larger phase conductor.</li>
+<li><strong>Thermal insulation.</strong> A cable surrounded by insulation for even a short stretch is rated by that worst stretch.</li>
+</ul>
+
+<h2>A quick checklist</h2>
+<ol>
+<li>Find the worst point on the route for temperature and grouping, not the average.</li>
+<li>Pick the base rating for your insulation and installation method.</li>
+<li>Multiply all applicable factors together.</li>
+<li>Divide the breaker rating (or design current) by that combined factor and choose a cable whose tabulated rating covers the result.</li>
+<li>Check voltage drop and, where required, fault-loop disconnection time.</li>
+</ol>
+<p>This article is a guide, not a design. Check the standard, the cable maker's data and your national wiring rules, and remember the installer remains responsible for the design. Factors differ between cable types and editions, so confirm yours before relying on any table.</p>
+
+<h2>Letting the tool carry the factors</h2>
+<p>Applying several tables by hand is where mistakes creep in. <a href="../cable-calc.html">Cable Calc</a> takes insulation, installation method (A1, A2, B1, B2, C or E), ambient temperature and the number of grouped circuits as inputs, and shows the calculation behind the result as tabulated rating × temperature factor × grouping factor, so you can see why a cable went up. It then checks voltage drop and steps the size up if needed. It does not cover buried cables. Related guides: <a href="circuit-breaker-size-for-cable.html">what size breaker for a cable</a> and <a href="voltage-drop-cable-too-long.html">why a cable can still be too long</a>. To check the voltage side of the same run, use the free <a href="../voltage-drop-calculator.html">voltage drop calculator</a>.</p>
+
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+<h3>What is cable derating?</h3>
+<p>Derating is reducing a cable&#39;s tabulated current rating to suit the real installation. Higher ambient temperature, grouping with other loaded circuits and thermal insulation all make the cable run hotter, so it may carry less current than the table shows.</p>
+<h3>What is the grouping factor for 4 circuits?</h3>
+<p>For circuits bunched in air, on a surface or enclosed, IEC 60364-5-52 gives 0.65 for four circuits. Spaced in a single layer on a wall the factor is better, and other arrangements have their own tables.</p>
+<h3>What is the correction factor for 40 °C ambient?</h3>
+<p>For PVC-insulated cable (70 °C) in air the factor at 40 °C is 0.87, against a 30 °C reference. XLPE (90 °C) cable is less affected, at about 0.91.</p>
+<h3>Do I multiply the derating factors together?</h3>
+<p>Yes. The tabulated rating is multiplied by every factor that applies, such as ambient temperature and grouping, and the result must be at least the rating of the protective device.</p>
+</section>
+<aside class="app-cta">
+  <img class="app-icon" src="../assets/cable-calc/icon-192.png" alt="Cable Calc app icon" width="72" height="72">
+  <div>
+    <h2>Size cables to IEC 60364 in seconds</h2>
+    <p>Cable size, derating, breaker and voltage drop on one screen. Free on Android and works offline. <a class="cta-link" href="../cable-calc.html">About Cable Calc</a></p>
+    <div class="badges"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mintwave.cablecalc&amp;hl=en&amp;referrer=utm_source%3Dmintwavestudio%26utm_medium%3Dblog%26utm_campaign%3Dcable-derating-grouping-ambient"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Cable Calc on Google Play" width="180" height="70"></a><span class="soon">iPhone version coming soon.</span></div>
+  </div>
+</aside>
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2>
+<div class="post-list">
+<article class="post-card">
+<a class="thumb" href="../blog/cable-size-garden-room-shed-supply.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/cable-size-garden-room-shed-supply.svg" alt="Illustration of a house and a garden room joined by an underground armoured cable, labelled 30 m, 32 A and 10 mm²" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-12-04">4 December 2026</time></p>
+<h3><a href="../blog/cable-size-garden-room-shed-supply.html">What size cable to a garden room or shed? Sizing a long outdoor supply</a></h3>
+<p>A garden room 30 m from the house rarely runs out of current capacity first. It runs out of voltage. Here is how to size the supply cable for the distance, with a chart for 16 to 40 A.</p>
+<a class="read-more" href="../blog/cable-size-garden-room-shed-supply.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="post-card">
+<a class="thumb" href="../blog/mm2-to-awg-wire-size-conversion.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/mm2-to-awg-wire-size-conversion.svg" alt="Illustration of two cable cross-sections side by side labelled 2.5 mm² and 13 AWG with a conversion arrow between them" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-11-30">30 November 2026</time></p>
+<h3><a href="../blog/mm2-to-awg-wire-size-conversion.html">mm² to AWG: wire size conversion chart and why it is not a like-for-like swap</a></h3>
+<p>Metric cable is sold by cross-section in mm², American wire by gauge number. The sizes never line up exactly, so here is the chart, the formula and what to watch for.</p>
+<a class="read-more" href="../blog/mm2-to-awg-wire-size-conversion.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="post-card">
+<a class="thumb" href="../blog/induction-hob-cooker-cable-size.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/induction-hob-cooker-cable-size.svg" alt="An induction hob with four cooking zones connected by a cable labelled 6 mm² to a 32 A breaker" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-11-23">23 November 2026</time></p>
+<h3><a href="../blog/induction-hob-cooker-cable-size.html">What size cable for an induction hob or electric cooker?</a></h3>
+<p>A full-power induction hob is a 32 A load. Clipped to a wall on a short run that means 4 mm² copper; in an insulated wall 6 mm², and longer runs need 10 mm².</p>
+<a class="read-more" href="../blog/induction-hob-cooker-cable-size.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div></section>
+<nav class="post-nav" aria-label="Previous and next articles">
+<a rel="prev" href="christmas-dinner-timings-plan.html"><span>← Older</span>Christmas dinner timings: a countdown plan from turkey to table</a>
+<span></span>
+</nav>
+<p class="note updated">Published: <time datetime="2026-12-08">8 December 2026</time>. More in <a href="electrical/">Electrical &amp; cables</a> or <a href="./">all articles</a>.</p>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
