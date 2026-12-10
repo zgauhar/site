@@ -431,11 +431,26 @@ def llms():
     open(f, 'w', encoding='utf-8', newline='\n').write(s)
 
 
+_POOL = {}
+
+
+def pool(lang):
+    """Every translation for a language across all groups: a string translated once is reused."""
+    if lang not in _POOL:
+        out = {}
+        for gname in sorted(os.listdir(I18N)):
+            f = os.path.join(I18N, gname, f'{lang}.json')
+            if os.path.isfile(f):
+                out.update({norm(k): v for k, v in json.load(open(f, encoding='utf-8')).items()})
+        _POOL[lang] = out
+    return _POOL[lang]
+
+
 def load_t(gname, lang):
+    """The group's own translations, falling back to the same English string translated elsewhere."""
     f = os.path.join(I18N, gname, f'{lang}.json')
-    if not os.path.exists(f):
-        return {}
-    return {norm(k): v for k, v in json.load(open(f, encoding='utf-8')).items()}
+    own = {norm(k): v for k, v in json.load(open(f, encoding='utf-8')).items()} if os.path.exists(f) else {}
+    return {**pool(lang), **own}
 
 
 def main():

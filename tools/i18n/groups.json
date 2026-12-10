@@ -1,37 +1,613 @@
 {
- "voltage-drop": {"app": "Cable Calc", "en": "voltage-drop-calculator.html",
-  "existing": {"de": "de/spannungsfall-rechner.html", "fr": "fr/calcul-chute-de-tension.html", "es": "es/calculadora-caida-de-tension.html", "it": "it/calcolo-caduta-di-tensione.html", "pl": "pl/kalkulator-spadku-napiecia.html", "pt": "pt/calculadora-queda-de-tensao.html", "tr": "tr/gerilim-dusumu-hesaplama.html", "nl": "nl/spanningsval-berekenen.html"}},
- "cable-size": {"app": "Cable Calc", "en": "cable-size-calculator.html",
-  "slugs": {"de": "de/kabelquerschnitt-rechner.html", "fr": "fr/calcul-section-cable.html", "es": "es/calculadora-seccion-cable.html", "it": "it/calcolo-sezione-cavo.html", "pl": "pl/kalkulator-przekroju-przewodu.html", "pt": "pt/calculadora-bitola-de-cabo.html", "tr": "tr/kablo-kesiti-hesaplama.html", "nl": "nl/kabeldikte-berekenen.html"}},
- "ev-charger": {"app": "Cable Calc", "en": "ev-charger-cable-size.html",
-  "slugs": {"de": "de/wallbox-kabelquerschnitt.html", "fr": "fr/section-cable-borne-recharge.html", "es": "es/seccion-cable-cargador-coche-electrico.html", "it": "it/sezione-cavo-wallbox.html", "pl": "pl/przekroj-przewodu-ladowarka-ev.html", "pt": "pt/bitola-cabo-carregador-carro-eletrico.html", "tr": "tr/elektrikli-arac-sarj-kablo-kesiti.html", "nl": "nl/kabeldikte-laadpaal.html"}},
- "heat-pump": {"app": "Cable Calc", "en": "heat-pump-cable-size.html",
-  "slugs": {"de": "de/waermepumpe-kabelquerschnitt.html", "fr": "fr/section-cable-pompe-a-chaleur.html", "es": "es/seccion-cable-bomba-de-calor.html", "it": "it/sezione-cavo-pompa-di-calore.html", "pl": "pl/przekroj-przewodu-pompa-ciepla.html", "pt": "pt/bitola-cabo-bomba-de-calor.html", "tr": "tr/isi-pompasi-kablo-kesiti.html", "nl": "nl/kabeldikte-warmtepomp.html"}},
- "sauna-heater": {"app": "Cable Calc", "en": "sauna-heater-cable-size.html",
-  "slugs": {"de": "de/saunaofen-kabelquerschnitt.html", "fr": "fr/section-cable-poele-sauna.html", "es": "es/seccion-cable-calentador-sauna.html", "it": "it/sezione-cavo-stufa-sauna.html", "pl": "pl/przekroj-przewodu-piec-do-sauny.html", "pt": "pt/bitola-cabo-aquecedor-sauna.html", "tr": "tr/sauna-isitici-kablo-kesiti.html", "nl": "nl/kabeldikte-saunakachel.html"}},
- "dog-pregnancy": {"app": "Sire & Dam", "en": "dog-pregnancy-calculator.html",
-  "existing": {"de": "de/hund-traechtigkeit-rechner.html", "fr": "fr/calcul-gestation-chienne.html", "es": "es/calculadora-gestacion-perra.html", "it": "it/calcolo-gravidanza-cane.html", "nl": "nl/drachtigheid-hond-berekenen.html", "pl": "pl/kalkulator-ciazy-suki.html", "pt": "pt/calculadora-gestacao-cadela.html"}},
- "dog-heat-cycle": {"app": "Sire & Dam", "en": "dog-heat-cycle-calculator.html",
-  "slugs": {"de": "de/laeufigkeit-hund-rechner.html", "fr": "fr/calcul-chaleurs-chienne.html", "es": "es/calculadora-celo-perra.html", "it": "it/calcolo-calore-cagna.html", "nl": "nl/loopsheid-hond-berekenen.html", "pl": "pl/kalkulator-cieczki-suki.html", "pt": "pt/calculadora-cio-cadela.html"}},
- "puppy-weight": {"app": "Sire & Dam", "en": "puppy-weight-gain-calculator.html",
-  "slugs": {"de": "de/welpen-gewichtszunahme-rechner.html", "fr": "fr/calcul-prise-de-poids-chiot.html", "es": "es/calculadora-aumento-peso-cachorro.html", "it": "it/calcolo-crescita-peso-cucciolo.html", "nl": "nl/gewichtstoename-pup-berekenen.html", "pl": "pl/kalkulator-przyrostu-wagi-szczeniat.html", "pt": "pt/calculadora-ganho-de-peso-filhote.html"}},
- "hatch-date": {"app": "Hatch Day", "en": "hatch-date-calculator.html",
-  "existing": {"de": "de/brutrechner.html", "pt": "pt/calculadora-chocadeira.html"},
-  "slugs": {"es": "es/calculadora-incubacion-huevos.html", "fr": "fr/calcul-date-eclosion.html", "it": "it/calcolo-schiusa-uova.html", "nl": "nl/broedkalender-eieren.html", "pl": "pl/kalkulator-wylegu-jaj.html", "tr": "tr/kulucka-tarihi-hesaplama.html", "id": "id/kalkulator-penetasan-telur.html"}},
- "rabbit-gestation": {"app": "Nestbox", "en": "rabbit-gestation-calculator.html",
-  "slugs": {"de": "de/kaninchen-tragzeit-rechner.html", "fr": "fr/calcul-gestation-lapine.html", "es": "es/calculadora-gestacion-coneja.html", "it": "it/calcolo-gravidanza-coniglia.html", "nl": "nl/draagtijd-konijn-berekenen.html", "pl": "pl/kalkulator-ciazy-krolicy.html", "pt": "pt/calculadora-gestacao-coelha.html", "cs": "cs/kalkulacka-brezosti-kralice.html", "hu": "hu/nyul-vemhesseg-kalkulator.html", "sv": "sv/kanin-draktighet-kalkylator.html", "da": "da/kanin-draegtighed-beregner.html"}},
- "baby-rabbit-age": {"app": "Nestbox", "en": "baby-rabbit-age-calculator.html",
-  "slugs": {"de": "de/kaninchenbaby-alter-rechner.html", "fr": "fr/calcul-age-lapereau.html", "es": "es/calculadora-edad-gazapo.html", "it": "it/calcolo-eta-coniglietto.html", "nl": "nl/leeftijd-jong-konijn-berekenen.html", "pl": "pl/kalkulator-wieku-kroliczat.html", "pt": "pt/calculadora-idade-filhote-coelho.html", "cs": "cs/kalkulacka-veku-kralicat.html", "hu": "hu/nyuszi-kor-kalkulator.html", "sv": "sv/kaninunge-alder-kalkylator.html", "da": "da/kaninunge-alder-beregner.html"}},
- "vinted-fees": {"app": "Relisto", "en": "vinted-fees-calculator.html",
-  "existing": {"fr": "fr/calcul-frais-vinted.html", "de": "de/vinted-gebuehren-rechner.html", "it": "it/calcolo-commissione-vinted.html", "es": "es/calculadora-tasa-vinted.html", "pl": "pl/kalkulator-oplat-vinted.html"},
-  "slugs": {"nl": "nl/vinted-kosten-berekenen.html", "cs": "cs/vinted-poplatky-kalkulacka.html", "lt": "lt/vinted-mokesciu-skaiciuokle.html", "pt-PT": "pt/calculadora-taxas-vinted.html"}},
- "ebay-fee": {"app": "Relisto", "en": "ebay-fee-calculator.html",
-  "existing": {"fr": "fr/calcul-frais-ebay.html", "de": "de/ebay-gebuehren-rechner.html", "it": "it/calcolo-commissioni-ebay.html", "es": "es/calculadora-comisiones-ebay.html"},
-  "slugs": {"pl": "pl/kalkulator-oplat-ebay.html", "nl": "nl/ebay-kosten-berekenen.html", "cs": "cs/ebay-poplatky-kalkulacka.html", "lt": "lt/ebay-mokesciu-skaiciuokle.html", "pt-PT": "pt/calculadora-taxas-ebay.html"}},
- "resale-profit": {"app": "Relisto", "en": "resale-profit-calculator.html",
-  "slugs": {"de": "de/wiederverkauf-gewinn-rechner.html", "fr": "fr/calcul-benefice-revente.html", "it": "it/calcolo-profitto-rivendita.html", "es": "es/calculadora-beneficio-reventa.html", "pl": "pl/kalkulator-zysku-odsprzedazy.html", "nl": "nl/doorverkoop-winst-berekenen.html", "cs": "cs/kalkulacka-zisku-z-prodeje.html", "lt": "lt/perpardavimo-pelno-skaiciuokle.html", "pt-PT": "pt/calculadora-lucro-revenda.html"}},
- "daily-budget": {"app": "Daily Budget", "en": "daily-budget-calculator.html",
-  "slugs": {"de": "de/tagesbudget-rechner.html", "es": "es/calculadora-presupuesto-diario.html", "fr": "fr/calcul-budget-journalier.html", "id": "id/kalkulator-anggaran-harian.html", "it": "it/calcolo-budget-giornaliero.html", "ja": "ja/daily-budget-calculator.html", "ko": "ko/daily-budget-calculator.html", "nl": "nl/dagbudget-berekenen.html", "pl": "pl/kalkulator-budzetu-dziennego.html", "pt": "pt/calculadora-orcamento-diario.html", "ru": "ru/kalkulyator-dnevnogo-byudzheta.html", "tr": "tr/gunluk-butce-hesaplama.html"}},
- "days-until": {"app": "Days Until", "en": "days-until-calculator.html",
-  "slugs": {"de": "de/tage-bis-rechner.html", "es": "es/calculadora-dias-hasta.html", "fi": "fi/paivia-jaljella-laskuri.html", "fr": "fr/calcul-jours-restants.html", "it": "it/calcolo-giorni-mancanti.html", "nl": "nl/dagen-tot-berekenen.html", "pl": "pl/kalkulator-ile-dni-do.html", "pt": "pt/calculadora-dias-ate.html", "tr": "tr/kac-gun-kaldi-hesaplama.html"}}
+ "voltage-drop": {
+  "app": "Cable Calc",
+  "en": "voltage-drop-calculator.html",
+  "existing": {
+   "de": "de/spannungsfall-rechner.html",
+   "fr": "fr/calcul-chute-de-tension.html",
+   "es": "es/calculadora-caida-de-tension.html",
+   "it": "it/calcolo-caduta-di-tensione.html",
+   "pl": "pl/kalkulator-spadku-napiecia.html",
+   "pt": "pt/calculadora-queda-de-tensao.html",
+   "tr": "tr/gerilim-dusumu-hesaplama.html",
+   "nl": "nl/spanningsval-berekenen.html"
+  }
+ },
+ "cable-size": {
+  "app": "Cable Calc",
+  "en": "cable-size-calculator.html",
+  "slugs": {
+   "de": "de/kabelquerschnitt-rechner.html",
+   "fr": "fr/calcul-section-cable.html",
+   "es": "es/calculadora-seccion-cable.html",
+   "it": "it/calcolo-sezione-cavo.html",
+   "pl": "pl/kalkulator-przekroju-przewodu.html",
+   "pt": "pt/calculadora-bitola-de-cabo.html",
+   "tr": "tr/kablo-kesiti-hesaplama.html",
+   "nl": "nl/kabeldikte-berekenen.html"
+  }
+ },
+ "ev-charger": {
+  "app": "Cable Calc",
+  "en": "ev-charger-cable-size.html",
+  "slugs": {
+   "de": "de/wallbox-kabelquerschnitt.html",
+   "fr": "fr/section-cable-borne-recharge.html",
+   "es": "es/seccion-cable-cargador-coche-electrico.html",
+   "it": "it/sezione-cavo-wallbox.html",
+   "pl": "pl/przekroj-przewodu-ladowarka-ev.html",
+   "pt": "pt/bitola-cabo-carregador-carro-eletrico.html",
+   "tr": "tr/elektrikli-arac-sarj-kablo-kesiti.html",
+   "nl": "nl/kabeldikte-laadpaal.html"
+  }
+ },
+ "heat-pump": {
+  "app": "Cable Calc",
+  "en": "heat-pump-cable-size.html",
+  "slugs": {
+   "de": "de/waermepumpe-kabelquerschnitt.html",
+   "fr": "fr/section-cable-pompe-a-chaleur.html",
+   "es": "es/seccion-cable-bomba-de-calor.html",
+   "it": "it/sezione-cavo-pompa-di-calore.html",
+   "pl": "pl/przekroj-przewodu-pompa-ciepla.html",
+   "pt": "pt/bitola-cabo-bomba-de-calor.html",
+   "tr": "tr/isi-pompasi-kablo-kesiti.html",
+   "nl": "nl/kabeldikte-warmtepomp.html"
+  }
+ },
+ "sauna-heater": {
+  "app": "Cable Calc",
+  "en": "sauna-heater-cable-size.html",
+  "slugs": {
+   "de": "de/saunaofen-kabelquerschnitt.html",
+   "fr": "fr/section-cable-poele-sauna.html",
+   "es": "es/seccion-cable-calentador-sauna.html",
+   "it": "it/sezione-cavo-stufa-sauna.html",
+   "pl": "pl/przekroj-przewodu-piec-do-sauny.html",
+   "pt": "pt/bitola-cabo-aquecedor-sauna.html",
+   "tr": "tr/sauna-isitici-kablo-kesiti.html",
+   "nl": "nl/kabeldikte-saunakachel.html"
+  }
+ },
+ "dog-pregnancy": {
+  "app": "Sire & Dam",
+  "en": "dog-pregnancy-calculator.html",
+  "existing": {
+   "de": "de/hund-traechtigkeit-rechner.html",
+   "fr": "fr/calcul-gestation-chienne.html",
+   "es": "es/calculadora-gestacion-perra.html",
+   "it": "it/calcolo-gravidanza-cane.html",
+   "nl": "nl/drachtigheid-hond-berekenen.html",
+   "pl": "pl/kalkulator-ciazy-suki.html",
+   "pt": "pt/calculadora-gestacao-cadela.html"
+  }
+ },
+ "dog-heat-cycle": {
+  "app": "Sire & Dam",
+  "en": "dog-heat-cycle-calculator.html",
+  "slugs": {
+   "de": "de/laeufigkeit-hund-rechner.html",
+   "fr": "fr/calcul-chaleurs-chienne.html",
+   "es": "es/calculadora-celo-perra.html",
+   "it": "it/calcolo-calore-cagna.html",
+   "nl": "nl/loopsheid-hond-berekenen.html",
+   "pl": "pl/kalkulator-cieczki-suki.html",
+   "pt": "pt/calculadora-cio-cadela.html"
+  }
+ },
+ "puppy-weight": {
+  "app": "Sire & Dam",
+  "en": "puppy-weight-gain-calculator.html",
+  "slugs": {
+   "de": "de/welpen-gewichtszunahme-rechner.html",
+   "fr": "fr/calcul-prise-de-poids-chiot.html",
+   "es": "es/calculadora-aumento-peso-cachorro.html",
+   "it": "it/calcolo-crescita-peso-cucciolo.html",
+   "nl": "nl/gewichtstoename-pup-berekenen.html",
+   "pl": "pl/kalkulator-przyrostu-wagi-szczeniat.html",
+   "pt": "pt/calculadora-ganho-de-peso-filhote.html"
+  }
+ },
+ "hatch-date": {
+  "app": "Hatch Day",
+  "en": "hatch-date-calculator.html",
+  "existing": {
+   "de": "de/brutrechner.html",
+   "pt": "pt/calculadora-chocadeira.html"
+  },
+  "slugs": {
+   "es": "es/calculadora-incubacion-huevos.html",
+   "fr": "fr/calcul-date-eclosion.html",
+   "it": "it/calcolo-schiusa-uova.html",
+   "nl": "nl/broedkalender-eieren.html",
+   "pl": "pl/kalkulator-wylegu-jaj.html",
+   "tr": "tr/kulucka-tarihi-hesaplama.html",
+   "id": "id/kalkulator-penetasan-telur.html"
+  }
+ },
+ "rabbit-gestation": {
+  "app": "Nestbox",
+  "en": "rabbit-gestation-calculator.html",
+  "slugs": {
+   "de": "de/kaninchen-tragzeit-rechner.html",
+   "fr": "fr/calcul-gestation-lapine.html",
+   "es": "es/calculadora-gestacion-coneja.html",
+   "it": "it/calcolo-gravidanza-coniglia.html",
+   "nl": "nl/draagtijd-konijn-berekenen.html",
+   "pl": "pl/kalkulator-ciazy-krolicy.html",
+   "pt": "pt/calculadora-gestacao-coelha.html",
+   "cs": "cs/kalkulacka-brezosti-kralice.html",
+   "hu": "hu/nyul-vemhesseg-kalkulator.html",
+   "sv": "sv/kanin-draktighet-kalkylator.html",
+   "da": "da/kanin-draegtighed-beregner.html"
+  }
+ },
+ "baby-rabbit-age": {
+  "app": "Nestbox",
+  "en": "baby-rabbit-age-calculator.html",
+  "slugs": {
+   "de": "de/kaninchenbaby-alter-rechner.html",
+   "fr": "fr/calcul-age-lapereau.html",
+   "es": "es/calculadora-edad-gazapo.html",
+   "it": "it/calcolo-eta-coniglietto.html",
+   "nl": "nl/leeftijd-jong-konijn-berekenen.html",
+   "pl": "pl/kalkulator-wieku-kroliczat.html",
+   "pt": "pt/calculadora-idade-filhote-coelho.html",
+   "cs": "cs/kalkulacka-veku-kralicat.html",
+   "hu": "hu/nyuszi-kor-kalkulator.html",
+   "sv": "sv/kaninunge-alder-kalkylator.html",
+   "da": "da/kaninunge-alder-beregner.html"
+  }
+ },
+ "vinted-fees": {
+  "app": "Relisto",
+  "en": "vinted-fees-calculator.html",
+  "existing": {
+   "fr": "fr/calcul-frais-vinted.html",
+   "de": "de/vinted-gebuehren-rechner.html",
+   "it": "it/calcolo-commissione-vinted.html",
+   "es": "es/calculadora-tasa-vinted.html",
+   "pl": "pl/kalkulator-oplat-vinted.html"
+  },
+  "slugs": {
+   "nl": "nl/vinted-kosten-berekenen.html",
+   "cs": "cs/vinted-poplatky-kalkulacka.html",
+   "lt": "lt/vinted-mokesciu-skaiciuokle.html",
+   "pt-PT": "pt/calculadora-taxas-vinted.html"
+  }
+ },
+ "ebay-fee": {
+  "app": "Relisto",
+  "en": "ebay-fee-calculator.html",
+  "existing": {
+   "fr": "fr/calcul-frais-ebay.html",
+   "de": "de/ebay-gebuehren-rechner.html",
+   "it": "it/calcolo-commissioni-ebay.html",
+   "es": "es/calculadora-comisiones-ebay.html"
+  },
+  "slugs": {
+   "pl": "pl/kalkulator-oplat-ebay.html",
+   "nl": "nl/ebay-kosten-berekenen.html",
+   "cs": "cs/ebay-poplatky-kalkulacka.html",
+   "lt": "lt/ebay-mokesciu-skaiciuokle.html",
+   "pt-PT": "pt/calculadora-taxas-ebay.html"
+  }
+ },
+ "resale-profit": {
+  "app": "Relisto",
+  "en": "resale-profit-calculator.html",
+  "slugs": {
+   "de": "de/wiederverkauf-gewinn-rechner.html",
+   "fr": "fr/calcul-benefice-revente.html",
+   "it": "it/calcolo-profitto-rivendita.html",
+   "es": "es/calculadora-beneficio-reventa.html",
+   "pl": "pl/kalkulator-zysku-odsprzedazy.html",
+   "nl": "nl/doorverkoop-winst-berekenen.html",
+   "cs": "cs/kalkulacka-zisku-z-prodeje.html",
+   "lt": "lt/perpardavimo-pelno-skaiciuokle.html",
+   "pt-PT": "pt/calculadora-lucro-revenda.html"
+  }
+ },
+ "daily-budget": {
+  "app": "Daily Budget",
+  "en": "daily-budget-calculator.html",
+  "slugs": {
+   "de": "de/tagesbudget-rechner.html",
+   "es": "es/calculadora-presupuesto-diario.html",
+   "fr": "fr/calcul-budget-journalier.html",
+   "id": "id/kalkulator-anggaran-harian.html",
+   "it": "it/calcolo-budget-giornaliero.html",
+   "ja": "ja/daily-budget-calculator.html",
+   "ko": "ko/daily-budget-calculator.html",
+   "nl": "nl/dagbudget-berekenen.html",
+   "pl": "pl/kalkulator-budzetu-dziennego.html",
+   "pt": "pt/calculadora-orcamento-diario.html",
+   "ru": "ru/kalkulyator-dnevnogo-byudzheta.html",
+   "tr": "tr/gunluk-butce-hesaplama.html"
+  }
+ },
+ "days-until": {
+  "app": "Days Until",
+  "en": "days-until-calculator.html",
+  "slugs": {
+   "de": "de/tage-bis-rechner.html",
+   "es": "es/calculadora-dias-hasta.html",
+   "fi": "fi/paivia-jaljella-laskuri.html",
+   "fr": "fr/calcul-jours-restants.html",
+   "it": "it/calcolo-giorni-mancanti.html",
+   "nl": "nl/dagen-tot-berekenen.html",
+   "pl": "pl/kalkulator-ile-dni-do.html",
+   "pt": "pt/calculadora-dias-ate.html",
+   "tr": "tr/kac-gun-kaldi-hesaplama.html"
+  }
+ },
+ "app-multitimer": {
+  "app": "MultiTimer",
+  "en": "multitimer.html",
+  "slugs": {
+   "de": "de/multitimer.html",
+   "es": "es/multitimer.html",
+   "fi": "fi/multitimer.html",
+   "fr": "fr/multitimer.html",
+   "id": "id/multitimer.html",
+   "it": "it/multitimer.html",
+   "ja": "ja/multitimer.html",
+   "ko": "ko/multitimer.html",
+   "nl": "nl/multitimer.html",
+   "pl": "pl/multitimer.html",
+   "pt": "pt/multitimer.html",
+   "ru": "ru/multitimer.html",
+   "tr": "tr/multitimer.html"
+  }
+ },
+ "app-days-until": {
+  "app": "Days Until",
+  "en": "days-until.html",
+  "slugs": {
+   "de": "de/days-until.html",
+   "es": "es/days-until.html",
+   "fi": "fi/days-until.html",
+   "fr": "fr/days-until.html",
+   "it": "it/days-until.html",
+   "nl": "nl/days-until.html",
+   "pl": "pl/days-until.html",
+   "pt": "pt/days-until.html",
+   "tr": "tr/days-until.html"
+  }
+ },
+ "app-daily-budget": {
+  "app": "Daily Budget",
+  "en": "daily-budget.html",
+  "slugs": {
+   "de": "de/daily-budget.html",
+   "es": "es/daily-budget.html",
+   "fr": "fr/daily-budget.html",
+   "id": "id/daily-budget.html",
+   "it": "it/daily-budget.html",
+   "ja": "ja/daily-budget.html",
+   "ko": "ko/daily-budget.html",
+   "nl": "nl/daily-budget.html",
+   "pl": "pl/daily-budget.html",
+   "pt": "pt/daily-budget.html",
+   "ru": "ru/daily-budget.html",
+   "tr": "tr/daily-budget.html"
+  }
+ },
+ "app-cable-calc": {
+  "app": "Cable Calc",
+  "en": "cable-calc.html",
+  "slugs": {
+   "de": "de/cable-calc.html",
+   "es": "es/cable-calc.html",
+   "fr": "fr/cable-calc.html",
+   "it": "it/cable-calc.html",
+   "nl": "nl/cable-calc.html",
+   "pl": "pl/cable-calc.html",
+   "pt": "pt/cable-calc.html",
+   "tr": "tr/cable-calc.html"
+  }
+ },
+ "app-relisto": {
+  "app": "Relisto",
+  "en": "relisto.html",
+  "slugs": {
+   "de": "de/relisto.html",
+   "fr": "fr/relisto.html",
+   "it": "it/relisto.html",
+   "es": "es/relisto.html",
+   "pl": "pl/relisto.html",
+   "nl": "nl/relisto.html",
+   "cs": "cs/relisto.html",
+   "lt": "lt/relisto.html",
+   "pt-PT": "pt/relisto.html"
+  }
+ },
+ "app-endly": {
+  "app": "Endly",
+  "en": "endly.html",
+  "slugs": {
+   "de": "de/endly.html",
+   "fr": "fr/endly.html",
+   "es": "es/endly.html",
+   "it": "it/endly.html"
+  }
+ },
+ "app-hatch-day": {
+  "app": "Hatch Day",
+  "en": "hatch-day.html",
+  "slugs": {
+   "de": "de/hatch-day.html",
+   "fr": "fr/hatch-day.html",
+   "es": "es/hatch-day.html",
+   "it": "it/hatch-day.html",
+   "pt": "pt/hatch-day.html",
+   "nl": "nl/hatch-day.html",
+   "pl": "pl/hatch-day.html",
+   "tr": "tr/hatch-day.html",
+   "id": "id/hatch-day.html"
+  }
+ },
+ "app-sire-dam": {
+  "app": "Sire & Dam",
+  "en": "sire-dam.html",
+  "slugs": {
+   "de": "de/sire-dam.html",
+   "fr": "fr/sire-dam.html",
+   "es": "es/sire-dam.html",
+   "it": "it/sire-dam.html",
+   "nl": "nl/sire-dam.html",
+   "pl": "pl/sire-dam.html",
+   "pt": "pt/sire-dam.html"
+  }
+ },
+ "app-nestbox": {
+  "app": "Nestbox",
+  "en": "nestbox.html",
+  "slugs": {
+   "de": "de/nestbox.html",
+   "fr": "fr/nestbox.html",
+   "es": "es/nestbox.html",
+   "it": "it/nestbox.html",
+   "nl": "nl/nestbox.html",
+   "pl": "pl/nestbox.html",
+   "pt": "pt/nestbox.html",
+   "cs": "cs/nestbox.html",
+   "hu": "hu/nestbox.html",
+   "sv": "sv/nestbox.html",
+   "da": "da/nestbox.html"
+  }
+ },
+ "app-nebari": {
+  "app": "Nebari",
+  "en": "nebari.html",
+  "slugs": {
+   "de": "de/nebari.html",
+   "fr": "fr/nebari.html",
+   "es": "es/nebari.html",
+   "it": "it/nebari.html",
+   "nl": "nl/nebari.html",
+   "pl": "pl/nebari.html",
+   "pt": "pt/nebari.html"
+  }
+ },
+ "app-rhythm-trainer": {
+  "app": "Rhythm Trainer",
+  "en": "rhythm-trainer.html",
+  "slugs": {
+   "de": "de/rhythm-trainer.html",
+   "es": "es/rhythm-trainer.html",
+   "fi": "fi/rhythm-trainer.html",
+   "fr": "fr/rhythm-trainer.html",
+   "id": "id/rhythm-trainer.html",
+   "it": "it/rhythm-trainer.html",
+   "ja": "ja/rhythm-trainer.html",
+   "ko": "ko/rhythm-trainer.html",
+   "nl": "nl/rhythm-trainer.html",
+   "pl": "pl/rhythm-trainer.html",
+   "pt": "pt/rhythm-trainer.html",
+   "ru": "ru/rhythm-trainer.html",
+   "tr": "tr/rhythm-trainer.html"
+  }
+ },
+ "app-shadow-match": {
+  "app": "Shadow Match",
+  "en": "shadow-match.html",
+  "slugs": {
+   "de": "de/shadow-match.html",
+   "es": "es/shadow-match.html",
+   "fr": "fr/shadow-match.html",
+   "id": "id/shadow-match.html",
+   "it": "it/shadow-match.html",
+   "ja": "ja/shadow-match.html",
+   "ko": "ko/shadow-match.html",
+   "nl": "nl/shadow-match.html",
+   "pl": "pl/shadow-match.html",
+   "pt": "pt/shadow-match.html",
+   "ru": "ru/shadow-match.html",
+   "tr": "tr/shadow-match.html"
+  }
+ },
+ "vinted-best-time": {
+  "app": "Relisto",
+  "en": "best-time-to-post-on-vinted.html",
+  "existing": {
+   "fr": "fr/meilleur-moment-pour-poster-sur-vinted.html"
+  },
+  "slugs": {
+   "de": "de/beste-zeit-vinted-einstellen.html",
+   "it": "it/orario-migliore-pubblicare-vinted.html",
+   "es": "es/mejor-hora-publicar-vinted.html",
+   "pl": "pl/najlepsza-pora-wystawiania-vinted.html",
+   "nl": "nl/beste-tijd-vinted-plaatsen.html",
+   "cs": "cs/nejlepsi-cas-pridat-vinted.html",
+   "lt": "lt/geriausias-laikas-kelti-vinted.html",
+   "pt-PT": "pt/melhor-hora-publicar-vinted.html"
+  }
+ },
+ "ebay-hmrc": {
+  "app": "Relisto",
+  "en": "ebay-uk-hmrc-reporting.html",
+  "slugs": {
+   "de": "de/ebay-uk-hmrc-meldung.html",
+   "fr": "fr/ebay-uk-declaration-hmrc.html",
+   "it": "it/ebay-uk-segnalazione-hmrc.html",
+   "es": "es/ebay-uk-informe-hmrc.html",
+   "pl": "pl/ebay-uk-zglaszanie-hmrc.html",
+   "nl": "nl/ebay-uk-hmrc-melding.html",
+   "cs": "cs/ebay-uk-hlaseni-hmrc.html",
+   "lt": "lt/ebay-uk-hmrc-ataskaitos.html",
+   "pt-PT": "pt/ebay-uk-comunicacao-hmrc.html"
+  }
+ },
+ "vinted-dac7": {
+  "app": "Relisto",
+  "en": "vinted-dac7-limit.html",
+  "existing": {
+   "de": "de/dac7-vinted-finanzamt.html",
+   "fr": "fr/dac7-vinted-impots.html",
+   "es": "es/dac7-vinted-hacienda.html",
+   "it": "it/dac7-vinted-agenzia-entrate.html"
+  },
+  "slugs": {
+   "pl": "pl/dac7-vinted-limit.html",
+   "nl": "nl/dac7-vinted-grens.html",
+   "cs": "cs/dac7-vinted-limit.html",
+   "lt": "lt/dac7-vinted-riba.html",
+   "pt-PT": "pt/dac7-vinted-limite.html"
+  }
+ },
+ "vinted-description": {
+  "app": "Relisto",
+  "en": "how-to-write-a-vinted-description.html",
+  "slugs": {
+   "de": "de/vinted-beschreibung-schreiben.html",
+   "fr": "fr/rediger-description-vinted.html",
+   "it": "it/scrivere-descrizione-vinted.html",
+   "es": "es/escribir-descripcion-vinted.html",
+   "pl": "pl/jak-napisac-opis-vinted.html",
+   "nl": "nl/vinted-beschrijving-schrijven.html",
+   "cs": "cs/jak-napsat-popis-vinted.html",
+   "lt": "lt/kaip-parasyti-vinted-aprasyma.html",
+   "pt-PT": "pt/escrever-descricao-vinted.html"
+  }
+ },
+ "endo-apps-compared": {
+  "app": "Endly",
+  "en": "endometriosis-tracker-apps-compared.html",
+  "slugs": {
+   "de": "de/endometriose-tracker-apps-vergleich.html",
+   "fr": "fr/comparatif-applis-suivi-endometriose.html",
+   "es": "es/comparativa-apps-endometriosis.html",
+   "it": "it/confronto-app-endometriosi.html"
+  }
+ },
+ "candling": {
+  "app": "Hatch Day",
+  "en": "candling-guide.html",
+  "slugs": {
+   "de": "de/eier-schieren-anleitung.html",
+   "fr": "fr/mirage-des-oeufs-guide.html",
+   "es": "es/guia-ovoscopia-huevos.html",
+   "it": "it/speratura-uova-guida.html",
+   "pt": "pt/guia-ovoscopia-ovos.html",
+   "nl": "nl/eieren-schouwen-gids.html",
+   "pl": "pl/przeswietlanie-jaj-poradnik.html",
+   "tr": "tr/yumurta-isik-kontrolu-rehberi.html",
+   "id": "id/panduan-candling-telur.html"
+  }
+ },
+ "incubator-humidity": {
+  "app": "Hatch Day",
+  "en": "incubator-humidity-guide.html",
+  "slugs": {
+   "de": "de/luftfeuchtigkeit-brutmaschine.html",
+   "fr": "fr/humidite-couveuse-guide.html",
+   "es": "es/humedad-incubadora-guia.html",
+   "it": "it/umidita-incubatrice-guida.html",
+   "pt": "pt/umidade-chocadeira-guia.html",
+   "nl": "nl/luchtvochtigheid-broedmachine.html",
+   "pl": "pl/wilgotnosc-inkubatora-poradnik.html",
+   "tr": "tr/kulucka-makinesi-nem-rehberi.html",
+   "id": "id/panduan-kelembapan-inkubator.html"
+  }
+ },
+ "quail": {
+  "app": "Hatch Day",
+  "en": "quail-incubation.html",
+  "slugs": {
+   "de": "de/wachteleier-ausbrueten.html",
+   "fr": "fr/incubation-oeufs-caille.html",
+   "es": "es/incubacion-huevos-codorniz.html",
+   "it": "it/incubazione-uova-quaglia.html",
+   "pt": "pt/incubacao-ovos-codorna.html",
+   "nl": "nl/kwarteleieren-uitbroeden.html",
+   "pl": "pl/inkubacja-jaj-przepiorczych.html",
+   "tr": "tr/bildircin-yumurtasi-kulucka.html",
+   "id": "id/penetasan-telur-puyuh.html"
+  }
+ },
+ "incubation-chart": {
+  "app": "Hatch Day",
+  "en": "incubation-chart.html",
+  "slugs": {
+   "de": "de/bruttabelle.html",
+   "fr": "fr/tableau-incubation.html",
+   "es": "es/tabla-incubacion.html",
+   "it": "it/tabella-incubazione.html",
+   "pt": "pt/tabela-incubacao.html",
+   "nl": "nl/broedtabel.html",
+   "pl": "pl/tabela-inkubacji.html",
+   "tr": "tr/kulucka-tablosu.html",
+   "id": "id/tabel-inkubasi.html"
+  }
+ },
+ "progesterone-chart": {
+  "app": "Sire & Dam",
+  "en": "dog-progesterone-levels-chart.html",
+  "slugs": {
+   "de": "de/progesteronwerte-huendin-tabelle.html",
+   "fr": "fr/taux-progesterone-chienne-tableau.html",
+   "es": "es/niveles-progesterona-perra-tabla.html",
+   "it": "it/livelli-progesterone-cagna-tabella.html",
+   "nl": "nl/progesteronwaarden-teef-tabel.html",
+   "pl": "pl/poziom-progesteronu-suki-tabela.html",
+   "pt": "pt/niveis-progesterona-cadela-tabela.html"
+  }
+ },
+ "rabbit-pedigree": {
+  "app": "Nestbox",
+  "en": "rabbit-pedigree-template.html",
+  "slugs": {
+   "de": "de/kaninchen-stammbaum-vorlage.html",
+   "fr": "fr/modele-pedigree-lapin.html",
+   "es": "es/plantilla-pedigri-conejo.html",
+   "it": "it/modello-pedigree-coniglio.html",
+   "nl": "nl/stamboom-konijn-sjabloon.html",
+   "pl": "pl/rodowod-krolika-szablon.html",
+   "pt": "pt/modelo-pedigree-coelho.html",
+   "cs": "cs/rodokmen-kralika-sablona.html",
+   "hu": "hu/nyul-torzskonyv-sablon.html",
+   "sv": "sv/kanin-stamtavla-mall.html",
+   "da": "da/kanin-stamtavle-skabelon.html"
+  }
+ },
+ "odd-time": {
+  "app": "Rhythm Trainer",
+  "en": "odd-time-signatures.html",
+  "slugs": {
+   "de": "de/ungerade-taktarten.html",
+   "es": "es/compases-irregulares.html",
+   "fi": "fi/epasymmetriset-tahtilajit.html",
+   "fr": "fr/mesures-asymetriques.html",
+   "id": "id/birama-ganjil.html",
+   "it": "it/tempi-dispari.html",
+   "ja": "ja/henshi-hyoshi.html",
+   "ko": "ko/byeonbakja.html",
+   "nl": "nl/oneven-maatsoorten.html",
+   "pl": "pl/nieparzyste-metrum.html",
+   "pt": "pt/compassos-irregulares.html",
+   "ru": "ru/nechetnye-razmery.html",
+   "tr": "tr/aksak-olculer.html"
+  }
+ }
 }
