@@ -412,10 +412,10 @@ NAMES = {'de': 'German', 'fr': 'French', 'es': 'Spanish', 'it': 'Italian', 'nl':
 
 
 def llms():
-    """One line per calculator in llms.txt listing its other-language pages (between i18n markers)."""
+    """One line per translated page group (app pages, guides, calculators) in llms.txt (between i18n markers)."""
     f = os.path.join(SITE, 'llms.txt')
     s = open(f, encoding='utf-8').read()
-    lines = ['<!-- i18n calculators -->', '## Calculators in other languages', '']
+    lines = ['<!-- i18n calculators -->', '## App pages, guides and calculators in other languages', '']
     for g in GROUPS.values():
         paths = {k: p for k, p in lang_paths(g).items() if k != 'en' and os.path.exists(os.path.join(SITE, p))}
         if not paths:

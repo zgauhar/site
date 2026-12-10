@@ -7,6 +7,19 @@
 <meta name="description" content="How to count odd time signatures: groupings for 5/4, 7/4, 5/8, 7/8 and 9/8 with examples, a free odd-meter click track and practice tips.">
 <link rel="canonical" href="https://www.mintwavestudio.com/odd-time-signatures.html">
 <link rel="alternate" hreflang="en" href="https://www.mintwavestudio.com/odd-time-signatures.html">
+<link rel="alternate" hreflang="de" href="https://www.mintwavestudio.com/de/ungerade-taktarten.html">
+<link rel="alternate" hreflang="es" href="https://www.mintwavestudio.com/es/compases-irregulares.html">
+<link rel="alternate" hreflang="fi" href="https://www.mintwavestudio.com/fi/epasymmetriset-tahtilajit.html">
+<link rel="alternate" hreflang="fr" href="https://www.mintwavestudio.com/fr/mesures-asymetriques.html">
+<link rel="alternate" hreflang="id" href="https://www.mintwavestudio.com/id/birama-ganjil.html">
+<link rel="alternate" hreflang="it" href="https://www.mintwavestudio.com/it/tempi-dispari.html">
+<link rel="alternate" hreflang="ja" href="https://www.mintwavestudio.com/ja/henshi-hyoshi.html">
+<link rel="alternate" hreflang="ko" href="https://www.mintwavestudio.com/ko/byeonbakja.html">
+<link rel="alternate" hreflang="nl" href="https://www.mintwavestudio.com/nl/oneven-maatsoorten.html">
+<link rel="alternate" hreflang="pl" href="https://www.mintwavestudio.com/pl/nieparzyste-metrum.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.mintwavestudio.com/pt/compassos-irregulares.html">
+<link rel="alternate" hreflang="ru" href="https://www.mintwavestudio.com/ru/nechetnye-razmery.html">
+<link rel="alternate" hreflang="tr" href="https://www.mintwavestudio.com/tr/aksak-olculer.html">
 <link rel="alternate" hreflang="x-default" href="https://www.mintwavestudio.com/odd-time-signatures.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MintWave Studio">
@@ -79,8 +92,10 @@ and practise until the long group stops tripping you up.</p>
 <p>Start slow (60–80 BPM), count the groups out loud, clap or tap the accents, then speed up only when you can play several clean bars in a row. Rhythm Trainer scores each tap to the millisecond so you can see if you're rushing the short groups.</p>
 <p class="note updated">Last updated: <time datetime="2026-10-26">October 26, 2026</time></p>
 </main>
+<script type="application/json" id="ot-i18n">{"play": "Play", "stop": "Stop", "noAudio": "Audio not supported"}</script>
 <script>
 (() => {
+  const T = JSON.parse(document.getElementById("ot-i18n").textContent);
   const METERS = { "5/4": [4, [3, 2]], "7/4": [4, [4, 3]], "5/8": [8, [3, 2]], "6/8": [8, [3, 3]], "7/8": [8, [2, 2, 3]], "9/8": [8, [2, 2, 2, 3]] };
   const root = document.getElementById("ot"), dots = document.getElementById("ot-dots"), btn = document.getElementById("ot-btn");
   let ctx = null, timer = 0, next = 0, step = 0, playing = false, queue = [];
@@ -120,17 +135,17 @@ and practise until the long group stops tripping you up.</p>
   }
   function stop() {
     playing = false; clearInterval(timer); queue = [];
-    btn.textContent = "Play";
+    btn.textContent = T.play;
     dots.querySelectorAll(".beat").forEach(d => d.classList.remove("on"));
   }
   btn.addEventListener("click", () => {
     if (playing) return stop();
     const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) { btn.textContent = "Audio not supported"; return; }
+    if (!AC) { btn.textContent = T.noAudio; return; }
     ctx = ctx || new AC();
     ctx.resume();
     playing = true; step = 0; next = ctx.currentTime + 0.1;
-    btn.textContent = "Stop";
+    btn.textContent = T.stop;
     timer = setInterval(schedule, 25);
   });
   root.querySelector("[name=m]").addEventListener("change", () => { step = 0; queue = []; drawDots(); });

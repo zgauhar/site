@@ -8,6 +8,15 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://www.mintwavestudio.com/how-to-write-a-vinted-description.html">
 <link rel="alternate" hreflang="en" href="https://www.mintwavestudio.com/how-to-write-a-vinted-description.html">
+<link rel="alternate" hreflang="cs" href="https://www.mintwavestudio.com/cs/jak-napsat-popis-vinted.html">
+<link rel="alternate" hreflang="de" href="https://www.mintwavestudio.com/de/vinted-beschreibung-schreiben.html">
+<link rel="alternate" hreflang="es" href="https://www.mintwavestudio.com/es/escribir-descripcion-vinted.html">
+<link rel="alternate" hreflang="fr" href="https://www.mintwavestudio.com/fr/rediger-description-vinted.html">
+<link rel="alternate" hreflang="it" href="https://www.mintwavestudio.com/it/scrivere-descrizione-vinted.html">
+<link rel="alternate" hreflang="lt" href="https://www.mintwavestudio.com/lt/kaip-parasyti-vinted-aprasyma.html">
+<link rel="alternate" hreflang="nl" href="https://www.mintwavestudio.com/nl/vinted-beschrijving-schrijven.html">
+<link rel="alternate" hreflang="pl" href="https://www.mintwavestudio.com/pl/jak-napisac-opis-vinted.html">
+<link rel="alternate" hreflang="pt-PT" href="https://www.mintwavestudio.com/pt/escrever-descricao-vinted.html">
 <link rel="alternate" hreflang="x-default" href="https://www.mintwavestudio.com/how-to-write-a-vinted-description.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MintWave Studio">
@@ -183,6 +192,7 @@ Great for a desk or shelf. Collection only or posted well wrapped.</div>
 <p>No. Only describe the item you are selling. Marketplace rules forbid misleading keywords such as brands the item is not.</p>
 <p class="note">MintWave Studio is not affiliated with Vinted, eBay or any marketplace. Names only describe where people sell. Fees and laws can change.</p>
 <p class="note updated">Last updated <time datetime="2026-11-18">November 18, 2026</time></p>
+<script type="application/json" id="vd-i18n">{"copied": "Copied"}</script>
 <script>
 document.addEventListener("click", async e => {
   const b = e.target.closest("button[data-copy]"); if (!b) return;
@@ -190,7 +200,7 @@ document.addEventListener("click", async e => {
   try { await navigator.clipboard.writeText(txt); } catch (_) {
     const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
   }
-  const old = b.textContent; b.textContent = "Copied"; setTimeout(() => { b.textContent = old; }, 1500);
+  const old = b.textContent; b.textContent = JSON.parse(document.getElementById("vd-i18n").textContent).copied; setTimeout(() => { b.textContent = old; }, 1500);
 });
 </script>
 </main>
