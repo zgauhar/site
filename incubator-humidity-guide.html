@@ -7,6 +7,15 @@
 <meta name="description" content="What humidity to use in an egg incubator: reading the air cell, the 13 % weight-loss rule with a calculator, the dry hatch method and hygrometer calibration.">
 <link rel="canonical" href="https://www.mintwavestudio.com/incubator-humidity-guide.html">
 <link rel="alternate" hreflang="en" href="https://www.mintwavestudio.com/incubator-humidity-guide.html">
+<link rel="alternate" hreflang="de" href="https://www.mintwavestudio.com/de/luftfeuchtigkeit-brutmaschine.html">
+<link rel="alternate" hreflang="es" href="https://www.mintwavestudio.com/es/humedad-incubadora-guia.html">
+<link rel="alternate" hreflang="fr" href="https://www.mintwavestudio.com/fr/humidite-couveuse-guide.html">
+<link rel="alternate" hreflang="id" href="https://www.mintwavestudio.com/id/panduan-kelembapan-inkubator.html">
+<link rel="alternate" hreflang="it" href="https://www.mintwavestudio.com/it/umidita-incubatrice-guida.html">
+<link rel="alternate" hreflang="nl" href="https://www.mintwavestudio.com/nl/luchtvochtigheid-broedmachine.html">
+<link rel="alternate" hreflang="pl" href="https://www.mintwavestudio.com/pl/wilgotnosc-inkubatora-poradnik.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.mintwavestudio.com/pt/umidade-chocadeira-guia.html">
+<link rel="alternate" hreflang="tr" href="https://www.mintwavestudio.com/tr/kulucka-makinesi-nem-rehberi.html">
 <link rel="alternate" hreflang="x-default" href="https://www.mintwavestudio.com/incubator-humidity-guide.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MintWave Studio">
@@ -68,8 +77,10 @@ weights and the calculator compares the loss with the 13 % target.</p>
   </label>
   <div class="calc-result" aria-live="polite"></div>
 </div>
+<script type="application/json" id="hum-i18n">{"ok": "On track. Keep the humidity where it is.", "low": "Losing too little water. Lower the humidity a little (about 5 %) and check again in 3–4 days.", "high": "Losing too much water. Raise the humidity a little (about 5 %) and check again in 3–4 days.", "lost": "Weight lost so far", "target": "Target for day {d}", "perDay": "Per day now"}</script>
 <script>
 (() => {
+  const T = JSON.parse(document.getElementById("hum-i18n").textContent);
   const box = document.getElementById("weight-calc");
   const q = n => box.querySelector(`[name="${n}"]`);
   const out = box.querySelector(".calc-result");
@@ -81,13 +92,13 @@ weights and the calculator compares the loss with the 13 % target.</p>
     const target = 13 * Math.min(day, lock) / lock;
     const diff = loss - target;
     let verdict;
-    if (Math.abs(diff) <= 1.5) verdict = "On track. Keep the humidity where it is.";
-    else if (diff < 0) verdict = "Losing too little water. Lower the humidity a little (about 5 %) and check again in 3–4 days.";
-    else verdict = "Losing too much water. Raise the humidity a little (about 5 %) and check again in 3–4 days.";
+    if (Math.abs(diff) <= 1.5) verdict = T.ok;
+    else if (diff < 0) verdict = T.low;
+    else verdict = T.high;
     out.innerHTML = `<div class="targets">
-      <div class="target"><div class="k">Weight lost so far</div><div class="v">${loss.toFixed(1)} %</div></div>
-      <div class="target"><div class="k">Target for day ${day}</div><div class="v">${target.toFixed(1)} %</div></div>
-      <div class="target"><div class="k">Per day now</div><div class="v">${(loss / day).toFixed(2)} %</div></div>
+      <div class="target"><div class="k">${T.lost}</div><div class="v">${loss.toFixed(1)} %</div></div>
+      <div class="target"><div class="k">${T.target.replace("{d}", day)}</div><div class="v">${target.toFixed(1)} %</div></div>
+      <div class="target"><div class="k">${T.perDay}</div><div class="v">${(loss / day).toFixed(2)} %</div></div>
     </div><p><strong>${verdict}</strong></p>`;
   }
   box.addEventListener("input", run);

@@ -23,7 +23,14 @@ like = next((a.split('=', 1)[1] for a in sys.argv[1:] if a.startswith('--like=')
 group, lang, src = args[:3]
 g = T.GROUPS[group]
 en, _ = T.strings(open(os.path.join(T.SITE, g['en']), encoding='utf-8').read())
-have = T.load_t(group, like or lang)  # --like=de: align with the list `missing <group> de` prints
+if like:  # --like=de: align with what `missing <group> de` printed before this group had any de file
+    have = {}
+    for gname in sorted(os.listdir(T.I18N)):
+        f = os.path.join(T.I18N, gname, f'{like}.json')
+        if gname != group and os.path.isfile(f):
+            have.update({T.norm(k): v for k, v in json.load(open(f, encoding='utf-8')).items()})
+else:
+    have = T.load_t(group, lang)
 en = [x for x in en if x not in have]
 tr = json.load(open(src, encoding='utf-8'))
 if len(tr) != len(en):

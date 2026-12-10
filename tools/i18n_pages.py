@@ -351,7 +351,7 @@ def finish(page, g, lang, path, html_lang, locale, badge, hl):
             return m.group(0)
         target, frag = (val.split('#', 1) + [''])[:2]
         target_file = target.split('?')[0]
-        if target_file in links and lang in links[target_file]:
+        if target_file in links and lang in links[target_file] and os.path.exists(os.path.join(SITE, links[target_file][lang])):
             target = links[target_file][lang] + target[len(target_file):]
         if target.startswith('./'):
             target = target[2:]
