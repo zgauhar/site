@@ -115,7 +115,7 @@ if (appsSection) {
       url: SITE + link,
       image: SITE + icon,
       applicationCategory: CATEGORY[name] || "UtilitiesApplication",
-      operatingSystem: ["Hatch Day", "Relisto", "Endly", "Zip Quest"].includes(name) ? "Android, iOS" : "Android",
+      operatingSystem: ["Hatch Day", "Relisto", "Endly", "Zip Quest", "Nestbox"].includes(name) ? "Android, iOS" : "Android",
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       publisher: { "@id": SITE + "#org" }
     });

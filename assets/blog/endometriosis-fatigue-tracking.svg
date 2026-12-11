@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A low battery icon beside a week of logged sleep hours, pain scores and fatigue days for endometriosis">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7d9d4"/><stop offset="1" stop-color="#eaa99f"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="80" r="190" fill="#fff" opacity=".18"/><circle cx="90" cy="600" r="150" fill="#fff" opacity=".18"/>
+<g transform="translate(110 170)"><rect x="0" y="0" width="300" height="160" rx="30" fill="#fff"/><rect x="300" y="50" width="26" height="60" rx="8" fill="#fff"/><rect x="22" y="22" width="70" height="116" rx="16" fill="#e9857d"/><rect x="104" y="22" width="70" height="116" rx="16" fill="#f4ece9"/><rect x="186" y="22" width="70" height="116" rx="16" fill="#f4ece9"/></g>
+<text x="110" y="400" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="52" fill="#5e2232">Endo fatigue</text>
+<text x="110" y="450" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="26" fill="#7a3446">Log energy, sleep,</text><text x="110" y="486" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="26" fill="#7a3446">pain and bleeding</text>
+<rect x="560" y="110" width="560" height="430" rx="30" fill="#fff"/>
+<text x="600" y="170" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#9b3d52">This week</text>
+<g font-family="DM Sans,Arial,sans-serif" font-size="22" fill="#7a5a60" font-weight="500"><text x="600" y="250">Sleep</text><text x="600" y="340">Pain</text><text x="600" y="430">Fatigue</text>
+<g text-anchor="middle" font-size="18"><text x="725" y="505">M</text><text x="782" y="505">T</text><text x="839" y="505">W</text><text x="896" y="505">T</text><text x="953" y="505">F</text><text x="1010" y="505">S</text><text x="1067" y="505">S</text></g></g>
+<g fill="#b9a3d8"><rect x="705" y="210" width="40" height="40" rx="8"/><rect x="762" y="226" width="40" height="24" rx="8"/><rect x="819" y="234" width="40" height="16" rx="8"/><rect x="876" y="214" width="40" height="36" rx="8"/><rect x="933" y="206" width="40" height="44" rx="8"/><rect x="990" y="230" width="40" height="20" rx="8"/><rect x="1047" y="212" width="40" height="38" rx="8"/></g>
+<g fill="#e9857d"><rect x="705" y="322" width="40" height="18" rx="8"/><rect x="762" y="296" width="40" height="44" rx="8"/><rect x="819" y="290" width="40" height="50" rx="8"/><rect x="876" y="316" width="40" height="24" rx="8"/><rect x="933" y="326" width="40" height="14" rx="8"/><rect x="990" y="300" width="40" height="40" rx="8"/><rect x="1047" y="324" width="40" height="16" rx="8"/></g>
+<g><circle cx="725" cy="422" r="18" fill="#f4ece9"/><circle cx="782" cy="422" r="18" fill="#9b3d52"/><circle cx="839" cy="422" r="18" fill="#9b3d52"/><circle cx="896" cy="422" r="18" fill="#9b3d52"/><circle cx="953" cy="422" r="18" fill="#f4ece9"/><circle cx="1010" cy="422" r="18" fill="#9b3d52"/><circle cx="1067" cy="422" r="18" fill="#f4ece9"/></g>
+</svg>
