@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Three teacups and a French press, each with a countdown timer showing typical steeping and brewing times">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf1d8"/><stop offset="1" stop-color="#f6cf84"/></linearGradient>
+<g id="cup"><path d="M-80 -40 h160 v60 a80 80 0 0 1 -160 0 z" fill="#fff" stroke="#e8dcc4" stroke-width="4"/><path d="M80 -20 a30 30 0 0 1 0 60" fill="none" stroke="#fff" stroke-width="14"/><ellipse cx="0" cy="110" rx="110" ry="14" fill="#e8dcc4"/></g></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="560" r="200" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="600" y="95" font-size="48" fill="#172018">How long to steep</text></g>
+<g transform="translate(180 330)"><use href="#cup"/><ellipse cx="0" cy="-36" rx="76" ry="10" fill="#b7c96a"/></g>
+<g transform="translate(450 330)"><use href="#cup"/><ellipse cx="0" cy="-36" rx="76" ry="10" fill="#8a4a24"/></g>
+<g transform="translate(720 330)"><use href="#cup"/><ellipse cx="0" cy="-36" rx="76" ry="10" fill="#c8562e"/></g>
+<g transform="translate(990 300)"><rect x="-60" y="-110" width="120" height="200" rx="18" fill="#fff" opacity=".55" stroke="#55604f" stroke-width="5"/><rect x="-56" y="-30" width="112" height="116" rx="14" fill="#5a3a22"/><rect x="-4" y="-150" width="8" height="70" fill="#55604f"/><rect x="-40" y="-158" width="80" height="14" rx="7" fill="#55604f"/><path d="M60 -80 a40 50 0 0 1 0 110" fill="none" stroke="#55604f" stroke-width="10"/><ellipse cx="0" cy="140" rx="100" ry="14" fill="#e8dcc4"/></g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<g fill="#236a63" font-size="40"><text x="180" y="535">2:30</text><text x="450" y="535">4:00</text><text x="720" y="535">6:00</text><text x="990" y="535">4:00</text></g></g>
+<g font-family="DM Sans,Arial,sans-serif" font-weight="500" text-anchor="middle" font-size="24" fill="#55604f"><text x="180" y="575">Green</text><text x="450" y="575">Black</text><text x="720" y="575">Rooibos</text><text x="990" y="575">French press</text></g>
+</svg>

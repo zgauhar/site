@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="The same 2.5 mm² cable installed six ways, from conduit in an insulated wall to a tray in free air, with its current rating for each">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174a45"/><stop offset="1" stop-color="#236a63"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g opacity=".08" stroke="#fff" stroke-width="2"><path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/></g>
+<g font-family="Space Grotesk,DM Sans,Arial,sans-serif" font-weight="700" fill="#fff"><text x="70" y="95" font-size="46">One 2.5 mm² cable, six ratings</text></g>
+<g transform="translate(70 150)">
+ <!-- A1 -->
+ <g transform="translate(0 0)"><rect width="160" height="220" rx="18" fill="#f6e3a8"/><g stroke="#e0c46a" stroke-width="5" fill="none"><path d="M20 40 l30 20 l-30 20 M70 40 l30 20 l-30 20 M120 40 l30 20 l-30 20 M20 130 l30 20 l-30 20 M70 130 l30 20 l-30 20 M120 130 l30 20 l-30 20"/></g><circle cx="80" cy="110" r="38" fill="#fff" stroke="#c9d3cf" stroke-width="6"/><circle cx="68" cy="110" r="10" fill="#c46a3a"/><circle cx="92" cy="110" r="10" fill="#3a6ec4"/></g>
+ <!-- A2 -->
+ <g transform="translate(180 0)"><rect width="160" height="220" rx="18" fill="#f6e3a8"/><g stroke="#e0c46a" stroke-width="5" fill="none"><path d="M20 40 l30 20 l-30 20 M70 40 l30 20 l-30 20 M120 40 l30 20 l-30 20 M20 130 l30 20 l-30 20 M70 130 l30 20 l-30 20 M120 130 l30 20 l-30 20"/></g><circle cx="80" cy="110" r="38" fill="#fff" stroke="#c9d3cf" stroke-width="6"/><circle cx="80" cy="110" r="24" fill="#9aa5a1"/></g>
+ <!-- B1 -->
+ <g transform="translate(360 0)"><rect width="30" height="220" rx="6" fill="#b9c4c0"/><circle cx="90" cy="110" r="38" fill="#fff" stroke="#c9d3cf" stroke-width="6"/><circle cx="78" cy="110" r="10" fill="#c46a3a"/><circle cx="102" cy="110" r="10" fill="#3a6ec4"/></g>
+ <!-- B2 -->
+ <g transform="translate(540 0)"><rect width="30" height="220" rx="6" fill="#b9c4c0"/><circle cx="90" cy="110" r="38" fill="#fff" stroke="#c9d3cf" stroke-width="6"/><circle cx="90" cy="110" r="24" fill="#9aa5a1"/></g>
+ <!-- C -->
+ <g transform="translate(720 0)"><rect width="30" height="220" rx="6" fill="#b9c4c0"/><circle cx="56" cy="110" r="24" fill="#9aa5a1"/><path d="M30 80 h26 a30 30 0 0 1 0 60 h-26" fill="none" stroke="#f2b33d" stroke-width="6"/></g>
+ <!-- E -->
+ <g transform="translate(900 0)"><rect x="10" y="150" width="140" height="14" rx="4" fill="#b9c4c0"/><g fill="#174a45"><rect x="25" y="154" width="14" height="6"/><rect x="55" y="154" width="14" height="6"/><rect x="85" y="154" width="14" height="6"/><rect x="115" y="154" width="14" height="6"/></g><circle cx="80" cy="126" r="24" fill="#9aa5a1"/><g stroke="#fff" stroke-width="4" opacity=".6" fill="none"><path d="M40 70 q10 -15 0 -30 M80 70 q10 -15 0 -30 M120 70 q10 -15 0 -30"/></g></g>
+</g>
+<g font-family="Space Grotesk,DM Sans,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<g font-size="30" fill="#fff"><text x="150" y="420">A1</text><text x="330" y="420">A2</text><text x="500" y="420">B1</text><text x="680" y="420">B2</text><text x="860" y="420">C</text><text x="1050" y="420">E</text></g>
+<g font-size="36" fill="#f2b33d"><text x="150" y="480">19.5 A</text><text x="330" y="480">18.5 A</text><text x="500" y="480">24 A</text><text x="680" y="480">23 A</text><text x="860" y="480">27 A</text><text x="1050" y="480">30 A</text></g></g>
+<g font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="22" fill="#fff" opacity=".85" text-anchor="middle"><text x="240" y="530">In conduit, insulated wall</text><text x="590" y="530">In conduit on a wall</text><text x="860" y="530">Clipped direct</text><text x="1050" y="530">Free air</text></g>
+<text x="70" y="595" font-family="DM Sans,Arial,sans-serif" font-size="20" fill="#fff" opacity=".7">Copper, PVC, 2 loaded conductors, 30 °C · IEC 60364-5-52 Table B.52.4</text>
+</svg>
