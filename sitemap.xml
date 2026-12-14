@@ -227,7 +227,7 @@
   <!-- blog -->
   <url>
     <loc>https://www.mintwavestudio.com/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/electrical/</loc>
@@ -247,11 +247,11 @@
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/egg-incubation/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/dog-breeding/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/rabbit-breeding/</loc>
@@ -260,6 +260,14 @@
   <url>
     <loc>https://www.mintwavestudio.com/blog/health-tracking/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mintwavestudio.com/blog/false-pregnancy-in-dogs.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mintwavestudio.com/blog/how-to-incubate-goose-eggs.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/how-long-do-medicines-last-after-opening.html</loc>
@@ -976,4 +984,10 @@
   <url><loc>https://www.mintwavestudio.com/cs/jak-napsat-popis-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/lt/kaip-parasyti-vinted-aprasyma.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/escrever-descricao-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/kalkulacka-lihnuti-vajec.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/hatch-day.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/prosvecovani-vajec-navod.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/vlhkost-v-lihni-navod.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/lihnuti-krepelcich-vajec.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://www.mintwavestudio.com/cs/tabulka-lihnuti.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

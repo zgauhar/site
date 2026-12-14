@@ -122,7 +122,8 @@
    "nl": "nl/broedkalender-eieren.html",
    "pl": "pl/kalkulator-wylegu-jaj.html",
    "tr": "tr/kulucka-tarihi-hesaplama.html",
-   "id": "id/kalkulator-penetasan-telur.html"
+   "id": "id/kalkulator-penetasan-telur.html",
+   "cs": "cs/kalkulacka-lihnuti-vajec.html"
   }
  },
  "rabbit-gestation": {
@@ -344,7 +345,8 @@
    "nl": "nl/hatch-day.html",
    "pl": "pl/hatch-day.html",
    "tr": "tr/hatch-day.html",
-   "id": "id/hatch-day.html"
+   "id": "id/hatch-day.html",
+   "cs": "cs/hatch-day.html"
   }
  },
  "app-sire-dam": {
@@ -513,7 +515,8 @@
    "nl": "nl/eieren-schouwen-gids.html",
    "pl": "pl/przeswietlanie-jaj-poradnik.html",
    "tr": "tr/yumurta-isik-kontrolu-rehberi.html",
-   "id": "id/panduan-candling-telur.html"
+   "id": "id/panduan-candling-telur.html",
+   "cs": "cs/prosvecovani-vajec-navod.html"
   }
  },
  "incubator-humidity": {
@@ -528,7 +531,8 @@
    "nl": "nl/luchtvochtigheid-broedmachine.html",
    "pl": "pl/wilgotnosc-inkubatora-poradnik.html",
    "tr": "tr/kulucka-makinesi-nem-rehberi.html",
-   "id": "id/panduan-kelembapan-inkubator.html"
+   "id": "id/panduan-kelembapan-inkubator.html",
+   "cs": "cs/vlhkost-v-lihni-navod.html"
   }
  },
  "quail": {
@@ -543,7 +547,8 @@
    "nl": "nl/kwarteleieren-uitbroeden.html",
    "pl": "pl/inkubacja-jaj-przepiorczych.html",
    "tr": "tr/bildircin-yumurtasi-kulucka.html",
-   "id": "id/penetasan-telur-puyuh.html"
+   "id": "id/penetasan-telur-puyuh.html",
+   "cs": "cs/lihnuti-krepelcich-vajec.html"
   }
  },
  "incubation-chart": {
@@ -558,7 +563,8 @@
    "nl": "nl/broedtabel.html",
    "pl": "pl/tabela-inkubacji.html",
    "tr": "tr/kulucka-tablosu.html",
-   "id": "id/tabel-inkubasi.html"
+   "id": "id/tabel-inkubasi.html",
+   "cs": "cs/tabulka-lihnuti.html"
   }
  },
  "progesterone-chart": {

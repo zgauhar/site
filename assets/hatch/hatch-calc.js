@@ -4,7 +4,7 @@
  * Species data mirrors the Hatch Day app (hatch_day/lib/domain/species.dart):
  * forced-air targets, day 0 = the day the eggs go in.
  *
- * Mount: <div id="hatch-calc"></div> on a page whose <html lang> is en, pt, de, es, fr, it, nl, pl, tr or id.
+ * Mount: <div id="hatch-calc"></div> on a page whose <html lang> is en, pt, de, es, fr, it, nl, pl, cs, tr or id.
  */
 (() => {
   const SPECIES = [
@@ -272,6 +272,37 @@
       ics: "Dodaj do kalendarza", print: "Drukuj", copy: "Kopiuj link", copied: "Link skopiowany.",
       icsDone: "Pobrano plik kalendarza. Otwórz go, aby dodać daty.",
       calPrefix: sp => `Wylęg – ${sp}: `
+    },
+    cs: {
+      locale: "cs-CZ",
+      species: {
+        chicken: "Slepice", duck: "Kachna", muscovy: "Pižmovka", goose: "Husa",
+        turkey: "Krůta", quail: "Křepelka japonská", bobwhite: "Křepelka virginská",
+        guinea: "Perlička", pheasant: "Bažant", partridge: "Orebice (horská)", peafowl: "Páv"
+      },
+      modeSet: "Od data založení", modeDue: "Od data líhnutí",
+      fSpecies: "Druh", fSetDate: "Datum založení vajec", fDueDate: "Kdy chcete mít kuřata", fUnits: "Jednotky",
+      hatchDay: "Den líhnutí", setOn: "Založte vejce",
+      daysWord: n => (n === 1 ? "1 den" : n >= 2 && n <= 4 ? `${n} dny` : `${n} dní`),
+      summary: (sp, n) => `${sp}: ${n} dní inkubace.`,
+      today: (d, n) => `Dnes je ${d}. den z ${n}.`,
+      future: n => `Vejce jdou do líhně ${n === 1 ? "zítra" : `za ${n} ${n >= 2 && n <= 4 ? "dny" : "dní"}`}.`,
+      hatching: d => `Líhnutí probíhá (${d}. den). Většina kuřat se vylíhne do 48 hodin od prvního naklovnutí.`,
+      past: "Toto okno líhnutí už skončilo. Nevylíhnutá vejce před vyhozením prosvěťte.",
+      tTemp: "Teplota (s ventilátorem)", tStill: "Bez ventilátoru (horní strana vajec)",
+      tRhSet: l => `Vlhkost, dny 0–${l - 1}`, tRhLock: l => `Vlhkost od ${l}. dne`,
+      day: d => `${d}. den`,
+      setT: "Založte vejce", setS: "Nechte je pomalu prohřát. Ode dneška je začněte obracet.",
+      turnT: "Obracejte 3–5krát denně", turnS: "Vždy lichý počet, aby vejce každou noc leželo na jiné straně. Automatické obracení to udělá za vás.",
+      candleT: "Prosvěcování", candle1S: "Hledejte cévy a tmavou skvrnu. Vyřaďte čirá (neoplozená) vejce a vejce s krevním prstencem.",
+      candleNS: "Vyřaďte vejce, která přestala růst. Vzduchová bublina by se měla zvětšovat.",
+      coolT: "Začněte denní chlazení a rosení", coolS: "Jednou denně až do klidové fáze: vejce 10–15 minut chlaďte a postříkejte je vlažnou vodou.",
+      lockT: "Klidová fáze: přestaňte obracet", lockS: (a, b) => `Zvyšte vlhkost na ${a}–${b} % a víko nechte zavřené až do konce líhnutí.`,
+      hatchT: "Den líhnutí", hatchS: "Nechte kuřata uvnitř, dokud nejsou suchá a načechraná.",
+      endT: "Konec okna líhnutí", endS: "Většina životaschopných vajec se už vylíhla.",
+      ics: "Přidat do kalendáře", print: "Tisk", copy: "Kopírovat odkaz", copied: "Odkaz zkopírován.",
+      icsDone: "Soubor kalendáře stažen. Otevřete ho a data se přidají.",
+      calPrefix: sp => `Líhnutí – ${sp}: `
     },
     tr: {
       locale: "tr-TR",

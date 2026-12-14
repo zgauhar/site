@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A dog lying in a basket with a soft toy, next to a calendar marking the weeks after heat and a question mark">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf5e6"/><stop offset="1" stop-color="#f3dfbd"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="600" y="90" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="48" fill="#172018" text-anchor="middle">False pregnancy in dogs</text>
+<g transform="translate(380 430)">
+<path d="M-260 -20 Q-260 120 0 120 Q260 120 260 -20 Z" fill="#c98b4a" stroke="#7a4f22" stroke-width="7"/>
+<path d="M-240 -20 H240" stroke="#7a4f22" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="-20" cy="-40" rx="170" ry="70" fill="#e0b27a" stroke="#7a4f22" stroke-width="6"/>
+<circle cx="150" cy="-90" r="62" fill="#e0b27a" stroke="#7a4f22" stroke-width="6"/>
+<path d="M110 -140 Q90 -60 130 -70 Z" fill="#a8743e" stroke="#7a4f22" stroke-width="5" stroke-linejoin="round"/>
+<path d="M176 -100 Q186 -94 196 -100" fill="none" stroke="#172018" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="208" cy="-70" rx="12" ry="9" fill="#172018"/>
+<path d="M-180 -40 Q-230 -60 -220 -10" fill="none" stroke="#7a4f22" stroke-width="10" stroke-linecap="round"/>
+<g transform="translate(40 -40)">
+<circle cx="0" cy="0" r="40" fill="#cfe3ec" stroke="#236a63" stroke-width="5"/>
+<circle cx="-26" cy="-34" r="15" fill="#cfe3ec" stroke="#236a63" stroke-width="5"/><circle cx="26" cy="-34" r="15" fill="#cfe3ec" stroke="#236a63" stroke-width="5"/>
+<circle cx="-12" cy="-4" r="5" fill="#172018"/><circle cx="12" cy="-4" r="5" fill="#172018"/>
+</g>
+</g>
+<g transform="translate(760 160)">
+<rect x="0" y="0" width="300" height="260" rx="18" fill="#fff" stroke="#236a63" stroke-width="6"/>
+<rect x="0" y="0" width="300" height="58" rx="18" fill="#236a63"/><rect x="0" y="40" width="300" height="18" fill="#236a63"/>
+<g fill="#e9dcc3"><rect x="24" y="80" width="40" height="34" rx="6"/><rect x="74" y="80" width="40" height="34" rx="6"/><rect x="124" y="80" width="40" height="34" rx="6"/><rect x="174" y="80" width="40" height="34" rx="6"/><rect x="224" y="80" width="40" height="34" rx="6"/>
+<rect x="24" y="126" width="40" height="34" rx="6"/><rect x="74" y="126" width="40" height="34" rx="6"/><rect x="124" y="126" width="40" height="34" rx="6"/></g>
+<g fill="#f0a040"><rect x="174" y="126" width="40" height="34" rx="6"/><rect x="224" y="126" width="40" height="34" rx="6"/><rect x="24" y="172" width="40" height="34" rx="6"/><rect x="74" y="172" width="40" height="34" rx="6"/></g>
+<rect x="24" y="80" width="40" height="34" rx="6" fill="#d9534f"/>
+<text x="150" y="240" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="26" fill="#55604f" text-anchor="middle">weeks after heat</text>
+</g>
+<text x="1110" y="540" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="170" fill="#d9534f" text-anchor="middle">?</text>
+</svg>

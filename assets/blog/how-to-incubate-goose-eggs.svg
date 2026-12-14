@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A large goose egg in an incubator next to a 30-day calendar, a spray bottle and a gosling">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf5e6"/><stop offset="1" stop-color="#f3dfbd"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="600" y="90" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="48" fill="#172018" text-anchor="middle">How to incubate goose eggs</text>
+<g transform="translate(150 170)">
+<rect x="0" y="0" width="420" height="330" rx="34" fill="#e8f1ee" stroke="#236a63" stroke-width="8"/>
+<rect x="30" y="30" width="360" height="200" rx="20" fill="#cfe3ec" stroke="#236a63" stroke-width="5"/>
+<ellipse cx="210" cy="140" rx="70" ry="94" transform="rotate(90 210 140)" fill="#fffaf0" stroke="#55604f" stroke-width="6"/>
+<path d="M150 175 H270" stroke="#e9dcc3" stroke-width="10" stroke-linecap="round"/>
+<rect x="40" y="252" width="150" height="54" rx="12" fill="#1f2a30"/>
+<text x="115" y="290" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#f0a040" text-anchor="middle">37.4°</text>
+<rect x="220" y="252" width="160" height="54" rx="12" fill="#1f2a30"/>
+<text x="300" y="290" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#8fd3c7" text-anchor="middle">55%</text>
+</g>
+<g transform="translate(660 165)">
+<rect x="0" y="0" width="230" height="230" rx="18" fill="#fff" stroke="#236a63" stroke-width="6"/>
+<rect x="0" y="0" width="230" height="58" rx="18" fill="#236a63"/><rect x="0" y="40" width="230" height="18" fill="#236a63"/>
+<text x="115" y="160" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="96" fill="#172018" text-anchor="middle">30</text>
+<text x="115" y="205" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="28" fill="#55604f" text-anchor="middle">days</text>
+</g>
+<g transform="translate(960 230)">
+<rect x="-32" y="0" width="64" height="130" rx="14" fill="#5aa9c9" stroke="#236a63" stroke-width="5"/>
+<path d="M-18 0 V-30 H22 L40 -18 H22 V0" fill="#d9534f" stroke="#8f2f2b" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#5aa9c9"><circle cx="70" cy="-34" r="7"/><circle cx="92" cy="-14" r="6"/><circle cx="84" cy="-52" r="5"/></g>
+</g>
+<g transform="translate(800 500)">
+<ellipse cx="0" cy="20" rx="80" ry="58" fill="#f2d16b" stroke="#a07c1c" stroke-width="6"/>
+<circle cx="62" cy="-40" r="40" fill="#f2d16b" stroke="#a07c1c" stroke-width="6"/>
+<path d="M98 -44 L132 -36 L98 -26 Z" fill="#f0a040" stroke="#a0612b" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="72" cy="-48" r="6" fill="#172018"/>
+<path d="M-40 10 Q0 40 40 10" fill="none" stroke="#a07c1c" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
