@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A nest box with plump, round-bellied kits beside a kitchen scale and a chart of daily kit weights rising over the first week">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6ec"/><stop offset="1" stop-color="#dbe6c9"/></linearGradient>
+<g id="kit"><ellipse cx="0" cy="0" rx="30" ry="21" fill="#f2c6b8"/><circle cx="26" cy="-8" r="13" fill="#f2c6b8"/><ellipse cx="28" cy="-22" rx="5" ry="10" fill="#e8a99a"/><ellipse cx="-2" cy="8" rx="16" ry="7" fill="#fff" opacity=".7"/></g></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="600" y="88" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="48" fill="#172018" text-anchor="middle">Are the kits being fed?</text>
+<g transform="translate(90 220)"><rect x="0" y="60" width="420" height="200" rx="18" fill="#b8926a"/><rect x="0" y="60" width="420" height="40" rx="18" fill="#a07c56"/><ellipse cx="210" cy="140" rx="180" ry="56" fill="#e9dcc4"/>
+<use href="#kit" transform="translate(120 140)"/><use href="#kit" transform="translate(190 128)"/><use href="#kit" transform="translate(260 142)"/><use href="#kit" transform="translate(160 168)"/><use href="#kit" transform="translate(235 172)"/></g>
+<text x="300" y="530" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="26" fill="#55604f" text-anchor="middle">Round bellies, quiet pile</text>
+<rect x="590" y="140" width="530" height="420" rx="30" fill="#fff"/>
+<text x="630" y="200" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#236a63">Litter weight, grams</text>
+<g stroke="#e6ebdf" stroke-width="2"><line x1="640" y1="260" x2="1080" y2="260"/><line x1="640" y1="340" x2="1080" y2="340"/><line x1="640" y1="420" x2="1080" y2="420"/></g>
+<polyline points="660,470 720,452 780,430 840,404 900,374 960,342 1020,304 1070,268" fill="none" stroke="#236a63" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#236a63"><circle cx="660" cy="470" r="9"/><circle cx="780" cy="430" r="9"/><circle cx="900" cy="374" r="9"/><circle cx="1020" cy="304" r="9"/><circle cx="1070" cy="268" r="9"/></g>
+<g font-family="DM Sans,Arial,sans-serif" font-size="20" fill="#55604f" text-anchor="middle"><text x="660" y="520">Day 1</text><text x="865" y="520">Day 4</text><text x="1065" y="520">Day 7</text></g>
+</svg>

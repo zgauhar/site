@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A 0 to 10 pain score card for pain during or after sex, with notes on depth, cycle day and how long the pain lasted">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7d9d4"/><stop offset="1" stop-color="#eaa99f"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="80" r="190" fill="#fff" opacity=".18"/><circle cx="90" cy="600" r="150" fill="#fff" opacity=".18"/>
+<g transform="translate(150 150)"><path d="M90 170 C20 120 0 70 30 35 C60 0 90 20 90 50 C90 20 120 0 150 35 C180 70 160 120 90 170 Z" fill="#fff"/><path d="M90 50 L78 92 L98 100 L84 140" fill="none" stroke="#e9857d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="110" y="400" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="50" fill="#5e2232">Pain with sex</text>
+<text x="110" y="450" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="26" fill="#7a3446">A few notes each time</text><text x="110" y="486" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="26" fill="#7a3446">make it easier to raise</text>
+<rect x="560" y="100" width="560" height="440" rx="30" fill="#fff"/>
+<text x="600" y="162" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#9b3d52">During or after sex</text>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="18" text-anchor="middle">
+<g fill="#f4ece9"><rect x="600" y="196" width="38" height="44" rx="10"/><rect x="644" y="196" width="38" height="44" rx="10"/><rect x="688" y="196" width="38" height="44" rx="10"/><rect x="732" y="196" width="38" height="44" rx="10"/><rect x="776" y="196" width="38" height="44" rx="10"/><rect x="820" y="196" width="38" height="44" rx="10"/><rect x="908" y="196" width="38" height="44" rx="10"/><rect x="952" y="196" width="38" height="44" rx="10"/><rect x="996" y="196" width="38" height="44" rx="10"/><rect x="1040" y="196" width="38" height="44" rx="10"/></g>
+<rect x="864" y="196" width="38" height="44" rx="10" fill="#e9857d"/>
+<g fill="#7a5a60"><text x="619" y="224">0</text><text x="663" y="224">1</text><text x="707" y="224">2</text><text x="751" y="224">3</text><text x="795" y="224">4</text><text x="839" y="224">5</text><text x="927" y="224">7</text><text x="971" y="224">8</text><text x="1015" y="224">9</text><text x="1059" y="224">10</text></g><text x="883" y="224" fill="#fff">6</text></g>
+<g font-family="DM Sans,Arial,sans-serif" font-size="24" font-weight="500">
+<g fill="#7a5a60"><text x="600" y="310">Where</text><text x="600" y="375">Cycle day</text><text x="600" y="440">Lasted</text><text x="600" y="505">Bleeding</text></g>
+<g fill="#5e2232" font-weight="700"><text x="790" y="310">Deep</text><text x="790" y="375">24 of 28</text><text x="790" y="440">Until next day</text><text x="790" y="505">None</text></g></g>
+<g stroke="#f4ece9" stroke-width="2"><line x1="600" y1="335" x2="1080" y2="335"/><line x1="600" y1="400" x2="1080" y2="400"/><line x1="600" y1="465" x2="1080" y2="465"/></g>
+</svg>
