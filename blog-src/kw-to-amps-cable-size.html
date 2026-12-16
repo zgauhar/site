@@ -1,0 +1,62 @@
+<!--meta
+{"slug": "kw-to-amps-cable-size", "title": "kW to amps: how to work out the current and pick a cable size", "description": "Convert kW to amps for single-phase and three-phase loads, with power factor and motor efficiency, then use the current to choose the breaker and cable size.", "category": "electrical", "date": "2026-12-16", "app": "cable-calc", "excerpt": "Every cable size starts with one number: the current. Here is how to turn a kW rating into amps for single-phase and three-phase loads, and how that current leads to the breaker and the cable.", "imageAlt": "Illustration of an appliance rating plate reading 3 kW, an arrow to a meter showing 13 A, and a cable cross-section labelled 2.5 mm²", "keywords": ["kw to amps", "convert kw to amps", "kw to amps three phase", "how many amps is 3kw", "amps to kw calculator", "kw to amps single phase 230v", "what size cable for kw", "power factor current calculation"], "faq": [{"q": "How many amps is 1 kW?", "a": "On a 230 V single-phase supply, 1 kW of resistive load draws about 4.35 A. On 120 V it is about 8.3 A. On a 400 V three-phase supply it is about 1.44 A per phase. Loads with a power factor below 1, such as motors, draw more."}, {"q": "How many amps is a 3 kW heater?", "a": "A 3 kW heater or immersion heater on 230 V draws 3000 ÷ 230 = 13.0 A. A heater is a resistive load, so the power factor is 1 and no correction is needed."}, {"q": "What is the formula for kW to amps on three-phase?", "a": "I = P ÷ (√3 × V × cos φ), with P in watts, V the line-to-line voltage (400 V in most of Europe) and cos φ the power factor. An 11 kW resistive load on 400 V draws 11000 ÷ (1.732 × 400) = 15.9 A per phase."}, {"q": "Does the current tell me the cable size directly?", "a": "No. The current sets the minimum breaker rating, and the cable must carry at least the breaker rating after corrections for how and where it is installed. Voltage drop over the length can push the size up further."}], "seoTitle": "kW to Amps: Current Formula and Cable Size"}
+-->
+<p class="lead"><strong>To convert kW to amps on a single-phase supply, divide the watts by the voltage: a 3 kW heater on 230 V draws 3000 ÷ 230 = 13 A. On three-phase, divide by √3 × the line voltage: 11 kW on 400 V is 15.9 A per phase.</strong> Motors and other loads with a power factor below 1 draw more than that. The current is the first number in any cable calculation: it picks the breaker, and the breaker picks the smallest cable you may use.</p>
+
+<h2>The kW to amps formulas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Supply</th><th>Formula</th><th>What the letters mean</th></tr></thead>
+<tbody>
+<tr><td>Single-phase AC</td><td>I = P ÷ (V × cos φ)</td><td>P in watts, V the phase voltage (230 V, or 120 V in North America)</td></tr>
+<tr><td>Three-phase AC</td><td>I = P ÷ (√3 × V × cos φ)</td><td>V the line-to-line voltage (400 V), √3 ≈ 1.732, current per phase</td></tr>
+<tr><td>DC</td><td>I = P ÷ V</td><td>No power factor</td></tr>
+</tbody></table></div>
+<p>Remember to turn kW into watts first: 3 kW is 3000 W. The power factor cos φ is 1 for heaters, kettles, showers, immersion heaters and ovens, so for those loads it drops out and the sum is simply watts divided by volts.</p>
+
+<h2>Quick reference: common loads in amps</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Load</th><th>Supply</th><th>Current</th></tr></thead>
+<tbody>
+<tr><td>2 kW heater</td><td>230 V single-phase</td><td>8.7 A</td></tr>
+<tr><td>3 kW immersion heater</td><td>230 V single-phase</td><td>13.0 A</td></tr>
+<tr><td>7.4 kW EV charger</td><td>230 V single-phase</td><td>32 A (the charger's set limit)</td></tr>
+<tr><td>9.5 kW electric shower</td><td>230 V single-phase</td><td>41.3 A</td></tr>
+<tr><td>10.5 kW electric shower</td><td>230 V single-phase</td><td>45.7 A</td></tr>
+<tr><td>11 kW EV charger</td><td>400 V three-phase</td><td>15.9 A per phase</td></tr>
+<tr><td>22 kW EV charger</td><td>400 V three-phase</td><td>31.8 A per phase</td></tr>
+<tr><td>1.5 kW heater</td><td>120 V single-phase</td><td>12.5 A</td></tr>
+</tbody></table></div>
+<p>The same appliance draws a little less on a higher voltage: a 3 kW heater on 240 V is 12.5 A. Use the voltage of your own supply.</p>
+
+<h2>Power factor and motor efficiency</h2>
+<p>For motors, compressors and heat pumps the current is higher than watts ÷ volts for two reasons. The <strong>power factor</strong> (cos φ, often 0.8 to 0.9 for a motor) means part of the current does no useful work. And a motor's rating plate gives its <strong>output</strong> power at the shaft, so you also divide by the efficiency to get the power it takes from the supply.</p>
+<p>Example: a 5.5 kW three-phase motor on 400 V with cos φ 0.85 and 88% efficiency draws 5500 ÷ 0.88 ÷ (1.732 × 400 × 0.85) = 10.6 A. Without the corrections you would get 7.9 A, about a quarter too low. When the rating plate gives the full-load current in amps, use that number instead of working it out, and allow for the much higher starting current when you choose the breaker curve.</p>
+
+<h2>From amps to breaker to cable</h2>
+<p>The current is the design current Ib. The rule in IEC 60364 is <strong>Ib ≤ In ≤ Iz</strong>: the breaker rating In must be at least the load current, and the cable's current-carrying capacity Iz, after corrections, must be at least the breaker rating. So you size the cable for the breaker, not for the load. The full rule is explained in <a href="circuit-breaker-size-for-cable.html">what size breaker for a cable</a>.</p>
+<p>Worked through for copper twin-and-earth style PVC cable (two loaded conductors, IEC 60364-5-52 Table B.52.4, 30 °C):</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Load</th><th>Current Ib</th><th>Breaker In</th><th>Clipped to a wall (method C)</th><th>In an insulated wall (method A1)</th></tr></thead>
+<tbody>
+<tr><td>3 kW immersion heater</td><td>13.0 A</td><td>16 A</td><td>1.5 mm² (19.5 A)</td><td>2.5 mm² (19.5 A)</td></tr>
+<tr><td>7.4 kW EV charger</td><td>32 A</td><td>32 A</td><td>4 mm² (36 A)</td><td>6 mm² (34 A)</td></tr>
+<tr><td>9.5 kW shower</td><td>41.3 A</td><td>50 A</td><td>10 mm² (63 A)</td><td>16 mm² (61 A)</td></tr>
+</tbody></table></div>
+<p>The figures in brackets are the tabulated ratings Iz. These are the smallest sizes that pass the current rule on a short run. Many electricians still run 2.5 mm² to an immersion heater clipped to a wall, which gives headroom. Two more checks can push the size up:</p>
+<ul>
+<li><strong>Derating:</strong> cables grouped together or in a hot place carry less. See <a href="cable-derating-grouping-ambient.html">cable derating for grouping and ambient temperature</a>.</li>
+<li><strong>Voltage drop:</strong> a long run can need a bigger cable even when the current rule passes. See <a href="voltage-drop-cable-too-long.html">why a cable can be too long</a>.</li>
+</ul>
+<p>The installation method makes a bigger difference than most people expect. <a href="cable-installation-methods-a1-to-e.html">Installation methods A1 to E</a> explains the letters in the table.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Forgetting the kW to W step.</strong> 7.4 ÷ 230 gives 0.032, not 32 A.</li>
+<li><strong>Using 230 V on a three-phase load.</strong> For a balanced three-phase load, use √3 × 400 V. Dividing by 230 V gives three times the real current per phase.</li>
+<li><strong>Ignoring power factor on motors.</strong> A heat pump or pump motor draws noticeably more than its kW suggests.</li>
+<li><strong>Sizing the cable for the load instead of the breaker.</strong> The cable has to be protected by the breaker, so its rating must reach the breaker's, not just the load's.</li>
+</ul>
+<p>In North America the NEC adds its own rule: a continuous load (running three hours or more) needs a circuit rated for 125% of the load current. The formulas above still give you the current to start from.</p>
+
+<h2>Do it on your phone</h2>
+<p><a href="../cable-calc.html">Cable Calc</a> converts kW to amps for single-phase, three-phase and DC loads, with power factor and motor efficiency, and carries the current straight into the cable size, breaker and voltage drop check on one screen. Its motor mode adds full-load and starting current. It follows the IEC 60364 tables, works offline and has no ads. More guides are in <a href="electrical/">electrical and cables</a>.</p>

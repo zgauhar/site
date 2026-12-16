@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration of an appliance rating plate reading 3 kW, an arrow to a meter showing 13 A, and a cable cross-section labelled 2.5 mm²">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174a45"/><stop offset="1" stop-color="#236a63"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g opacity=".08" stroke="#fff" stroke-width="2"><path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/></g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<g transform="translate(80 150)"><rect width="300" height="330" rx="30" fill="#fff"/><rect x="30" y="30" width="240" height="140" rx="16" fill="#174a45"/><text x="150" y="125" font-size="72" fill="#f2b33d">3 kW</text><text x="150" y="235" font-size="34" fill="#172018">230 V ~</text><rect x="60" y="268" width="180" height="16" rx="8" fill="#eef1ea"/><rect x="90" y="296" width="120" height="12" rx="6" fill="#eef1ea"/></g>
+<path d="M410 315h90" stroke="#f2b33d" stroke-width="18" stroke-linecap="round"/><path d="M490 280l45 35-45 35z" fill="#f2b33d"/>
+<g transform="translate(560 150)"><rect width="280" height="330" rx="30" fill="#fff"/><path d="M50 210a90 90 0 0 1 180 0" fill="none" stroke="#eef1ea" stroke-width="22" stroke-linecap="round"/><path d="M50 210a90 90 0 0 1 120 -85" fill="none" stroke="#e0703a" stroke-width="22" stroke-linecap="round"/><path d="M140 210l40-75" stroke="#172018" stroke-width="8" stroke-linecap="round"/><circle cx="140" cy="210" r="14" fill="#172018"/><text x="140" y="295" font-size="64" fill="#172018">13 A</text></g>
+<path d="M862 315h30" stroke="#f2b33d" stroke-width="18" stroke-linecap="round"/><path d="M884 285l38 30-38 30z" fill="#f2b33d"/>
+<g transform="translate(1045 315)"><ellipse rx="108" ry="85" fill="#eef1ea"/><ellipse rx="95" ry="72" fill="#cfd6cc"/><circle cx="-40" cy="5" r="30" fill="#8a5a2b"/><circle cx="-40" cy="5" r="19" fill="#e0703a"/><circle cx="40" cy="5" r="30" fill="#3a6fb0"/><circle cx="40" cy="5" r="19" fill="#e0703a"/><circle cx="0" cy="-38" r="15" fill="#e0703a"/><text x="0" y="150" font-size="40" fill="#fff">2.5 mm²</text></g>
+</g>
+</svg>
