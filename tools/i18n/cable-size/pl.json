@@ -1,6 +1,6 @@
 {
  "Cable Size Calculator (IEC 60364): mm², Derating &amp; Breaker": "Kalkulator przekroju przewodu (IEC 60364): mm², współczynniki poprawkowe &amp; wyłącznik",
- "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "Darmowy kalkulator przekroju przewodów miedzianych według IEC 60364-5-52: współczynniki poprawkowe, prąd znamionowy wyłącznika i spadek napięcia. Przekrój w mm² dla obwodów jednofazowych, trójfazowych i DC.",
+ "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "Darmowy kalkulator przekroju przewodów miedzianych wg IEC 60364-5-52: współczynniki, wyłącznik i spadek napięcia. Przekrój w mm² dla 1 fazy, 3 faz i DC.",
  "Breadcrumb": "Ścieżka nawigacji",
  "<a href=\"./\">Home</a> › <a href=\"apps.html\">Apps</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Cable size calculator": "<a href=\"./\">Strona główna</a> › <a href=\"apps.html\">Aplikacje</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Kalkulator przekroju przewodu",
  "Cable size calculator (IEC 60364)": "Kalkulator przekroju przewodu (IEC 60364)",

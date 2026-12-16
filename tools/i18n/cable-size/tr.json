@@ -1,6 +1,6 @@
 {
  "Cable Size Calculator (IEC 60364): mm², Derating &amp; Breaker": "Kablo kesiti hesaplama (IEC 60364): mm², düzeltme faktörleri &amp; sigorta",
- "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "IEC 60364-5-52'ye göre bakır kablolar için ücretsiz kablo kesiti hesaplayıcı: düzeltme faktörleri, sigorta değeri ve gerilim düşümü. Tek faz, üç faz ve DC için mm² cinsinden kesit.",
+ "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "IEC 60364-5-52'ye göre ücretsiz bakır kablo kesiti hesaplayıcı: düzeltme faktörleri, sigorta ve gerilim düşümü. Tek faz, üç faz ve DC için mm² cinsinden.",
  "Breadcrumb": "Sayfa yolu",
  "<a href=\"./\">Home</a> › <a href=\"apps.html\">Apps</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Cable size calculator": "<a href=\"./\">Ana sayfa</a> › <a href=\"apps.html\">Uygulamalar</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Kablo kesiti hesaplama",
  "Cable size calculator (IEC 60364)": "Kablo kesiti hesaplama (IEC 60364)",

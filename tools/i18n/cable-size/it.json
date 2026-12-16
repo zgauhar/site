@@ -1,6 +1,6 @@
 {
  "Cable Size Calculator (IEC 60364): mm², Derating &amp; Breaker": "Calcolo sezione cavo (IEC 60364): mm², fattori di correzione &amp; interruttore",
- "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "Calcolatore gratuito della sezione dei cavi in rame secondo IEC 60364-5-52: fattori di correzione, taglia dell'interruttore e caduta di tensione. Sezione in mm² per monofase, trifase e corrente continua.",
+ "Free cable size calculator for copper cables to IEC 60364-5-52: derating, breaker rating and voltage drop. Get the size in mm² for 1-phase, 3-phase and DC.": "Calcolatore gratuito della sezione dei cavi in rame (IEC 60364-5-52): correzione, interruttore e caduta di tensione. Sezione in mm² per monofase, trifase e DC.",
  "Breadcrumb": "Percorso di navigazione",
  "<a href=\"./\">Home</a> › <a href=\"apps.html\">Apps</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Cable size calculator": "<a href=\"./\">Home</a> › <a href=\"apps.html\">App</a> › <a href=\"cable-calc.html\">Cable Calc</a> › Calcolo sezione cavo",
  "Cable size calculator (IEC 60364)": "Calcolo sezione cavo (IEC 60364)",
