@@ -155,6 +155,7 @@ FAQ: https://www.mintwavestudio.com/faq-ai.txt
 - [Baby rabbit age and weaning calculator](https://www.mintwavestudio.com/baby-rabbit-age-calculator.html): eyes open, nest box out, day-21 litter weight and weaning date.
 - [Free rabbit pedigree template](https://www.mintwavestudio.com/rabbit-pedigree-template.html): a printable four-generation pedigree you fill in on the page.
 <!-- /nestbox tools -->
+- [Free calculators for your website](https://www.mintwavestudio.com/embed-calculator.html): copy-paste embed code for the egg hatch date calculator and the rabbit gestation calculator. Free, no ads, no cookies, no sign-up.
 
 <!-- i18n calculators -->
 ## App pages, guides and calculators in other languages
