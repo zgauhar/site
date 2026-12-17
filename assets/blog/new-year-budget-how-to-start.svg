@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A January calendar with the budget starting on payday, next to a phone showing a daily spending number">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f2ef"/><stop offset="1" stop-color="#a9d3cb"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="90" cy="590" r="160" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700">
+<text x="600" y="88" font-size="46" fill="#174a45" text-anchor="middle">New year budget</text>
+<rect x="90" y="130" width="620" height="430" rx="30" fill="#fff"/>
+<rect x="90" y="130" width="620" height="80" rx="30" fill="#174a45"/><rect x="90" y="180" width="620" height="30" fill="#174a45"/>
+<text x="400" y="183" font-size="34" fill="#fff" text-anchor="middle">January</text>
+<g fill="#cfe3de" id="d">
+<rect x="125" y="240" width="64" height="56" rx="12"/><rect x="207" y="240" width="64" height="56" rx="12"/><rect x="289" y="240" width="64" height="56" rx="12"/><rect x="371" y="240" width="64" height="56" rx="12"/><rect x="453" y="240" width="64" height="56" rx="12"/><rect x="535" y="240" width="64" height="56" rx="12"/><rect x="617" y="240" width="64" height="56" rx="12"/>
+<rect x="125" y="316" width="64" height="56" rx="12"/><rect x="207" y="316" width="64" height="56" rx="12"/><rect x="289" y="316" width="64" height="56" rx="12"/><rect x="371" y="316" width="64" height="56" rx="12"/><rect x="453" y="316" width="64" height="56" rx="12"/><rect x="535" y="316" width="64" height="56" rx="12"/><rect x="617" y="316" width="64" height="56" rx="12"/>
+<rect x="125" y="392" width="64" height="56" rx="12"/><rect x="207" y="392" width="64" height="56" rx="12"/><rect x="289" y="392" width="64" height="56" rx="12"/><rect x="371" y="392" width="64" height="56" rx="12"/><rect x="453" y="392" width="64" height="56" rx="12"/><rect x="535" y="392" width="64" height="56" rx="12"/><rect x="617" y="392" width="64" height="56" rx="12"/>
+<rect x="125" y="468" width="64" height="56" rx="12"/><rect x="207" y="468" width="64" height="56" rx="12"/><rect x="289" y="468" width="64" height="56" rx="12"/><rect x="371" y="468" width="64" height="56" rx="12"/></g>
+<rect x="125" y="240" width="64" height="56" rx="12" fill="#9bb8b1"/><path d="M140 252 L174 284 M174 252 L140 284" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<rect x="535" y="392" width="64" height="56" rx="12" fill="#f2b33d"/><text x="567" y="430" font-size="26" fill="#172018" text-anchor="middle">£</text>
+<text x="567" y="550" font-size="24" fill="#174a45" text-anchor="middle">start on payday</text>
+<rect x="800" y="140" width="290" height="420" rx="40" fill="#174a45"/>
+<rect x="822" y="175" width="246" height="350" rx="26" fill="#fff"/>
+<text x="945" y="232" font-size="26" fill="#174a45" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="500">Today you</text><text x="945" y="266" font-size="26" fill="#174a45" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="500">can spend</text>
+<text x="945" y="345" font-size="64" fill="#e0703a" text-anchor="middle">22.58</text>
+<rect x="862" y="400" width="166" height="20" rx="10" fill="#cfe3de"/><rect x="862" y="400" width="104" height="20" rx="10" fill="#236a63"/>
+<text x="945" y="475" font-size="22" fill="#172018" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="500">700 for 31 days</text>
+</g></svg>
