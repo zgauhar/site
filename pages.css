@@ -941,3 +941,118 @@
 .data-table tr.total td {
   border-top: 2px solid var(--line);
 }
+
+/* ---------- Sweet Ledger tools (recipe cost, servings, conversions, order form) ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.calc .rc-table input[type="text"],
+.calc .rc-table input[type="number"],
+.calc .rc-table select {
+  min-height: 40px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fbfcfa;
+  color: var(--ink);
+  font: 500 15px "DM Sans", sans-serif;
+}
+
+.calc .rc-table input[type="text"] { width: 100%; min-width: 110px; }
+.calc .rc-table input[type="number"] { width: 84px; }
+.calc .rc-table select { width: auto; }
+.rc-pair { display: inline-flex; gap: 4px; white-space: nowrap; }
+.rc-cost { font-weight: 700; white-space: nowrap; }
+.rc-actions { margin: 14px 0 0; }
+
+.rc-del {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Phones: each ingredient becomes a small card instead of a wide table row */
+@media (max-width: 680px) {
+  .rc-table thead { display: none; }
+  .rc-table, .rc-table tbody { display: block; width: 100%; }
+  .rc-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) auto;
+    grid-template-areas: "name name del" "price size size" "used used cost";
+    gap: 8px 10px;
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .rc-table td { display: block; padding: 0; border: 0; min-width: 0; }
+  .rc-table td:nth-child(1) { grid-area: name; }
+  .rc-table td:nth-child(2) { grid-area: price; }
+  .rc-table td:nth-child(3) { grid-area: size; }
+  .rc-table td:nth-child(4) { grid-area: used; }
+  .rc-table td:nth-child(5) { grid-area: cost; align-self: end; text-align: right; padding-bottom: 10px; }
+  .rc-table td:nth-child(6) { grid-area: del; }
+  .rc-table td:nth-child(2)::before { content: "Pack price"; }
+  .rc-table td:nth-child(3)::before { content: "Pack size"; }
+  .rc-table td:nth-child(4)::before { content: "Recipe uses"; }
+  .rc-table td:nth-child(2)::before,
+  .rc-table td:nth-child(3)::before,
+  .rc-table td:nth-child(4)::before { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .rc-pair { display: grid; grid-template-columns: minmax(0, 1fr) 78px; gap: 6px; white-space: normal; }
+  .rc-pair select { margin-left: 0; }
+  .calc .rc-table input[type="number"],
+  .calc .rc-table select { width: 100%; min-width: 0; box-sizing: border-box; }
+}
+
+/* Baking converter: amount + unit side by side */
+.bc-pair { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 6px; }
+.bc-pair select[hidden] { display: none; }
+.bc-pair:has(select[hidden]) { grid-template-columns: 1fr; }
+.calc .bc-pair input, .calc .bc-pair select { width: 100%; min-width: 0; }
+
+/* Printable cake order form */
+.order-form { border: 1px solid var(--line); border-radius: 18px; padding: 24px; background: #fff; margin: 24px 0; }
+.order-form h2 { margin-top: 0; }
+.of-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; }
+.of-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.of-field input, .of-field textarea {
+  border: 0;
+  border-bottom: 1px solid #9aa79d;
+  border-radius: 0;
+  background: transparent;
+  min-height: 30px;
+  font: 500 15px "DM Sans", sans-serif;
+  color: var(--ink);
+}
+.of-field textarea { min-height: 64px; border: 1px solid #9aa79d; border-radius: 6px; resize: vertical; }
+.of-wide { grid-column: 1 / -1; }
+.of-section { margin: 18px 0 8px; font: 700 15px "Space Grotesk", sans-serif; color: var(--ink); text-transform: uppercase; letter-spacing: .04em; }
+.of-checks { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; color: var(--ink); }
+.of-sign { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; margin-top: 22px; }
+@media (max-width: 600px) { .of-grid, .of-sign { grid-template-columns: 1fr; } }
+@media print {
+  /* Only on the page that has the form, so other printable pages are untouched */
+  .page:has(> .order-form) > *:not(.order-form) { display: none !important; }
+  .order-form { border: 0; padding: 0; margin: 0; font-size: 11px; }
+  .order-form h2 { font-size: 20px; margin-bottom: 4px; }
+  .of-grid { gap: 2px 20px; }
+  .of-field { font-size: 10.5px; gap: 0; }
+  .of-field input { min-height: 18px; padding-top: 2px; padding-bottom: 2px; }
+  .order-form { zoom: 0.88; }
+  .order-form .of-field textarea { min-height: 44px; }
+  .of-section { margin: 8px 0 2px; font-size: 12px; }
+  .of-checks { font-size: 11px; margin: 4px 0; }
+  .order-form .note { font-size: 10.5px; line-height: 1.4; margin: 4px 0; }
+  .of-sign { margin-top: 10px; }
+}

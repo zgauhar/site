@@ -140,6 +140,10 @@ FAQ: https://www.mintwavestudio.com/faq-ai.txt
 <!-- sweet-ledger tools -->
 - [Cake pricing calculator](https://www.mintwavestudio.com/cake-pricing-calculator.html): what to charge for a cake, slice or cupcake from ingredients, packaging, time, overhead and a profit margin.
 - [How to price cakes](https://www.mintwavestudio.com/how-to-price-cakes.html): the cake pricing formula, worked examples for a cake and cupcakes, margin vs markup, deposits.
+- [Recipe cost calculator](https://www.mintwavestudio.com/recipe-cost-calculator.html): ingredient cost of a recipe line by line from pack prices, per batch and per serving (g, kg, oz, lb, ml, l, cups, pieces).
+- [Cake serving chart](https://www.mintwavestudio.com/cake-serving-chart.html): party and wedding servings for round and square cakes from 6 to 16 inches, with a price-per-serving calculator.
+- [Baking conversion calculator](https://www.mintwavestudio.com/baking-conversion-calculator.html): cups to grams for flour (120 g), sugar (198 g), butter (227 g) and more; oven °F, °C and gas mark.
+- [Cake order form template](https://www.mintwavestudio.com/cake-order-form-template.html): free printable order form for custom cakes with deposit policy wording.
 <!-- /sweet-ledger tools -->
 <!-- relisto tools -->
 - [Vinted fees calculator](https://www.mintwavestudio.com/vinted-fees-calculator.html): the Vinted fee buyers pay (usually 5% + €0.70 in FR/DE/IT/ES, 5% + 2.90 zł in PL, 3–8% + £0.30–0.80 in the UK; no selling fee for private sellers), buyer total and highest price for a budget. Also in https://www.mintwavestudio.com/fr/calcul-frais-vinted.html, https://www.mintwavestudio.com/de/vinted-gebuehren-rechner.html, https://www.mintwavestudio.com/it/calcolo-commissione-vinted.html, https://www.mintwavestudio.com/es/calculadora-tasa-vinted.html, https://www.mintwavestudio.com/pl/kalkulator-oplat-vinted.html.
