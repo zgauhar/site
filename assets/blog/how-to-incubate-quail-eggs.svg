@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Speckled quail eggs on an incubator tray with a 17-day timeline marking candling on day 7 and lockdown on day 14">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f2ef"/><stop offset="1" stop-color="#a9d3cb"/></linearGradient>
+<g id="egg"><ellipse rx="34" ry="44" fill="#efe3cc"/><circle cx="-12" cy="-14" r="7" fill="#5b4a3a"/><circle cx="10" cy="-4" r="9" fill="#5b4a3a"/><circle cx="-8" cy="16" r="6" fill="#5b4a3a"/><circle cx="14" cy="22" r="5" fill="#5b4a3a"/><circle cx="2" cy="-28" r="4" fill="#5b4a3a"/></g></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1110" cy="570" r="170" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700">
+<text x="600" y="88" font-size="46" fill="#174a45" text-anchor="middle">Quail eggs: 17 days</text>
+<rect x="110" y="130" width="980" height="250" rx="34" fill="#fff"/>
+<rect x="150" y="300" width="900" height="40" rx="20" fill="#cfe3de"/>
+<use href="#egg" x="250" y="240"/><use href="#egg" x="370" y="240"/><use href="#egg" x="490" y="240"/><use href="#egg" x="610" y="240"/><use href="#egg" x="730" y="240"/><use href="#egg" x="850" y="240"/><use href="#egg" x="970" y="240"/>
+<rect x="110" y="410" width="980" height="150" rx="34" fill="#174a45"/>
+<rect x="160" y="470" width="880" height="16" rx="8" fill="#236a63"/>
+<circle cx="160" cy="478" r="16" fill="#cfe3de"/><text x="160" y="535" font-size="24" fill="#cfe3de" text-anchor="middle">Set</text>
+<circle cx="522" cy="478" r="16" fill="#f2b33d"/><text x="522" y="455" font-size="24" fill="#fff" text-anchor="middle">Day 7</text><text x="522" y="535" font-size="24" fill="#f2b33d" text-anchor="middle">Candle</text>
+<circle cx="884" cy="478" r="16" fill="#e0703a"/><text x="884" y="455" font-size="24" fill="#fff" text-anchor="middle">Day 14</text><text x="884" y="535" font-size="24" fill="#e0703a" text-anchor="middle">Lockdown</text>
+<circle cx="1040" cy="478" r="16" fill="#fff"/><text x="1040" y="455" font-size="24" fill="#fff" text-anchor="middle">17</text><text x="1040" y="535" font-size="24" fill="#fff" text-anchor="middle">Hatch</text>
+</g></svg>
