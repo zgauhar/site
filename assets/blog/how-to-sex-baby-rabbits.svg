@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Two simple diagrams side by side: a round opening marked buck and a slit marked doe, with a baby rabbit and the ages when sexing gets easier">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf3e2"/><stop offset="1" stop-color="#f0d9a8"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="560" r="200" fill="#fff" opacity=".35"/><circle cx="80" cy="70" r="140" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="96" font-size="48" fill="#6e2419">Sexing baby rabbits: buck or doe?</text>
+<rect x="150" y="150" width="400" height="300" rx="30" fill="#fff"/>
+<rect x="650" y="150" width="400" height="300" rx="30" fill="#fff"/>
+<circle cx="350" cy="275" r="62" fill="#f6e3c0" stroke="#6e2419" stroke-width="7"/><circle cx="350" cy="275" r="20" fill="#fff" stroke="#9e3b2c" stroke-width="7"/>
+<ellipse cx="850" cy="275" rx="42" ry="70" fill="#f6e3c0" stroke="#6e2419" stroke-width="7"/><path d="M850 228 L850 322" stroke="#9e3b2c" stroke-width="8" stroke-linecap="round"/>
+<text x="350" y="395" font-size="40" fill="#6e2419">Buck ♂</text><text x="350" y="430" font-size="24" fill="#9e3b2c">round “O” tube</text>
+<text x="850" y="395" font-size="40" fill="#6e2419">Doe ♀</text><text x="850" y="430" font-size="24" fill="#9e3b2c">slit towards the tail</text>
+<g font-size="26" fill="#6e2419"><text x="300" y="540">3–4 wk: first check</text><text x="900" y="540">8 wk: check again</text></g>
+<g transform="translate(570 505)" stroke="#6e2419" stroke-width="5" fill="#fff"><ellipse cx="0" cy="40" rx="50" ry="34"/><ellipse cx="48" cy="14" rx="24" ry="21"/><ellipse cx="42" cy="-20" rx="8" ry="24"/><ellipse cx="60" cy="-18" rx="8" ry="24"/></g>
+</g></svg>
