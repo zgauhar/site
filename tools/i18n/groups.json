@@ -615,5 +615,61 @@
    "ru": "ru/nechetnye-razmery.html",
    "tr": "tr/aksak-olculer.html"
   }
+ },
+ "app-sweet-ledger": {
+  "app": "Sweet Ledger",
+  "en": "sweet-ledger.html",
+  "slugs": {
+   "es": "es/sweet-ledger.html",
+   "pt": "pt/sweet-ledger.html"
+  }
+ },
+ "cake-pricing": {
+  "app": "Sweet Ledger",
+  "en": "cake-pricing-calculator.html",
+  "slugs": {
+   "es": "es/calculadora-precio-pasteles.html",
+   "pt": "pt/calculadora-preco-bolo.html"
+  }
+ },
+ "cake-pricing-guide": {
+  "app": "Sweet Ledger",
+  "en": "how-to-price-cakes.html",
+  "slugs": {
+   "es": "es/como-calcular-precio-pastel.html",
+   "pt": "pt/como-precificar-bolo.html"
+  }
+ },
+ "recipe-cost": {
+  "app": "Sweet Ledger",
+  "en": "recipe-cost-calculator.html",
+  "slugs": {
+   "es": "es/calculadora-costo-receta.html",
+   "pt": "pt/calculadora-custo-receita.html"
+  }
+ },
+ "cake-servings": {
+  "app": "Sweet Ledger",
+  "en": "cake-serving-chart.html",
+  "slugs": {
+   "es": "es/tabla-porciones-pastel.html",
+   "pt": "pt/tabela-fatias-bolo.html"
+  }
+ },
+ "baking-conversion": {
+  "app": "Sweet Ledger",
+  "en": "baking-conversion-calculator.html",
+  "slugs": {
+   "es": "es/conversion-tazas-gramos.html",
+   "pt": "pt/conversao-xicara-gramas.html"
+  }
+ },
+ "cake-order-form": {
+  "app": "Sweet Ledger",
+  "en": "cake-order-form-template.html",
+  "slugs": {
+   "es": "es/formulario-pedido-pastel.html",
+   "pt": "pt/ficha-pedido-bolo.html"
+  }
  }
 }

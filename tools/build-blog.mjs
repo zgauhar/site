@@ -33,6 +33,8 @@ const APPS = {
     cta: "Track heats, progesterone and litters", text: "Heat and next-heat prediction, progesterone stages with an ovulation estimate, whelping countdown and puppy weights. Free on Android, works offline." },
   nestbox: { name: "Nestbox", page: "nestbox.html", icon: "assets/nestbox/icon-192.png", id: "com.mintwave.nestbox", ios: "https://apps.apple.com/app/id6842172044",
     cta: "Kindling dates, kits and pedigrees in one place", text: "Palpation, nest box and kindling reminders for every doe, a record for every kit and four-generation pedigrees. Free on Android and iPhone, works offline." },
+  "sweet-ledger": { name: "Sweet Ledger", page: "sweet-ledger.html", icon: "assets/sweet-ledger/icon-192.png", id: "com.mintwave.sweetledger",
+    cta: "Price every bake and keep every order", text: "Cost every recipe from your own ingredient prices, get a price that pays your time and a real margin, and keep orders, deposits and balances in one place. Free on Android." },
   "cable-calc": { name: "Cable Calc", page: "cable-calc.html", icon: "assets/cable-calc/icon-192.png", id: "com.mintwave.cablecalc",
     cta: "Size cables to IEC 60364 in seconds", text: "Cable size, derating, breaker and voltage drop on one screen. Free on Android and works offline." }
 };

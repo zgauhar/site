@@ -16,6 +16,9 @@
     ["Heavy (double) cream", 227], ["Vegetable oil", 198], ["Honey", 336], ["Rolled oats", 89], ["Chocolate chips", 170]
   ];
   const AMOUNTS = { cup: 1, tbsp: 1 / 16, tsp: 1 / 48 };
+  /* Words come from <script type="application/json" id="sl-i18n"> (English key -> text), so one file serves every language. */
+  const T = (() => { try { return JSON.parse(document.getElementById("sl-i18n").textContent); } catch (e) { return {}; } })();
+  const L = (k, vars) => String(T[k] ?? k).replace(/\{(\w+)\}/g, (m, n) => (vars && n in vars ? vars[n] : m));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
@@ -27,11 +30,11 @@
   host.classList.add("calc");
   host.innerHTML = `
     <div class="calc-fields">
-      <label class="field">Ingredient <select name="ing">${GRAMS_PER_CUP.map((r, i) => `<option value="${i}">${esc(r[0])}</option>`).join("")}</select></label>
-      <label class="field">Convert <select name="dir"><option value="toGrams">Cups or spoons to grams</option><option value="toCups">Grams to cups</option></select></label>
-      <label class="field"><span class="bc-qty-label">Amount</span>
+      <label class="field">${esc(L("Ingredient"))} <select name="ing">${GRAMS_PER_CUP.map((r, i) => `<option value="${i}">${esc(L(r[0]))}</option>`).join("")}</select></label>
+      <label class="field">${esc(L("Convert"))} <select name="dir"><option value="toGrams">${esc(L("Cups or spoons to grams"))}</option><option value="toCups">${esc(L("Grams to cups"))}</option></select></label>
+      <label class="field"><span class="bc-qty-label">${esc(L("Amount"))}</span>
         <span class="bc-pair"><input type="number" name="qty" min="0" step="any" inputmode="decimal">
-        <select name="unit"><option value="cup">cup</option><option value="tbsp">tbsp</option><option value="tsp">tsp</option></select></span></label>
+        <select name="unit"><option value="cup">${esc(L("cup"))}</option><option value="tbsp">${esc(L("tbsp"))}</option><option value="tsp">${esc(L("tsp"))}</option></select></span></label>
     </div>
     <div class="calc-result" aria-live="polite"></div>`;
   const $ = s => host.querySelector(s);
@@ -48,26 +51,26 @@
     const [f, sym] = F.reduce((a, b) => (Math.abs(b[0] - frac) < Math.abs(a[0] - frac) ? b : a));
     const w = f === 1 ? whole + 1 : whole;
     const text = `${w || (sym ? "" : "0")}${w && sym ? " " : ""}${sym}`;
-    return Math.abs(f - frac) < 0.04 ? `about ${text} cup${x > 1.01 ? "s" : ""}` : `${nf(x, 2)} cups`;
+    return Math.abs(f - frac) < 0.04 ? L(x > 1.01 ? "about {n} cups" : "about {n} cup", { n: text }) : L("{n} cups", { n: nf(x, 2) });
   }
 
   function render() {
-    const [name, g] = GRAMS_PER_CUP[v.ing];
+    const g = GRAMS_PER_CUP[v.ing][1], name = L(GRAMS_PER_CUP[v.ing][0]);
     const q = Math.max(0, parseFloat(v.qty) || 0);
     $('select[name="unit"]').hidden = v.dir === "toCups";
-    $(".bc-qty-label").textContent = v.dir === "toCups" ? "Grams" : "Amount";
+    $(".bc-qty-label").textContent = L(v.dir === "toCups" ? "Grams" : "Amount");
     let hero, sub;
     if (v.dir === "toGrams") {
       const grams = q * AMOUNTS[v.unit] * g;
       hero = `${nf(grams, grams < 20 ? 1 : 0)} g`;
-      sub = `${nf(q, 2)} ${v.unit} of ${name.toLowerCase()} weighs about ${nf(grams, 1)} g (${nf(grams / 28.3495, 2)} oz).`;
+      sub = L("{q} {unit} of {name} weighs about {g} g ({oz} oz).", { q: nf(q, 2), unit: L(v.unit), name: name.toLowerCase(), g: nf(grams, 1), oz: nf(grams / 28.3495, 2) });
     } else {
       const c = q / g;
       hero = cups(c);
-      sub = `${nf(q, 0)} g of ${name.toLowerCase()} is ${nf(c, 2)} cups, or ${nf(c * 16, 1)} tablespoons.`;
+      sub = L("{q} g of {name} is {c} cups, or {t} tablespoons.", { q: nf(q, 0), name: name.toLowerCase(), c: nf(c, 2), t: nf(c * 16, 1) }) + " " + L("One cup of {name} is {g} g.", { name: name.toLowerCase(), g });
     }
     $(".calc-result").innerHTML = `<div class="result-hero"><span class="label">${esc(name)}</span><span class="date">${esc(hero)}</span></div>
-      <p class="result-sub">${esc(sub)}${v.dir === "toCups" ? ` One cup of ${esc(name.toLowerCase())} is ${g} g.` : ""}</p>`;
+      <p class="result-sub">${esc(sub)}</p>`;
     store.set("bakingconvert.v1", v);
   }
   host.addEventListener("change", e => { if (e.target.name) v[e.target.name] = e.target.name === "ing" ? +e.target.value : e.target.value; render(); });

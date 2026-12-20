@@ -36,38 +36,41 @@
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
   };
+  /* Words come from <script type="application/json" id="sl-i18n"> (English key -> text), so one file serves every language. */
+  const T = (() => { try { return JSON.parse(document.getElementById("sl-i18n").textContent); } catch (e) { return {}; } })();
+  const L = (k, vars) => String(T[k] ?? k).replace(/\{(\w+)\}/g, (m, n) => (vars && n in vars ? vars[n] : m));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const region = ((navigator.language || "en-US").split("-")[1] || "US").toUpperCase();
   const saved = store.get("recipecost.v1") || {};
   const state = {
     cur: saved.cur || REGION_CURRENCY[region] || "USD",
     servings: saved.servings ?? 12,
-    rows: Array.isArray(saved.rows) && saved.rows.length ? saved.rows : EXAMPLE.map(r => ({ ...r }))
+    rows: Array.isArray(saved.rows) && saved.rows.length ? saved.rows : EXAMPLE.map(r => ({ ...r, name: L(r.name) }))
   };
   let fmt;
   const setFmt = () => { fmt = new Intl.NumberFormat(navigator.language || "en-US", { style: "currency", currency: state.cur }); };
   setFmt();
 
-  const unitOpts = sel => Object.keys(UNITS).map(u => `<option value="${u}"${u === sel ? " selected" : ""}>${u}</option>`).join("");
+  const unitOpts = sel => Object.keys(UNITS).map(u => `<option value="${u}"${u === sel ? " selected" : ""}>${esc(L(u))}</option>`).join("");
 
   host.classList.add("calc");
   host.innerHTML = `
     <div class="calc-fields rc-top">
-      <label class="field">Currency
+      <label class="field">${esc(L("Currency"))}
         <select name="cur">${CURRENCIES.map(c => `<option${c === state.cur ? " selected" : ""}>${c}</option>`).join("")}</select>
       </label>
-      <label class="field">Servings or pieces
+      <label class="field">${esc(L("Servings or pieces"))}
         <input type="number" name="servings" min="1" step="1" inputmode="numeric" value="${esc(state.servings)}">
-        <small class="field-hint">How many slices, cupcakes or cookies the recipe makes</small>
+        <small class="field-hint">${esc(L("How many slices, cupcakes or cookies the recipe makes"))}</small>
       </label>
     </div>
     <div class="table-wrap"><table class="data-table rc-table">
-      <thead><tr><th>Ingredient</th><th>Pack price</th><th>Pack size</th><th>Recipe uses</th><th>Cost</th><th><span class="sr-only">Remove</span></th></tr></thead>
+      <thead><tr><th>${esc(L("Ingredient"))}</th><th>${esc(L("Pack price"))}</th><th>${esc(L("Pack size"))}</th><th>${esc(L("Recipe uses"))}</th><th>${esc(L("Cost"))}</th><th><span class="sr-only">${esc(L("Remove"))}</span></th></tr></thead>
       <tbody></tbody>
     </table></div>
-    <p class="calc-actions rc-actions"><button type="button" class="btn" data-act="add">+ Add ingredient</button>
-      <button type="button" class="btn ghost" data-act="example">Load the example</button>
-      <button type="button" class="btn ghost" data-act="clear">Clear all</button></p>
+    <p class="calc-actions rc-actions"><button type="button" class="btn" data-act="add">+ ${esc(L("Add ingredient"))}</button>
+      <button type="button" class="btn ghost" data-act="example">${esc(L("Load the example"))}</button>
+      <button type="button" class="btn ghost" data-act="clear">${esc(L("Clear all"))}</button></p>
     <div class="calc-result" aria-live="polite"></div>`;
 
   const tbody = host.querySelector("tbody");
@@ -75,14 +78,14 @@
 
   function rowHtml(r, i) {
     return `<tr data-i="${i}">
-      <td><input type="text" name="name" value="${esc(r.name)}" aria-label="Ingredient name" placeholder="Ingredient"></td>
-      <td><input type="number" name="price" min="0" step="0.01" inputmode="decimal" value="${esc(r.price)}" aria-label="Pack price"></td>
-      <td><span class="rc-pair"><input type="number" name="size" min="0" step="any" inputmode="decimal" value="${esc(r.size)}" aria-label="Pack size">
-        <select name="sizeUnit" aria-label="Pack unit">${unitOpts(r.sizeUnit)}</select></span></td>
-      <td><span class="rc-pair"><input type="number" name="used" min="0" step="any" inputmode="decimal" value="${esc(r.used)}" aria-label="Amount used">
-        <select name="usedUnit" aria-label="Unit used">${unitOpts(r.usedUnit)}</select></span></td>
+      <td><input type="text" name="name" value="${esc(r.name)}" aria-label="${esc(L("Ingredient name"))}" placeholder="${esc(L("Ingredient"))}"></td>
+      <td><input type="number" name="price" min="0" step="0.01" inputmode="decimal" value="${esc(r.price)}" aria-label="${esc(L("Pack price"))}"></td>
+      <td><span class="rc-pair"><input type="number" name="size" min="0" step="any" inputmode="decimal" value="${esc(r.size)}" aria-label="${esc(L("Pack size"))}">
+        <select name="sizeUnit" aria-label="${esc(L("Pack unit"))}">${unitOpts(r.sizeUnit)}</select></span></td>
+      <td><span class="rc-pair"><input type="number" name="used" min="0" step="any" inputmode="decimal" value="${esc(r.used)}" aria-label="${esc(L("Amount used"))}">
+        <select name="usedUnit" aria-label="${esc(L("Unit used"))}">${unitOpts(r.usedUnit)}</select></span></td>
       <td class="rc-cost"></td>
-      <td><button type="button" class="rc-del" data-act="del" aria-label="Remove ${esc(r.name || "ingredient")}">×</button></td>
+      <td><button type="button" class="rc-del" data-act="del" aria-label="${esc(L("Remove {name}", { name: r.name || L("ingredient") }))}">×</button></td>
     </tr>`;
   }
 
@@ -105,17 +108,17 @@
     state.rows.forEach((r, i) => {
       const c = lineCost(r);
       const cell = tbody.querySelector(`tr[data-i="${i}"] .rc-cost`);
-      if (c === null) { cell.textContent = "units?"; cell.title = "Grams and millilitres can't be compared without a density. Use the same kind of unit for the pack and the recipe."; bad++; }
+      if (c === null) { cell.textContent = L("units?"); cell.title = L("Grams and millilitres can't be compared without a density. Use the same kind of unit for the pack and the recipe."); bad++; }
       else if (Number.isNaN(c)) { cell.textContent = "–"; cell.title = ""; }
       else { cell.textContent = fmt.format(c); cell.title = ""; total += c; }
     });
     const n = Math.max(1, Math.round(+state.servings) || 1);
     const per = total / n;
     out.innerHTML = total > 0 ? `
-      <div class="result-hero"><span class="label">Ingredient cost per serving</span><span class="date">${esc(fmt.format(per))}</span></div>
-      <p class="result-sub">${esc(fmt.format(total))} for the whole recipe, ${n} servings.${bad ? ` ${bad} line${bad > 1 ? "s" : ""} could not be costed: check the units.` : ""}</p>
-      <p class="result-sub">This is ingredients only. Add packaging, your time and overhead in the <a href="cake-pricing-calculator.html">cake pricing calculator</a> to get a price to charge.</p>`
-      : `<p class="result-sub">Enter what each pack costs and how much the recipe uses.</p>`;
+      <div class="result-hero"><span class="label">${esc(L("Ingredient cost per serving"))}</span><span class="date">${esc(fmt.format(per))}</span></div>
+      <p class="result-sub">${esc(L("{total} for the whole recipe, {n} servings.", { total: fmt.format(total), n }))}${bad ? " " + esc(L(bad > 1 ? "{n} lines could not be costed: check the units." : "1 line could not be costed: check the units.", { n: bad })) : ""}</p>
+      <p class="result-sub">${L("This is ingredients only. Add packaging, your time and overhead in the <a href=\"{calc}\">cake pricing calculator</a> to get a price to charge.", { calc: esc(L("cake-pricing-calculator.html")) })}</p>`
+      : `<p class="result-sub">${esc(L("Enter what each pack costs and how much the recipe uses."))}</p>`;
     store.set("recipecost.v1", state);
   }
 
@@ -143,10 +146,10 @@
       state.rows.splice(+b.closest("tr").dataset.i, 1);
       drawRows();
     } else if (act === "example") {
-      state.rows = EXAMPLE.map(r => ({ ...r })); state.servings = 12;
+      state.rows = EXAMPLE.map(r => ({ ...r, name: L(r.name) })); state.servings = 12;
       host.querySelector('input[name="servings"]').value = 12;
       drawRows();
-    } else if (act === "clear" && confirm("Clear every ingredient?")) {
+    } else if (act === "clear" && confirm(L("Clear every ingredient?"))) {
       state.rows = [{ name: "", price: "", size: "", sizeUnit: "g", used: "", usedUnit: "g" }];
       drawRows();
     }

@@ -54,5 +54,12 @@
   "blurb": "Keeping a useful, private symptom diary and getting more from medical appointments.",
   "app": "Endly",
   "appUrl": "endly.html"
+ },
+ {
+  "slug": "baking-business",
+  "name": "Baking business",
+  "blurb": "Pricing cakes and bakes, deposits, order forms and the business side of selling from a home kitchen.",
+  "app": "Sweet Ledger",
+  "appUrl": "sweet-ledger.html"
  }
 ]

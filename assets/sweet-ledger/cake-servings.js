@@ -25,6 +25,9 @@
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
   };
+  /* Words come from <script type="application/json" id="sl-i18n"> (English key -> text), so one file serves every language. */
+  const T = (() => { try { return JSON.parse(document.getElementById("sl-i18n").textContent); } catch (e) { return {}; } })();
+  const L = (k, vars) => String(T[k] ?? k).replace(/\{(\w+)\}/g, (m, n) => (vars && n in vars ? vars[n] : m));
   const region = ((navigator.language || "en-US").split("-")[1] || "US").toUpperCase();
   const s0 = store.get("cakeservings.v1") || {};
   const v = { shape: s0.shape || "round", size: s0.size || 8, style: s0.style || "party", per: s0.per ?? 4, cur: s0.cur || REGION_CURRENCY[region] || "USD" };
@@ -32,18 +35,18 @@
   host.classList.add("calc");
   host.innerHTML = `
     <div class="calc-fields">
-      <label class="field">Shape <select name="shape"><option value="round">Round</option><option value="square">Square</option></select></label>
-      <label class="field">Tin size <select name="size"></select></label>
-      <label class="field">Slice size <select name="style"><option value="party">Party (about 1½ × 2 in)</option><option value="wedding">Wedding (about 1 × 2 in)</option></select></label>
-      <label class="field">Currency <select name="cur">${CURRENCIES.map(c => `<option>${c}</option>`).join("")}</select></label>
-      <label class="field">Price per serving <input type="number" name="per" min="0" step="0.25" inputmode="decimal"></label>
+      <label class="field">${esc(L("Shape"))} <select name="shape"><option value="round">${esc(L("Round"))}</option><option value="square">${esc(L("Square"))}</option></select></label>
+      <label class="field">${esc(L("Tin size"))} <select name="size"></select></label>
+      <label class="field">${esc(L("Slice size"))} <select name="style"><option value="party">${esc(L("Party (about 1½ × 2 in)"))}</option><option value="wedding">${esc(L("Wedding (about 1 × 2 in)"))}</option></select></label>
+      <label class="field">${esc(L("Currency"))} <select name="cur">${CURRENCIES.map(c => `<option>${c}</option>`).join("")}</select></label>
+      <label class="field">${esc(L("Price per serving"))} <input type="number" name="per" min="0" step="0.25" inputmode="decimal"></label>
     </div>
     <div class="calc-result" aria-live="polite"></div>`;
   const $ = s => host.querySelector(s);
 
   function sizes() {
     const sel = $('select[name="size"]');
-    sel.innerHTML = Object.keys(CHART[v.shape]).map(n => `<option value="${n}">${n} in (${Math.round(n * 2.54)} cm)</option>`).join("");
+    sel.innerHTML = Object.keys(CHART[v.shape]).map(n => `<option value="${n}">${esc(L("{in} in ({cm} cm)", { in: n, cm: Math.round(n * 2.54) }))}</option>`).join("");
     if (!CHART[v.shape][v.size]) v.size = 8;
     sel.value = String(v.size);
   }
@@ -59,8 +62,8 @@
     const n = v.style === "party" ? party : wedding;
     const per = Math.max(0, parseFloat(v.per) || 0);
     $(".calc-result").innerHTML = `
-      <div class="result-hero"><span class="label">${esc(v.size)} in ${v.shape} cake</span><span class="date">${n} servings</span></div>
-      <p class="result-sub">${party} party or ${wedding} wedding servings for a two-layer cake about 4 in (10 cm) tall.${per > 0 ? ` At ${esc(fmt.format(per))} a serving the cake is ${esc(fmt.format(per * n))}.` : ""}</p>`;
+      <div class="result-hero"><span class="label">${esc(L(v.shape === "round" ? "{in} in ({cm} cm) round cake" : "{in} in ({cm} cm) square cake", { in: v.size, cm: Math.round(v.size * 2.54) }))}</span><span class="date">${esc(L("{n} servings", { n }))}</span></div>
+      <p class="result-sub">${esc(L("{party} party or {wedding} wedding servings for a two-layer cake about 4 in (10 cm) tall.", { party, wedding }))}${per > 0 ? " " + esc(L("At {per} a serving the cake is {total}.", { per: fmt.format(per), total: fmt.format(per * n) })) : ""}</p>`;
     store.set("cakeservings.v1", v);
   }
   host.addEventListener("change", e => {

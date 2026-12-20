@@ -28,6 +28,9 @@
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
   };
+  /* Words come from <script type="application/json" id="sl-i18n"> (English key -> text), so one file serves every language. */
+  const T = (() => { try { return JSON.parse(document.getElementById("sl-i18n").textContent); } catch (e) { return {}; } })();
+  const L = (k, vars) => String(T[k] ?? k).replace(/\{(\w+)\}/g, (m, n) => (vars && n in vars ? vars[n] : m));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const region = ((navigator.language || "en-US").split("-")[1] || "US").toUpperCase();
@@ -43,15 +46,15 @@
   };
 
   const num = (name, label, attrs, hint) => `
-    <label class="field">${esc(label)}
+    <label class="field">${esc(L(label))}
       <input type="number" name="${name}" inputmode="decimal" ${attrs}>
-      ${hint ? `<small class="field-hint">${esc(hint)}</small>` : ""}
+      ${hint ? `<small class="field-hint">${esc(L(hint))}</small>` : ""}
     </label>`;
 
   host.classList.add("calc");
   host.innerHTML = `
     <div class="calc-fields">
-      <label class="field">Currency
+      <label class="field">${esc(L("Currency"))}
         <select name="cur">${CURRENCIES.map(c => `<option value="${c[0]}">${c[0]}</option>`).join("")}</select>
       </label>
       ${num("ing", "Ingredients for the bake", 'min="0" step="0.01"', "What the flour, butter, eggs and the rest cost")}
@@ -61,7 +64,7 @@
       ${num("over", "Overhead (% of ingredients)", 'min="0" max="100" step="1"', "Oven power or gas, water, wear. 10 % is a common start")}
       ${num("margin", "Profit margin (%)", 'min="0" max="90" step="1"', "Share of the price you keep as profit")}
       ${num("pieces", "Sold as how many pieces", 'min="1" step="1"', "1 for a whole cake, 24 for two dozen cupcakes")}
-      <label class="field">Round prices up to
+      <label class="field">${esc(L("Round prices up to"))}
         <select name="step"></select>
       </label>
     </div>
@@ -75,7 +78,7 @@
   function setCurrency(code) {
     const loc = navigator.language || "en-US";
     fmt = new Intl.NumberFormat(loc, { style: "currency", currency: code });
-    fmtStep = s => (s === 0 ? "No rounding" : fmt.format(s));
+    fmtStep = s => (s === 0 ? L("No rounding") : fmt.format(s));
     stepSel.innerHTML = STEPS.map(s => `<option value="${s}">${esc(fmtStep(s))}</option>`).join("");
   }
 
@@ -117,27 +120,27 @@
     const many = v.pieces > 1;
 
     if (total <= 0) {
-      out.innerHTML = `<p class="result-sub">Enter what the bake costs you to see a price.</p>`;
+      out.innerHTML = `<p class="result-sub">${esc(L("Enter what the bake costs you to see a price."))}</p>`;
       return;
     }
-    const row = (k, val, strong) => `<tr${strong ? ' class="total"' : ""}><td>${esc(k)}</td><td>${strong ? "<strong>" : ""}${esc(val)}${strong ? "</strong>" : ""}</td></tr>`;
+    const row = (k, val, strong) => `<tr${strong ? ' class="total"' : ""}><td>${esc(L(k[0], k[1]))}</td><td>${strong ? "<strong>" : ""}${esc(val)}${strong ? "</strong>" : ""}</td></tr>`;
     out.innerHTML = `
       <div class="result-hero">
-        <span class="label">${many ? "Charge per piece" : "Charge"}</span>
+        <span class="label">${esc(L(many ? "Charge per piece" : "Charge"))}</span>
         <span class="date">${esc(fmt.format(price))}</span>
       </div>
-      <p class="result-sub">${many ? `${esc(fmt.format(price * v.pieces))} for all ${v.pieces}. ` : ""}You keep ${esc(fmt.format(profit * v.pieces))} profit${many ? " on the batch" : ""} after paying yourself ${esc(fmt.format(labor))} for your time.</p>
+      <p class="result-sub">${esc(L(many ? "{total} for all {n}. You keep {profit} profit on the batch after paying yourself {labor} for your time." : "You keep {profit} profit after paying yourself {labor} for your time.", { total: fmt.format(price * v.pieces), n: v.pieces, profit: fmt.format(profit * v.pieces), labor: fmt.format(labor) }))}</p>
       <div class="table-wrap"><table class="data-table"><tbody>
-        ${row("Ingredients", fmt.format(v.ing))}
-        ${row("Packaging and extras", fmt.format(v.pack))}
-        ${row(`Your time (${v.hours} h × ${fmt.format(v.wage)})`, fmt.format(labor))}
-        ${row(`Overhead (${v.over} % of ingredients)`, fmt.format(overhead))}
-        ${row("What the bake costs you", fmt.format(total), true)}
-        ${many ? row("Cost per piece", fmt.format(perPiece)) : ""}
-        ${row(many ? "Price per piece" : "Price", fmt.format(price), true)}
-        ${row(many ? "Profit per piece" : "Profit", fmt.format(profit))}
-        ${row("Profit margin", pct(margin))}
-        ${row("Same thing as a markup on cost", pct(markup))}
+        ${row(["Ingredients"], fmt.format(v.ing))}
+        ${row(["Packaging and extras"], fmt.format(v.pack))}
+        ${row(["Your time ({h} h × {wage})", { h: v.hours, wage: fmt.format(v.wage) }], fmt.format(labor))}
+        ${row(["Overhead ({p} % of ingredients)", { p: v.over }], fmt.format(overhead))}
+        ${row(["What the bake costs you"], fmt.format(total), true)}
+        ${many ? row(["Cost per piece"], fmt.format(perPiece)) : ""}
+        ${row([many ? "Price per piece" : "Price"], fmt.format(price), true)}
+        ${row([many ? "Profit per piece" : "Profit"], fmt.format(profit))}
+        ${row(["Profit margin"], pct(margin))}
+        ${row(["Same thing as a markup on cost"], pct(markup))}
       </tbody></table></div>`;
     store.set("cakecalc.v1", v);
   }

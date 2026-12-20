@@ -6,6 +6,9 @@
   "use strict";
   const form = document.getElementById("order-form");
   if (!form) return;
+  /* Words come from <script type="application/json" id="sl-i18n"> (English key -> text), so one file serves every language. */
+  const T = (() => { try { return JSON.parse(document.getElementById("sl-i18n").textContent); } catch (e) { return {}; } })();
+  const L = (k, vars) => String(T[k] ?? k).replace(/\{(\w+)\}/g, (m, n) => (vars && n in vars ? vars[n] : m));
   const KEY = "cakeorderform.v1";
   const fields = () => [...form.querySelectorAll("input[name], textarea[name]")];
   try {
@@ -27,7 +30,7 @@
     const b = e.target.closest("button[data-act]");
     if (!b) return;
     if (b.dataset.act === "print") window.print();
-    if (b.dataset.act === "clear" && confirm("Clear every field on this order form?")) {
+    if (b.dataset.act === "clear" && confirm(L("Clear every field on this order form?"))) {
       for (const f of fields()) { if (f.type === "checkbox") f.checked = false; else f.value = ""; }
       save();
     }
