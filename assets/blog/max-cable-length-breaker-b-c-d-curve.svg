@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration of a B16 circuit breaker connected to a long cable with a fault at the far end, a ruler marked 77 m and a stopwatch showing 0.4 s">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174a45"/><stop offset="1" stop-color="#236a63"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g opacity=".08" stroke="#fff" stroke-width="2"><path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/></g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<g transform="translate(80 130)"><rect width="170" height="300" rx="22" fill="#fff"/><rect x="30" y="30" width="110" height="60" rx="10" fill="#174a45"/><text x="85" y="72" font-size="34" fill="#f2b33d">B16</text><rect x="58" y="120" width="54" height="100" rx="12" fill="#eef1ea"/><rect x="62" y="124" width="46" height="46" rx="10" fill="#e0703a"/><text x="85" y="270" font-size="26" fill="#172018">5 × In</text></g>
+<path d="M250 230 C400 230 380 360 520 360 S760 230 900 250" stroke="#f2b33d" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M250 280 C400 280 380 410 520 410 S760 280 900 300" stroke="#9fd3a8" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g transform="translate(930 275)"><path d="M-10 -60 L30 -10 H0 L25 50 L-35 -15 H-5 Z" fill="#f2b33d" stroke="#fff" stroke-width="4"/><text x="5" y="110" font-size="30" fill="#fff">fault</text></g>
+<g transform="translate(300 480)"><rect width="560" height="70" rx="14" fill="#fff"/><g stroke="#172018" stroke-width="4"><path d="M40 0v26M110 0v16M180 0v26M250 0v16M320 0v26M390 0v16M460 0v26M530 0v16"/></g><text x="280" y="58" font-size="34" fill="#172018">max. 77 m</text></g>
+<g transform="translate(1040 140)"><circle cx="0" cy="40" r="80" fill="#fff"/><rect x="-14" y="-62" width="28" height="26" rx="6" fill="#fff"/><path d="M0 40 L0 -10" stroke="#e0703a" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="40" r="10" fill="#172018"/><text x="0" y="170" font-size="40" fill="#fff">0.4 s</text></g>
+<text x="560" y="90" font-size="42" fill="#fff">Will the breaker trip in time?</text>
+</g>
+</svg>
