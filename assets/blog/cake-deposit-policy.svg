@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration of a decorated custom cake with an order card showing a $120 total, a $60 deposit marked received and $60 still to pay at pick-up">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf0f2"/><stop offset="1" stop-color="#f6d3da"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1120" cy="560" r="210" fill="#fff" opacity=".4"/><circle cx="70" cy="60" r="150" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="78" font-size="46" fill="#8a2240">Cake deposits</text>
+<g transform="translate(330 380)">
+<ellipse cx="0" cy="170" rx="210" ry="18" fill="#8a2240" opacity=".12"/>
+<rect x="-200" y="140" width="400" height="22" rx="11" fill="#fff"/>
+<rect x="-170" y="30" width="340" height="115" rx="14" fill="#fff8f1"/>
+<rect x="-120" y="-70" width="240" height="105" rx="14" fill="#f6d3da"/>
+<path d="M-170 60 C-140 85 -110 85 -85 60 C-60 85 -30 85 0 60 C30 85 60 85 85 60 C110 85 140 85 170 60" stroke="#d65a72" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M-120 -40 C-95 -18 -65 -18 -40 -40 C-15 -18 15 -18 40 -40 C65 -18 95 -18 120 -40" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g fill="#c91f3a"><circle cx="-60" cy="-82" r="16"/><circle cx="0" cy="-88" r="18"/><circle cx="60" cy="-82" r="16"/></g>
+<rect x="-6" y="-150" width="12" height="50" rx="5" fill="#ffe08a"/><path d="M0 -175 C12 -160 10 -150 0 -146 C-10 -150 -12 -160 0 -175 Z" fill="#f2a53d"/>
+</g>
+<g transform="translate(690 150)">
+<rect x="0" y="0" width="440" height="400" rx="26" fill="#fff"/>
+<text x="220" y="62" font-size="32" fill="#8a2240">Order: birthday cake</text>
+<g font-size="28" text-anchor="start" fill="#5b3a42"><text x="34" y="135">Total</text><text x="34" y="200">Deposit</text><text x="34" y="300">Still to pay</text></g>
+<g font-size="28" text-anchor="end" fill="#5b3a42"><text x="406" y="135">$120</text><text x="406" y="200">$60</text></g>
+<rect x="34" y="222" width="190" height="40" rx="20" fill="#e3f4e8"/><text x="129" y="250" font-size="22" fill="#2f7a4a">✓ received</text>
+<rect x="34" y="272" width="372" height="4" rx="2" fill="#f0c6cf" transform="translate(0 -2)"/>
+<text x="406" y="300" font-size="34" text-anchor="end" fill="#c91f3a">$60</text>
+<text x="220" y="362" font-size="24" fill="#8a2240" font-family="DM Sans,Arial,sans-serif" font-weight="500">due at pick-up</text>
+</g>
+</g>
+</svg>
