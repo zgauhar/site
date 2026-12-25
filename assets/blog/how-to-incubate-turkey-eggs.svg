@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A speckled turkey egg in an incubator showing 37.5 degrees and 55% humidity, next to a 28-day calendar and a turkey poult">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf5e6"/><stop offset="1" stop-color="#f0dcc0"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1120" cy="570" r="200" fill="#fff" opacity=".35"/><circle cx="60" cy="70" r="140" fill="#fff" opacity=".35"/>
+<text x="600" y="90" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="48" fill="#172018" text-anchor="middle">How to incubate turkey eggs</text>
+<g transform="translate(120 170)">
+<rect x="0" y="0" width="420" height="330" rx="34" fill="#e8f1ee" stroke="#236a63" stroke-width="8"/>
+<rect x="30" y="30" width="360" height="200" rx="20" fill="#cfe3ec" stroke="#236a63" stroke-width="5"/>
+<ellipse cx="210" cy="132" rx="62" ry="82" transform="rotate(90 210 132)" fill="#f3e2c4" stroke="#7a5a3a" stroke-width="6"/>
+<g fill="#9a6b42"><circle cx="170" cy="110" r="5"/><circle cx="195" cy="130" r="4"/><circle cx="230" cy="105" r="6"/><circle cx="255" cy="140" r="4"/><circle cx="215" cy="160" r="5"/><circle cx="160" cy="150" r="4"/><circle cx="270" cy="115" r="3"/><circle cx="185" cy="95" r="3"/><circle cx="240" cy="170" r="3"/><circle cx="145" cy="128" r="3"/></g>
+<rect x="40" y="252" width="150" height="54" rx="12" fill="#1f2a30"/>
+<text x="115" y="290" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#f0a040" text-anchor="middle">37.5°</text>
+<rect x="220" y="252" width="160" height="54" rx="12" fill="#1f2a30"/>
+<text x="300" y="290" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="30" fill="#8fd3c7" text-anchor="middle">55%</text>
+</g>
+<g transform="translate(630 165)">
+<rect x="0" y="0" width="230" height="230" rx="18" fill="#fff" stroke="#236a63" stroke-width="6"/>
+<rect x="0" y="0" width="230" height="58" rx="18" fill="#236a63"/><rect x="0" y="40" width="230" height="18" fill="#236a63"/>
+<text x="115" y="160" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="96" fill="#172018" text-anchor="middle">28</text>
+<text x="115" y="205" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="28" fill="#55604f" text-anchor="middle">days</text>
+</g>
+<g transform="translate(940 440)">
+<ellipse cx="10" cy="120" rx="120" ry="14" fill="#172018" opacity=".1"/>
+<path d="M-30 110 L-40 128 M-30 110 L-22 128 M30 110 L20 128 M30 110 L38 128" stroke="#c9873a" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="0" cy="50" rx="90" ry="66" fill="#d9b27a" stroke="#8a6232" stroke-width="6"/>
+<path d="M-70 40 Q-20 75 40 40" fill="none" stroke="#8a6232" stroke-width="5" stroke-linecap="round"/>
+<path d="M-60 20 Q-75 -10 -50 -20" fill="none" stroke="#8a6232" stroke-width="5" stroke-linecap="round"/>
+<circle cx="70" cy="-30" r="44" fill="#e3c28c" stroke="#8a6232" stroke-width="6"/>
+<path d="M60 -50 Q72 -58 86 -50" fill="none" stroke="#6b4a26" stroke-width="5" stroke-linecap="round"/>
+<path d="M108 -34 L140 -26 L108 -16 Z" fill="#f0a040" stroke="#a0612b" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="82" cy="-38" r="6" fill="#172018"/>
+</g>
+<g transform="translate(980 200)">
+<ellipse cx="0" cy="0" rx="52" ry="68" fill="#f3e2c4" stroke="#7a5a3a" stroke-width="5"/>
+<path d="M-40 6 L-24 -10 L-10 8 L6 -12 L20 6 L36 -8" fill="none" stroke="#7a5a3a" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#9a6b42"><circle cx="-18" cy="-34" r="4"/><circle cx="14" cy="-40" r="5"/><circle cx="-6" cy="30" r="4"/><circle cx="22" cy="40" r="3"/><circle cx="-28" cy="40" r="3"/></g>
+</g>
+</svg>
