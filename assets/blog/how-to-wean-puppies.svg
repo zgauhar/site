@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Three puppies eating mush from a shallow round dish next to a weaning timeline from 3 to 8 weeks">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f2ee"/><stop offset="1" stop-color="#a9cfc6"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="90" cy="590" r="160" fill="#fff" opacity=".3"/><circle cx="1130" cy="60" r="140" fill="#fff" opacity=".3"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="88" font-size="46" fill="#172018">How to wean puppies</text>
+<rect x="120" y="150" width="960" height="18" rx="9" fill="#172018"/>
+<g font-size="24" fill="#172018">
+<circle cx="200" cy="159" r="22" fill="#f6d28b" stroke="#172018" stroke-width="5"/><text x="200" y="215">3 wk</text><text x="200" y="245" font-size="18" font-family="DM Sans,Arial,sans-serif" font-weight="500">mush</text>
+<circle cx="420" cy="159" r="22" fill="#f6d28b" stroke="#172018" stroke-width="5"/><text x="420" y="215">5 wk</text><text x="420" y="245" font-size="18" font-family="DM Sans,Arial,sans-serif" font-weight="500">softened</text>
+<circle cx="640" cy="159" r="22" fill="#f6d28b" stroke="#172018" stroke-width="5"/><text x="640" y="215">6 wk</text><text x="640" y="245" font-size="18" font-family="DM Sans,Arial,sans-serif" font-weight="500">moistened</text>
+<circle cx="1000" cy="159" r="26" fill="#236a63" stroke="#172018" stroke-width="5"/><text x="1000" y="215">8 wk</text><text x="1000" y="245" font-size="18" font-family="DM Sans,Arial,sans-serif" font-weight="500">weaned</text>
+</g>
+</g>
+<ellipse cx="600" cy="560" rx="300" ry="20" fill="#172018" opacity=".1"/>
+<g transform="translate(380 470) scale(1 1)">
+<ellipse cx="0" cy="0" rx="62" ry="40" fill="#e7c08f" stroke="#172018" stroke-width="5"/>
+<circle cx="48" cy="-38" r="36" fill="#e7c08f" stroke="#172018" stroke-width="5"/>
+<path d="M28 -66 Q12 -40 30 -22" fill="#8a5a36" stroke="#172018" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="58" cy="-44" r="5" fill="#172018"/><ellipse cx="82" cy="-30" rx="8" ry="6" fill="#172018"/>
+<path d="M-58 -10 Q-80 -30 -70 -46" fill="none" stroke="#172018" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(820 470) scale(-1 1)">
+<ellipse cx="0" cy="0" rx="62" ry="40" fill="#f3e6d2" stroke="#172018" stroke-width="5"/>
+<circle cx="48" cy="-38" r="36" fill="#f3e6d2" stroke="#172018" stroke-width="5"/>
+<path d="M28 -66 Q12 -40 30 -22" fill="#8a5a36" stroke="#172018" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="58" cy="-44" r="5" fill="#172018"/><ellipse cx="82" cy="-30" rx="8" ry="6" fill="#172018"/>
+<path d="M-58 -10 Q-80 -30 -70 -46" fill="none" stroke="#172018" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(600 500)">
+<ellipse cx="0" cy="20" rx="170" ry="40" fill="#5aa9c9" stroke="#172018" stroke-width="6"/>
+<ellipse cx="0" cy="8" rx="140" ry="24" fill="#f0d9a8"/>
+<g fill="#d9b67a"><circle cx="-60" cy="8" r="8"/><circle cx="10" cy="2" r="7"/><circle cx="70" cy="10" r="8"/><circle cx="-10" cy="16" r="6"/></g>
+</g>
+<g transform="translate(560 410) scale(1 1)">
+<ellipse cx="0" cy="0" rx="62" ry="40" fill="#c98e5a" stroke="#172018" stroke-width="5"/>
+<circle cx="48" cy="-38" r="36" fill="#c98e5a" stroke="#172018" stroke-width="5"/>
+<path d="M28 -66 Q12 -40 30 -22" fill="#8a5a36" stroke="#172018" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="58" cy="-44" r="5" fill="#172018"/><ellipse cx="82" cy="-30" rx="8" ry="6" fill="#172018"/>
+<path d="M-58 -10 Q-80 -30 -70 -46" fill="none" stroke="#172018" stroke-width="6" stroke-linecap="round"/>
+</g>
+</svg>
