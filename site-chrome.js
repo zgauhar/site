@@ -8,7 +8,8 @@
  * Links are resolved against the folder this script lives in, so pages
  * in sub-folders (pt/, de/) work without changes.
  *
- * Pages that exist in several languages list them as <link rel="alternate" hreflang>
+ * Pages that exist in several languages list them as <link rel="alternate" hreflang> (and noindexed
+ * versions as <link rel="x-lang-menu" data-lang>)
  * in <head> (tools/i18n_pages.py keeps those links in sync). The header then shows a
  * language menu with exactly those languages.
  */
@@ -71,13 +72,16 @@
   /* [{lang, url, current}] from the page's hreflang links; empty when there is only one language. */
   function languages() {
     if (typeof document.querySelectorAll !== "function") return [];
-    const links = [...document.querySelectorAll('link[rel="alternate"][hreflang]')]
-      .filter(l => l.hreflang !== "x-default" && l.href);
+    /* Indexable versions are hreflang links; versions kept out of Google (noindex) are
+       <link rel="x-lang-menu" data-lang> so the menu still offers them. DOM order = menu order. */
+    const links = [...document.querySelectorAll('link[rel="alternate"][hreflang], link[rel="x-lang-menu"][data-lang]')]
+      .map(l => ({ lang: l.getAttribute("hreflang") || l.getAttribute("data-lang"), url: l.href }))
+      .filter(l => l.lang && l.lang !== "x-default" && l.url);
     if (links.length < 2) return [];
     const here = (document.documentElement.lang || "en").toLowerCase();
-    const best = links.find(l => l.hreflang.toLowerCase() === here) ||
-      links.find(l => l.hreflang.toLowerCase().slice(0, 2) === here.slice(0, 2));
-    return links.map(l => ({ lang: l.hreflang, url: l.href, current: l === best }));
+    const best = links.find(l => l.lang.toLowerCase() === here) ||
+      links.find(l => l.lang.toLowerCase().slice(0, 2) === here.slice(0, 2));
+    return links.map(l => ({ lang: l.lang, url: l.url, current: l === best }));
   }
 
   function langMenu() {

@@ -11,6 +11,12 @@ translation file.
   python3 tools/i18n_pages.py build [<group>...]     write the translated pages, then link every group
                                                       with hreflang (all pages, English included) and
                                                       add the new pages to sitemap.xml
+  python3 tools/i18n_pages.py noindex                only re-apply tools/i18n/noindex.json (robots meta,
+                                                      hreflang, sitemap, llms.txt) without rebuilding pages
+
+Pages listed in tools/i18n/noindex.json stay published but are kept out of Google: they get a
+noindex robots meta, other pages list them only as menu links (<link rel="x-lang-menu">, not
+hreflang), llms.txt skips them, and sitemap.xml drops them after `drop_from_sitemap_after`.
 
 Translation files: tools/i18n/<group>/<lang>.json = {"English text": "translation", ...}. Keys are
 the exact English strings `extract` prints (HTML inside a block is kept: links, <strong>, <br>).
@@ -31,7 +37,7 @@ SITE = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 I18N = os.path.join(SITE, 'tools', 'i18n')
 BASE = 'https://www.mintwavestudio.com/'
 # site-chrome.js version on multilingual pages (the language menu needs this or newer)
-CHROME_VER = '20261205c'
+CHROME_VER = '20261227a'
 
 # hreflang code, html lang, locale (Intl + og:locale), Google Play badge code, Play hl
 LANG = {
@@ -60,6 +66,9 @@ LANG = {
 FOLDER = {k: ('pt' if k.startswith('pt') else k) for k in LANG}
 
 GROUPS = json.load(open(os.path.join(I18N, 'groups.json'), encoding='utf-8'))
+_NI = json.load(open(os.path.join(I18N, 'noindex.json'), encoding='utf-8'))
+NOINDEX = set(_NI['pages'])
+NOINDEX_SITEMAP_AFTER = _NI.get('drop_from_sitemap_after', '')
 
 BLOCK = {'p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'td', 'th', 'label', 'button', 'option', 'figcaption',
          'summary', 'dt', 'dd', 'caption', 'legend', 'title', 'blockquote', 'div', 'span', 'a', 'small', 'strong',
@@ -368,13 +377,16 @@ def finish(page, g, lang, path, html_lang, locale, badge, hl):
     return page
 
 
-HREF_BLOCK = re.compile(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?)+')
+HREF_BLOCK = re.compile(r'(?:<link rel="(?:alternate" hreflang|x-lang-menu" data-lang)="[^"]*" href="[^"]*">\n?)+')
 
 
 def link_group(g):
     paths = lang_paths(g)
     order = ['en'] + sorted(k for k in paths if k != 'en')
-    block = ''.join(f'<link rel="alternate" hreflang="{LANG[k][0]}" href="{url_of(paths[k])}">\n' for k in order)
+    # Indexable versions as hreflang; noindexed ones only as menu links Google doesn't read
+    block = ''.join(
+        f'<link rel="x-lang-menu" data-lang="{LANG[k][0]}" href="{url_of(paths[k])}">\n' if paths[k] in NOINDEX
+        else f'<link rel="alternate" hreflang="{LANG[k][0]}" href="{url_of(paths[k])}">\n' for k in order)
     block += f'<link rel="alternate" hreflang="x-default" href="{url_of(paths["en"])}">\n'
     for k, p in paths.items():
         f = os.path.join(SITE, p)
@@ -390,11 +402,61 @@ def link_group(g):
             open(f, 'w', encoding='utf-8', newline='\n').write(s2)
 
 
+ROBOTS = re.compile(r'<meta name="robots"[^>]*>\n?')
+NOINDEX_META = '<meta name="robots" content="noindex, follow" data-i18n-noindex>\n'
+
+
+def robots(path):
+    """Noindex meta on listed pages; take our marker off pages no longer listed."""
+    f = os.path.join(SITE, path)
+    if not os.path.exists(f):
+        return
+    s = open(f, encoding='utf-8').read()
+    if path in NOINDEX:
+        if NOINDEX_META in s:
+            return
+        s2 = ROBOTS.sub('', s)  # one robots meta, so nothing contradicts the noindex
+        s2 = re.sub(r'(<link rel="canonical"[^>]*>\n)', lambda m: m.group(1) + NOINDEX_META, s2, count=1)
+        if NOINDEX_META not in s2:
+            sys.exit(f'{path}: no canonical link to put the noindex meta after')
+    else:
+        s2 = s.replace(NOINDEX_META, '')
+    if s2 != s:
+        open(f, 'w', encoding='utf-8', newline='\n').write(s2)
+
+
+def drop_noindexed_from_sitemap():
+    """After the recrawl window, noindexed pages leave sitemap.xml."""
+    if not NOINDEX_SITEMAP_AFTER or TODAY < NOINDEX_SITEMAP_AFTER:
+        return
+    f = os.path.join(SITE, 'sitemap.xml')
+    s = open(f, encoding='utf-8').read()
+    s2 = s
+    for p in NOINDEX:
+        s2 = re.sub(r'  <url><loc>' + re.escape(url_of(p)) + r'</loc>.*?</url>\n', '', s2)
+    if s2 != s:
+        open(f, 'w', encoding='utf-8', newline='\n').write(s2)
+
+
+def apply_noindex():
+    """Hreflang, robots meta, sitemap and llms.txt in line with tools/i18n/noindex.json."""
+    for name in GROUPS:
+        g = GROUPS[name]
+        built = {k: p for k, p in g.get('slugs', {}).items() if os.path.exists(os.path.join(SITE, p))}
+        link_group({**g, 'slugs': built})
+        for p in lang_paths({**g, 'slugs': built}).values():
+            robots(p)
+    drop_noindexed_from_sitemap()
+    llms()
+
+
 def sitemap(new_paths):
     f = os.path.join(SITE, 'sitemap.xml')
     s = open(f, encoding='utf-8').read()
     add = ''
     for p in new_paths:
+        if p in NOINDEX and NOINDEX_SITEMAP_AFTER and TODAY >= NOINDEX_SITEMAP_AFTER:
+            continue
         if f'<loc>{url_of(p)}</loc>' not in s:
             add += f'  <url><loc>{url_of(p)}</loc><lastmod>{TODAY}</lastmod></url>\n'
     if add:
@@ -417,7 +479,8 @@ def llms():
     s = open(f, encoding='utf-8').read()
     lines = ['<!-- i18n calculators -->', '## App pages, guides and calculators in other languages', '']
     for g in GROUPS.values():
-        paths = {k: p for k, p in lang_paths(g).items() if k != 'en' and os.path.exists(os.path.join(SITE, p))}
+        paths = {k: p for k, p in lang_paths(g).items()
+                 if k != 'en' and p not in NOINDEX and os.path.exists(os.path.join(SITE, p))}
         if not paths:
             continue
         links = ', '.join(f'[{NAMES[k]}]({url_of(p)})' for k, p in sorted(paths.items(), key=lambda kv: NAMES[kv[0]]))
@@ -484,15 +547,15 @@ def main():
                 os.makedirs(os.path.dirname(out), exist_ok=True)
                 open(out, 'w', encoding='utf-8', newline='\n').write(page)
                 new.append(path)
-        for name in GROUPS:  # every group: pages may exist from earlier builds
-            g = GROUPS[name]
-            built = {k: p for k, p in g.get('slugs', {}).items() if os.path.exists(os.path.join(SITE, p))}
-            link_group({**g, 'slugs': built})
         sitemap(new)
-        llms()
+        apply_noindex()  # every group (pages may exist from earlier builds): hreflang, robots, llms.txt
         print(f'built {len(new)} page(s)')
         for p in problems:
             print('SKIPPED', p)
+        return
+    if cmd == 'noindex':
+        apply_noindex()
+        print(f'noindex applied to {len(NOINDEX)} page(s); sitemap drop after {NOINDEX_SITEMAP_AFTER}')
         return
     sys.exit(__doc__)
 
