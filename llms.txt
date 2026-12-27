@@ -134,6 +134,11 @@ FAQ: https://www.mintwavestudio.com/faq-ai.txt
 <!-- nebari app -->
 - [Nebari](https://www.mintwavestudio.com/nebari.html): Bonsai care app: a care calendar for 39 species (junipers, pines, maples, elms, ficus, azaleas, olive, jade and more) that times repotting, pruning, pinching, wiring, defoliation and feeding for your climate and hemisphere, frost and indoor/outdoor warnings, wire-check reminders, watering and feeding reminders in one daily notification, and a care journal with a photo timeline for every tree. Free for up to 3 trees, optional Pro (monthly, yearly or lifetime). Offline, no account, 8 languages. Google Play: https://play.google.com/store/apps/details?id=com.mintwave.nebari (iPhone version planned).
 <!-- /nebari app -->
+<!-- nebari tools -->
+- [Bonsai care calendar](https://www.mintwavestudio.com/bonsai-care-calendar.html): month-by-month repotting, structural pruning, pinching, wiring, defoliation and feeding for 39 bonsai species, adjusted for cold, frosty, mild or frost-free winters and either hemisphere; table of care months per species.
+- [Bonsai winter temperatures](https://www.mintwavestudio.com/bonsai-winter-temperatures.html): lowest night temperature each of 39 species takes in a pot (°C and °F), winter protection advice and a tonight's-low checker.
+- [Bonsai soil calculator](https://www.mintwavestudio.com/bonsai-soil-calculator.html): litres of soil for a rectangular, oval or round bonsai pot, and amounts of akadama, pumice and lava rock (2:1:1 deciduous, 1:1:1 conifers).
+<!-- /nebari tools -->
 
 ## Music practice
 

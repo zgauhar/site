@@ -1056,3 +1056,23 @@
   .order-form .note { font-size: 10.5px; line-height: 1.4; margin: 4px 0; }
   .of-sign { margin-top: 10px; }
 }
+
+/* Nebari bonsai tools (nebari/tools/web/site_pages.py) */
+.calc [hidden] { display: none !important; }
+.soil-custom { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.bonsai-cal th[scope="row"] { text-align: left; min-width: 180px; }
+.bonsai-cal .bn-task { display: block; font-weight: 600; color: var(--ink); }
+.bonsai-cal .bn-hint { display: block; font-size: 12px; font-weight: 400; color: var(--muted); line-height: 1.35; }
+.bonsai-cal td, .bonsai-cal thead th { text-align: center; padding: 8px 4px; min-width: 30px; }
+.bonsai-cal thead th:first-child { text-align: left; }
+.bonsai-cal td.on span { color: var(--teal); font-size: 18px; line-height: 1; }
+.bonsai-cal .now { background: var(--tint); }
+.data-table tr.group th { text-align: left; background: var(--tint); font-weight: 700; }
+.bonsai-months td small { color: var(--muted); }
+.bonsai-cal .bn-months { display: none; }
+@media (max-width: 720px) {
+  .soil-custom { grid-template-columns: 1fr 1fr 1fr; }
+  .bonsai-cal td, .bonsai-cal thead th:not(:first-child) { display: none; }
+  .bonsai-cal th[scope="row"] { min-width: 0; }
+  .bonsai-cal .bn-months { display: block; font-weight: 600; color: var(--teal); margin: 2px 0; }
+}
