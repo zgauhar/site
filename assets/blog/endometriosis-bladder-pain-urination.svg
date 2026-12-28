@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A simple bladder shape with a pain spot, beside a cycle ring with the painful days marked and a list of notes: pain when peeing, urgency, cycle day">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7d9d4"/><stop offset="1" stop-color="#eaa99f"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="80" r="190" fill="#fff" opacity=".18"/><circle cx="90" cy="600" r="150" fill="#fff" opacity=".18"/>
+<g transform="translate(250 330)">
+<defs><clipPath id="bl"><path d="M0 -150 C110 -150 150 -60 140 20 C130 100 70 140 30 150 L18 200 H-18 L-30 150 C-70 140 -130 100 -140 20 C-150 -60 -110 -150 0 -150 Z"/></clipPath></defs>
+<path d="M-60 -230 C-70 -190 -80 -170 -90 -128 M60 -230 C70 -190 80 -170 90 -128" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+<path d="M0 -150 C110 -150 150 -60 140 20 C130 100 70 140 30 150 L18 200 H-18 L-30 150 C-70 140 -130 100 -140 20 C-150 -60 -110 -150 0 -150 Z" fill="#fff"/>
+<rect x="-160" y="-10" width="320" height="230" fill="#f6d77e" opacity=".55" clip-path="url(#bl)"/>
+<g stroke="#c95a5e" stroke-width="8" stroke-linecap="round"><path d="M-12 136 L-44 168"/><path d="M12 136 L44 168"/><path d="M0 140 L0 182"/></g>
+<g stroke="#c95a5e" stroke-width="7" stroke-linecap="round"><path d="M130 -110 L160 -136"/><path d="M152 -50 L192 -60"/><path d="M-130 -110 L-160 -136"/><path d="M-152 -50 L-192 -60"/></g>
+</g>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700">
+<text x="470" y="150" font-size="50" fill="#5e2232">Endo and bladder pain</text>
+<text x="470" y="200" font-family="DM Sans,Arial,sans-serif" font-weight="500" font-size="28" fill="#7a3446">What you feel, how often, which cycle day</text>
+</g>
+<rect x="470" y="250" width="640" height="300" rx="30" fill="#fff"/>
+<g transform="translate(620 400)">
+<circle r="100" fill="none" stroke="#f4ece9" stroke-width="30"/>
+<path d="M0 -100 A100 100 0 0 1 59 -81" fill="none" stroke="#c95a5e" stroke-width="30"/>
+<path d="M59 -81 A100 100 0 0 1 95 -31" fill="none" stroke="#e9857d" stroke-width="30"/>
+<text y="10" text-anchor="middle" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="26" fill="#5e2232">cycle</text>
+</g>
+<g font-family="DM Sans,Arial,sans-serif" font-size="26" font-weight="500">
+<g fill="#7a5a60"><text x="770" y="330">Pain</text><text x="770" y="410">Also</text><text x="770" y="490">Days</text></g>
+<g fill="#5e2232" font-weight="700"><text x="880" y="330">Peeing, 6/10</text><text x="880" y="410">Urgency</text><text x="880" y="490">1 to 4</text></g>
+</g>
+</svg>
