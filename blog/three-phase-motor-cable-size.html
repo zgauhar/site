@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three-Phase Motor Cable Size: Current and Voltage Drop</title>
+<meta name="description" content="Size a three-phase motor cable: full-load current from kW, current capacity, running and starting voltage drop, and the earth-fault check for D curve breakers.">
+<meta name="keywords" content="three phase motor cable size, motor cable size calculation, 7.5 kW motor cable size, motor full load current formula, motor starting voltage drop, direct on line starting current, star delta cable size, kw to amps three phase motor">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" type="application/rss+xml" title="MintWave Studio Blog" href="../blog/feed.xml">
+<link rel="canonical" href="https://www.mintwavestudio.com/blog/three-phase-motor-cable-size.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MintWave Studio">
+<meta property="og:title" content="Three-Phase Motor Cable Size: Current and Voltage Drop">
+<meta property="og:description" content="Size a three-phase motor cable: full-load current from kW, current capacity, running and starting voltage drop, and the earth-fault check for D curve breakers.">
+<meta property="og:url" content="https://www.mintwavestudio.com/blog/three-phase-motor-cable-size.html">
+<meta property="og:image" content="https://www.mintwavestudio.com/assets/blog/three-phase-motor-cable-size.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Three-Phase Motor Cable Size: Current and Voltage Drop">
+<meta name="twitter:description" content="Size a three-phase motor cable: full-load current from kW, current capacity, running and starting voltage drop, and the earth-fault check for D curve breakers.">
+<meta name="twitter:image" content="https://www.mintwavestudio.com/assets/blog/three-phase-motor-cable-size.png">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:section" content="Electrical &amp; cables">
+
+<link rel="icon" href="../assets/brand/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261205a">
+<link rel="stylesheet" href="../pages.css?v=20261205a">
+<script src="../site-chrome.js?v=20261205a" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Cable size for a three-phase motor: full-load current, starting current and voltage drop","description":"Size a three-phase motor cable: full-load current from kW, current capacity, running and starting voltage drop, and the earth-fault check for D curve breakers.","datePublished":"2026-12-29","dateModified":"2026-12-29","inLanguage":"en","articleSection":"Electrical & cables","keywords":"three phase motor cable size, motor cable size calculation, 7.5 kW motor cable size, motor full load current formula, motor starting voltage drop, direct on line starting current, star delta cable size, kw to amps three phase motor","wordCount":1093,"mainEntityOfPage":"https://www.mintwavestudio.com/blog/three-phase-motor-cable-size.html","image":{"@type":"ImageObject","url":"https://www.mintwavestudio.com/assets/blog/three-phase-motor-cable-size.png","width":1200,"height":630,"caption":"Illustration of a three-phase electric motor connected by a four-core cable to a breaker, with labels for 14 A running and 99 A starting current"},"author":{"@id":"https://www.mintwavestudio.com/#org"},"publisher":{"@id":"https://www.mintwavestudio.com/#org"},"about":{"@type":"SoftwareApplication","name":"Cable Calc","url":"https://www.mintwavestudio.com/cable-calc.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Android"},"isPartOf":{"@type":"Blog","url":"https://www.mintwavestudio.com/blog/"}},{"@type":"Organization","name":"MintWave Studio","url":"https://www.mintwavestudio.com/","@id":"https://www.mintwavestudio.com/#org"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mintwavestudio.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mintwavestudio.com/blog/"},{"@type":"ListItem","position":3,"name":"Electrical & cables","item":"https://www.mintwavestudio.com/blog/electrical/"},{"@type":"ListItem","position":4,"name":"Cable size for a three-phase motor: full-load current, starting current and voltage drop","item":"https://www.mintwavestudio.com/blog/three-phase-motor-cable-size.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the full-load current of a three-phase motor?","acceptedAnswer":{"@type":"Answer","text":"I = P ÷ (√3 × U × cos φ × η), where P is the motor's output in watts, U the line-to-line voltage, cos φ the power factor and η the efficiency. A 7.5 kW motor at 400 V with cos φ 0.85 and 90% efficiency draws about 14.2 A. The current on the motor's rating plate is more accurate and should be used when you have it."}},{"@type":"Question","name":"What cable size do I need for a 7.5 kW motor?","acceptedAnswer":{"@type":"Answer","text":"At 400 V, about 14 A full load, 1.5 mm² copper clipped direct (method C, PVC) carries 17.5 A, so it can be enough on a short run. On a 100 m run the voltage drop pushes it up to 4 mm². The installation method, grouping, temperature, breaker and earth-fault length can all change the answer."}},{"@type":"Question","name":"How much does a motor's starting current matter for cable size?","acceptedAnswer":{"@type":"Answer","text":"A direct-on-line start draws roughly 6 to 8 times the full-load current for a few seconds. That does not heat the cable much, but it causes a large voltage drop while starting and can trip a breaker with too low a magnetic setting. Long runs are often sized up for the starting drop."}},{"@type":"Question","name":"Why do motor circuits often use D curve breakers?","acceptedAnswer":{"@type":"Answer","text":"A D curve breaker does not trip instantly until 10 to 20 times its rating, so it rides through the starting current. The catch is the earth-fault check: it needs a much larger fault current to trip quickly, so the maximum cable length is about a quarter of a B curve's."}}]}]}</script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="page narrow">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Blog</a> › <a href="electrical/">Electrical &amp; cables</a> › Cable size for a three-phase motor: full-load current, starting current and voltage drop</nav>
+<p class="post-meta"><a class="tag" href="electrical/">Electrical &amp; cables</a> · <time datetime="2026-12-29">29 December 2026</time></p>
+<h1>Cable size for a three-phase motor: full-load current, starting current and voltage drop</h1>
+<figure class="post-hero"><img src="../assets/blog/three-phase-motor-cable-size.svg" alt="Illustration of a three-phase electric motor connected by a four-core cable to a breaker, with labels for 14 A running and 99 A starting current" width="1200" height="630"></figure>
+<p class="lead"><strong>To size a cable for a three-phase motor, work out its full-load current, choose a cable that carries the current of the protective device at your installation method, then check the voltage drop both while running and while starting, and the earth-fault length for the breaker.</strong> A 7.5 kW motor at 400 V draws about 14.2 A, so 1.5 mm² copper can carry it on a short run. A direct-on-line start draws about 99 A for a few seconds, though, and on a 100 m run the voltage drop takes the cable up to 4 mm². The values below use IEC 60364-5-52.</p>
+<p class="callout">This is general guidance based on IEC 60364. Always check against your national wiring rules, the motor data and the cable manufacturer's data. The installer is responsible for the design.</p>
+
+<h2>Step 1: full-load current</h2>
+<p>A motor's rating is its mechanical output, so the electrical input is higher by the efficiency. For three-phase:</p>
+<p><strong>I = P ÷ (√3 × U × cos φ × η)</strong></p>
+<p>7.5 kW at 400 V, cos φ 0.85, efficiency 90%: 7,500 ÷ (1.732 × 400 × 0.85 × 0.90) = <strong>14.2 A</strong>.</p>
+<p>Use the full-load current on the motor's rating plate whenever you have it. Small motors often have a lower power factor and efficiency than this example, so their real current is higher than the formula with typical values suggests. For other loads, the guide to <a href="kw-to-amps-cable-size.html">converting kW to amps</a> has the single-phase and three-phase formulas.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Motor output</th><th>Full-load current at 400 V (cos φ 0.85, η 90%)</th></tr></thead>
+<tbody>
+<tr><td>7.5 kW</td><td>14.2 A</td></tr>
+<tr><td>11 kW</td><td>20.8 A</td></tr>
+<tr><td>15 kW</td><td>28.3 A</td></tr>
+<tr><td>22 kW</td><td>41.5 A</td></tr>
+</tbody></table></div>
+
+<h2>Step 2: starting current</h2>
+<p>How much current the motor draws while it gets up to speed depends on how it is started. Typical multiples of the full-load current:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Starting method</th><th>Typical starting current</th><th>7.5 kW example</th></tr></thead>
+<tbody>
+<tr><td>Direct on line (DOL)</td><td>about 7 × full load (6–8 ×)</td><td>99 A</td></tr>
+<tr><td>Soft starter</td><td>about 3.5 ×</td><td>50 A</td></tr>
+<tr><td>Star-delta</td><td>about 2.5 ×</td><td>35 A</td></tr>
+<tr><td>Frequency drive (VFD)</td><td>about 1.2 ×</td><td>17 A</td></tr>
+</tbody></table></div>
+<p>The start lasts seconds, so it barely heats the cable. It matters for the voltage drop and for the breaker, below.</p>
+
+<h2>Step 3: current-carrying capacity</h2>
+<p>The motor's three phases are three loaded conductors. From IEC 60364-5-52 Table B.52.4 (PVC, 30 °C, one circuit):</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Size</th><th>Method B1 (in conduit on a wall)</th><th>Method C (clipped direct)</th></tr></thead>
+<tbody>
+<tr><td>1.5 mm²</td><td>15.5 A</td><td>17.5 A</td></tr>
+<tr><td>2.5 mm²</td><td>21 A</td><td>24 A</td></tr>
+<tr><td>4 mm²</td><td>28 A</td><td>32 A</td></tr>
+</tbody></table></div>
+<p>The cable must carry at least the rating or setting of the device that gives overload protection. With a motor protective circuit breaker or overload relay set to 14.2 A, 1.5 mm² is enough in both methods. With a 16 A breaker doing the overload protection, 1.5 mm² is enough clipped direct (17.5 A) but not in conduit (15.5 A), where you need 2.5 mm². Grouping and a hot room lower these values: see <a href="cable-derating-grouping-ambient.html">derating for grouping and ambient temperature</a> and <a href="cable-installation-methods-a1-to-e.html">installation methods A1 to E</a>.</p>
+
+<h2>Step 4: voltage drop, running and starting</h2>
+<p>Voltage drop by the IEC 60364-5-52 Annex G method, copper, cos φ 0.85 running and about 0.35 during a direct start. Up to about 5% running and 15% while starting is a common rule of thumb, but your national rules and the motor maker may set tighter limits.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Size</th><th>30 m running</th><th>30 m DOL start</th><th>100 m running</th><th>100 m DOL start</th><th>100 m star-delta start</th></tr></thead>
+<tbody>
+<tr><td>1.5 mm²</td><td>2.4%</td><td>6.9%</td><td>7.8% ✗</td><td>22.8% ✗</td><td>8.2%</td></tr>
+<tr><td>2.5 mm²</td><td>1.4%</td><td>4.1%</td><td>4.7%</td><td>13.8%</td><td>4.9%</td></tr>
+<tr><td>4 mm²</td><td>0.9%</td><td>2.6%</td><td>3.0%</td><td>8.8%</td><td>3.1%</td></tr>
+<tr><td>6 mm²</td><td>0.6%</td><td>1.8%</td><td>2.0%</td><td>6.0%</td><td>2.1%</td></tr>
+</tbody></table></div>
+<p>At 30 m, 1.5 mm² passes easily. At 100 m, 1.5 mm² fails even while running, and 2.5 mm² only just squeezes under both limits, so 4 mm² is the safer choice for a direct start. A large starting drop can make the motor slow to start, stall under load or upset other equipment on the same supply. More on this in <a href="voltage-drop-cable-too-long.html">voltage drop on long runs</a>.</p>
+
+<h2>Step 5: the breaker and the earth-fault length</h2>
+<p>A B16 breaker trips instantly at up to 80 A, and a C16 at up to 160 A, so a 99 A direct start can trip them. That is why motor circuits often use a motor protective circuit breaker, fuses with an overload relay, or a D curve breaker, which does not trip instantly until 10 to 20 × its rating.</p>
+<p>The higher magnetic trip has a cost: on an earth fault, a D16 needs up to 320 A to trip within the 0.4 s that IEC 60364-4-41 asks for on final circuits in TN systems. With the conventional method (230 V to earth, copper, earth conductor the same size as the phases), the maximum length is roughly:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cable (same size earth)</th><th>B16</th><th>D16</th></tr></thead>
+<tbody>
+<tr><td>1.5 mm²</td><td>77 m</td><td>19 m</td></tr>
+<tr><td>2.5 mm²</td><td>128 m</td><td>32 m</td></tr>
+<tr><td>4 mm²</td><td>204 m</td><td>51 m</td></tr>
+<tr><td>6 mm²</td><td>307 m</td><td>77 m</td></tr>
+</tbody></table></div>
+<p>So the 30 m run on 1.5 mm² that passed the voltage drop check is too long for a D16. Your options are a larger cable, a protective device with a lower magnetic trip, or an RCD where your rules accept it for fault protection. The full method is in <a href="max-cable-length-breaker-b-c-d-curve.html">maximum cable length for B, C and D curve breakers</a>.</p>
+
+<h2>Star-delta and drives</h2>
+<ul>
+<li><strong>Star-delta:</strong> the motor is fed by two cables, one to each end of the windings. Each carries about 58% (1 ÷ √3) of the full-load current when running in delta, so they can often be smaller than a single DOL cable. Check how your standard and the starter maker treat them.</li>
+<li><strong>Frequency drives:</strong> size the supply cable for the drive's input current from its data sheet, not the motor's. The cable between the drive and the motor usually needs to be screened and is limited in length by the drive maker.</li>
+</ul>
+
+<h2>Check it in Cable Calc</h2>
+<p>The free <a href="../cable-size-calculator.html">cable size calculator</a> picks the size for a current, method and length, and the <a href="../voltage-drop-calculator.html">voltage drop calculator</a> checks running drop for three-phase circuits. <a href="../cable-calc.html">Cable Calc</a> does the same in the app, offline, with every step shown. Cable Calc Pro adds a motor tool that works out the full-load current from output, power factor and efficiency, the starting current for DOL, star-delta, soft starter or drive, and the running and starting voltage drop for your cable. It also adds the earth-fault check that gives the maximum length for B, C and D curve breakers. More guides are in the <a href="electrical/">electrical section</a>.</p>
+
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+<h3>How do I calculate the full-load current of a three-phase motor?</h3>
+<p>I = P ÷ (√3 × U × cos φ × η), where P is the motor&#39;s output in watts, U the line-to-line voltage, cos φ the power factor and η the efficiency. A 7.5 kW motor at 400 V with cos φ 0.85 and 90% efficiency draws about 14.2 A. The current on the motor&#39;s rating plate is more accurate and should be used when you have it.</p>
+<h3>What cable size do I need for a 7.5 kW motor?</h3>
+<p>At 400 V, about 14 A full load, 1.5 mm² copper clipped direct (method C, PVC) carries 17.5 A, so it can be enough on a short run. On a 100 m run the voltage drop pushes it up to 4 mm². The installation method, grouping, temperature, breaker and earth-fault length can all change the answer.</p>
+<h3>How much does a motor&#39;s starting current matter for cable size?</h3>
+<p>A direct-on-line start draws roughly 6 to 8 times the full-load current for a few seconds. That does not heat the cable much, but it causes a large voltage drop while starting and can trip a breaker with too low a magnetic setting. Long runs are often sized up for the starting drop.</p>
+<h3>Why do motor circuits often use D curve breakers?</h3>
+<p>A D curve breaker does not trip instantly until 10 to 20 times its rating, so it rides through the starting current. The catch is the earth-fault check: it needs a much larger fault current to trip quickly, so the maximum cable length is about a quarter of a B curve&#39;s.</p>
+</section>
+<aside class="app-cta">
+  <img class="app-icon" src="../assets/cable-calc/icon-192.png" alt="Cable Calc app icon" width="72" height="72">
+  <div>
+    <h2>Size cables to IEC 60364 in seconds</h2>
+    <p>Cable size, derating, breaker and voltage drop on one screen. Free on Android and works offline. <a class="cta-link" href="../cable-calc.html">About Cable Calc</a></p>
+    <div class="badges"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mintwave.cablecalc&amp;hl=en&amp;referrer=utm_source%3Dmintwavestudio%26utm_medium%3Dblog%26utm_campaign%3Dthree-phase-motor-cable-size"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Cable Calc on Google Play" width="180" height="70"></a><span class="soon">iPhone version coming soon.</span></div>
+  </div>
+</aside>
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2>
+<div class="post-list">
+<article class="post-card">
+<a class="thumb" href="../blog/max-cable-length-breaker-b-c-d-curve.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/max-cable-length-breaker-b-c-d-curve.svg" alt="Illustration of a B16 circuit breaker connected to a long cable with a fault at the far end, a ruler marked 77 m and a stopwatch showing 0.4 s" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-12-21">21 December 2026</time></p>
+<h3><a href="../blog/max-cable-length-breaker-b-c-d-curve.html">Maximum cable length for B, C and D curve breakers: will the breaker trip in time?</a></h3>
+<p>A cable can be thick enough for the current and still too long for the breaker to trip on an earth fault. Here is the maximum length for B, C and D curve breakers, the formula behind it and what to do when a run is too long.</p>
+<a class="read-more" href="../blog/max-cable-length-breaker-b-c-d-curve.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="post-card">
+<a class="thumb" href="../blog/kw-to-amps-cable-size.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/kw-to-amps-cable-size.svg" alt="Illustration of an appliance rating plate reading 3 kW, an arrow to a meter showing 13 A, and a cable cross-section labelled 2.5 mm²" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-12-16">16 December 2026</time></p>
+<h3><a href="../blog/kw-to-amps-cable-size.html">kW to amps: how to work out the current and pick a cable size</a></h3>
+<p>Every cable size starts with one number: the current. Here is how to turn a kW rating into amps for single-phase and three-phase loads, and how that current leads to the breaker and the cable.</p>
+<a class="read-more" href="../blog/kw-to-amps-cable-size.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="post-card">
+<a class="thumb" href="../blog/cable-installation-methods-a1-to-e.html" tabindex="-1" aria-hidden="true"><img src="../assets/blog/cable-installation-methods-a1-to-e.svg" alt="Illustration of the same cable installed six ways, in conduit in an insulated wall, in conduit on a wall, clipped direct and on a tray in free air, with its current rating for each" width="1200" height="630" loading="lazy"></a>
+<div class="post-body">
+<p class="post-meta"><a class="tag" href="../blog/electrical/">Electrical &amp; cables</a> <time datetime="2026-12-12">12 December 2026</time></p>
+<h3><a href="../blog/cable-installation-methods-a1-to-e.html">Cable installation methods A1 to E: why the same cable carries 19.5 A or 30 A</a></h3>
+<p>A 2.5 mm² cable is rated 19.5 A in an insulated wall and 30 A in free air. The installation method sets how well a cable can shed heat, and that sets its current rating. Here is what each method means.</p>
+<a class="read-more" href="../blog/cable-installation-methods-a1-to-e.html">Read article <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div></section>
+<nav class="post-nav" aria-label="Previous and next articles">
+<a rel="prev" href="endometriosis-bladder-pain-urination.html"><span>← Older</span>Endometriosis and bladder pain: painful urination, urgency and what to track</a>
+<a rel="next" href="cake-tasting-consultation-fee.html"><span>Newer →</span>Cake tasting and consultation fees: what they cost you and how to charge for them</a>
+</nav>
+<p class="note updated">Published: <time datetime="2026-12-29">29 December 2026</time>. More in <a href="electrical/">Electrical &amp; cables</a> or <a href="./">all articles</a>.</p>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

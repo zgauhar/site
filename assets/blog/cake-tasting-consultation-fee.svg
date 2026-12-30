@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A cake tasting box with four small cake samples in different flavours, a consultation notebook and a price tag of $40 credited to the order">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf0f2"/><stop offset="1" stop-color="#f6d3da"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1120" cy="560" r="210" fill="#fff" opacity=".4"/><circle cx="70" cy="60" r="150" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="80" font-size="48" fill="#8a2240">Cake tasting fee</text>
+<text x="600" y="124" font-size="26" fill="#a8475f" font-family="DM Sans,Arial,sans-serif" font-weight="600">samples + box + your time</text>
+<g transform="translate(110 190)">
+<ellipse cx="290" cy="330" rx="310" ry="18" fill="#8a2240" opacity=".12"/>
+<rect x="0" y="0" width="580" height="310" rx="24" fill="#f9e1e6" stroke="#e7b8c2" stroke-width="8"/>
+<path d="M290 0 V310 M0 155 H580" stroke="#e7b8c2" stroke-width="8"/>
+<g transform="translate(70 30)"><path d="M0 100 L150 100 L150 40 L0 40 Z" fill="#f3d9a4"/><rect x="0" y="62" width="150" height="10" fill="#fff"/><path d="M0 40 L150 40 L150 26 L0 26Z" fill="#fff"/></g>
+<g transform="translate(360 30)"><path d="M0 100 L150 100 L150 40 L0 40 Z" fill="#5a3320"/><rect x="0" y="62" width="150" height="10" fill="#f2a7b7"/><path d="M0 40 L150 40 L150 26 L0 26Z" fill="#7a4a30"/></g>
+<g transform="translate(70 185)"><path d="M0 100 L150 100 L150 40 L0 40 Z" fill="#f2c1cc"/><rect x="0" y="62" width="150" height="10" fill="#fff"/><path d="M0 40 L150 40 L150 26 L0 26Z" fill="#fff"/><circle cx="110" cy="18" r="10" fill="#c91f3a"/></g>
+<g transform="translate(360 185)"><path d="M0 100 L150 100 L150 40 L0 40 Z" fill="#f7e27a"/><rect x="0" y="62" width="150" height="10" fill="#fff"/><path d="M0 40 L150 40 L150 26 L0 26Z" fill="#fff"/></g>
+</g>
+<g transform="translate(770 220) rotate(-4)">
+<rect width="300" height="260" rx="16" fill="#fff" stroke="#8a2240" stroke-width="5"/>
+<g stroke="#f2a7b7" stroke-width="6" stroke-linecap="round"><path d="M40 70 H260"/><path d="M40 120 H230"/><path d="M40 170 H250"/><path d="M40 220 H190"/></g>
+</g>
+<g transform="translate(860 150) rotate(6)">
+<path d="M0 26 L34 0 H200 V84 H34 L0 58 Z" fill="#ffe08a"/><circle cx="30" cy="42" r="10" fill="#fdf0f2"/>
+<text x="118" y="56" font-size="38" fill="#8a2240">$40</text>
+</g>
+</g>
+</svg>
