@@ -69,6 +69,7 @@ GROUPS = json.load(open(os.path.join(I18N, 'groups.json'), encoding='utf-8'))
 _NI = json.load(open(os.path.join(I18N, 'noindex.json'), encoding='utf-8'))
 NOINDEX = set(_NI['pages'])
 NOINDEX_SITEMAP_AFTER = _NI.get('drop_from_sitemap_after', '')
+NOINDEX_SINCE = _NI.get('noindex_since', '2026-12-27')
 
 BLOCK = {'p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'td', 'th', 'label', 'button', 'option', 'figcaption',
          'summary', 'dt', 'dd', 'caption', 'legend', 'title', 'blockquote', 'div', 'span', 'a', 'small', 'strong',
@@ -425,17 +426,43 @@ def robots(path):
         open(f, 'w', encoding='utf-8', newline='\n').write(s2)
 
 
-def drop_noindexed_from_sitemap():
-    """After the recrawl window, noindexed pages leave sitemap.xml."""
-    if not NOINDEX_SITEMAP_AFTER or TODAY < NOINDEX_SITEMAP_AFTER:
-        return
+def sync_noindex_sitemaps(built_paths):
+    """Noindexed pages live in sitemap-noindex.xml (lastmod = noindex_since) until drop_from_sitemap_after,
+    so Google recrawls them soon and Search Console can report on them as one sitemap; then that file goes.
+    sitemap.xml never lists them, and gets back any built page that has left the noindex list."""
     f = os.path.join(SITE, 'sitemap.xml')
     s = open(f, encoding='utf-8').read()
     s2 = s
     for p in NOINDEX:
         s2 = re.sub(r'  <url><loc>' + re.escape(url_of(p)) + r'</loc>.*?</url>\n', '', s2)
+    add = ''.join(f'  <url><loc>{url_of(p)}</loc><lastmod>{TODAY}</lastmod></url>\n'
+                  for p in sorted(built_paths) if p not in NOINDEX and f'<loc>{url_of(p)}</loc>' not in s2)
+    if add:
+        s2 = s2.replace('</urlset>', add + '</urlset>')
     if s2 != s:
         open(f, 'w', encoding='utf-8', newline='\n').write(s2)
+
+    nf = os.path.join(SITE, 'sitemap-noindex.xml')
+    rf = os.path.join(SITE, 'robots.txt')
+    line = 'Sitemap: ' + url_of('sitemap-noindex.xml')
+    robots_txt = open(rf, encoding='utf-8').read()
+    keep = NOINDEX_SITEMAP_AFTER and TODAY < NOINDEX_SITEMAP_AFTER
+    if keep:
+        urls = ''.join(f'  <url><loc>{url_of(p)}</loc><lastmod>{NOINDEX_SINCE}</lastmod></url>\n'
+                       for p in sorted(NOINDEX) if os.path.exists(os.path.join(SITE, p)))
+        open(nf, 'w', encoding='utf-8', newline='\n').write(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
+        if line not in robots_txt:
+            main_line = 'Sitemap: ' + url_of('sitemap.xml')
+            robots_txt = robots_txt.replace(main_line, main_line + '\n' + line) if main_line in robots_txt \
+                else robots_txt.rstrip('\n') + '\n' + line + '\n'
+            open(rf, 'w', encoding='utf-8', newline='\n').write(robots_txt)
+    else:
+        if os.path.exists(nf):
+            os.remove(nf)
+        if line in robots_txt:
+            open(rf, 'w', encoding='utf-8', newline='\n').write(robots_txt.replace(line + '\n', '').replace(line, ''))
 
 
 def apply_noindex():
@@ -446,7 +473,9 @@ def apply_noindex():
         link_group({**g, 'slugs': built})
         for p in lang_paths({**g, 'slugs': built}).values():
             robots(p)
-    drop_noindexed_from_sitemap()
+    built = [p for name in GROUPS for k, p in GROUPS[name].get('slugs', {}).items()
+             if os.path.exists(os.path.join(SITE, p))]
+    sync_noindex_sitemaps(built)
     llms()
 
 
@@ -455,7 +484,7 @@ def sitemap(new_paths):
     s = open(f, encoding='utf-8').read()
     add = ''
     for p in new_paths:
-        if p in NOINDEX and NOINDEX_SITEMAP_AFTER and TODAY >= NOINDEX_SITEMAP_AFTER:
+        if p in NOINDEX:  # listed in sitemap-noindex.xml instead, see sync_noindex_sitemaps
             continue
         if f'<loc>{url_of(p)}</loc>' not in s:
             add += f'  <url><loc>{url_of(p)}</loc><lastmod>{TODAY}</lastmod></url>\n'
@@ -555,7 +584,7 @@ def main():
         return
     if cmd == 'noindex':
         apply_noindex()
-        print(f'noindex applied to {len(NOINDEX)} page(s); sitemap drop after {NOINDEX_SITEMAP_AFTER}')
+        print(f'noindex applied to {len(NOINDEX)} page(s); listed in sitemap-noindex.xml until {NOINDEX_SITEMAP_AFTER}')
         return
     sys.exit(__doc__)
 

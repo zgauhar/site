@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Pink and chocolate cake pops with sprinkles standing in a stand, one wrapped in a treat bag with a $3.00 price tag and a box of a dozen cake pops marked $36.50">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf0f2"/><stop offset="1" stop-color="#f6d3da"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1120" cy="560" r="210" fill="#fff" opacity=".4"/><circle cx="70" cy="60" r="150" fill="#fff" opacity=".35"/>
+<g font-family="Space Grotesk,Arial,sans-serif" font-weight="700">
+<text x="600" y="80" font-size="48" fill="#8a2240" text-anchor="middle">How to price cake pops</text>
+<!-- stand with pops -->
+<g transform="translate(110 200)">
+<ellipse cx="170" cy="360" rx="190" ry="16" fill="#8a2240" opacity=".12"/>
+<g stroke="#f4ece4" stroke-width="10" stroke-linecap="round"><line x1="70" y1="110" x2="80" y2="270"/><line x1="170" y1="70" x2="170" y2="270"/><line x1="270" y1="110" x2="260" y2="270"/><line x1="120" y1="160" x2="125" y2="270"/><line x1="220" y1="160" x2="215" y2="270"/></g>
+<circle cx="70" cy="100" r="44" fill="#f39bb4"/><circle cx="170" cy="60" r="44" fill="#6b3b26"/><circle cx="270" cy="100" r="44" fill="#f39bb4"/>
+<circle cx="120" cy="150" r="44" fill="#6b3b26"/><circle cx="220" cy="150" r="44" fill="#fff3e6"/>
+<path d="M40 80 q30 -20 60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+<path d="M140 40 q30 -16 60 0" fill="none" stroke="#f39bb4" stroke-width="7" stroke-linecap="round"/>
+<path d="M90 130 q30 -16 60 0" fill="none" stroke="#fff3e6" stroke-width="7" stroke-linecap="round"/>
+<g stroke-width="6" stroke-linecap="round"><line x1="200" y1="135" x2="210" y2="131" stroke="#f39bb4"/><line x1="228" y1="140" x2="236" y2="146" stroke="#6fc3df"/><line x1="214" y1="165" x2="224" y2="163" stroke="#ffd166"/><line x1="240" y1="166" x2="244" y2="176" stroke="#8a2240"/><line x1="250" y1="90" x2="258" y2="84" stroke="#ffd166"/><line x1="282" y1="96" x2="290" y2="104" stroke="#6fc3df"/><line x1="56" y1="96" x2="62" y2="104" stroke="#ffd166"/><line x1="80" y1="112" x2="90" y2="108" stroke="#6fc3df"/></g>
+<path d="M20 270 H320 L290 350 H50 Z" fill="#8a2240"/>
+<rect x="10" y="256" width="320" height="24" rx="10" fill="#c97a8c"/>
+</g>
+<!-- bagged pop with tag -->
+<g transform="translate(470 180)">
+<path d="M10 20 Q60 -10 110 20 L120 190 Q60 210 0 190 Z" fill="#fff" opacity=".75" stroke="#e7b7c3" stroke-width="4"/>
+<circle cx="60" cy="100" r="46" fill="#f39bb4"/>
+<g stroke-width="6" stroke-linecap="round"><line x1="40" y1="84" x2="48" y2="80" stroke="#ffd166"/><line x1="70" y1="78" x2="78" y2="86" stroke="#6fc3df"/><line x1="56" y1="112" x2="66" y2="110" stroke="#8a2240"/></g>
+<line x1="60" y1="146" x2="60" y2="320" stroke="#f4ece4" stroke-width="10" stroke-linecap="round"/>
+<path d="M30 196 q30 18 60 0" fill="none" stroke="#8a2240" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 200 l-22 22 M76 200 l22 22" stroke="#8a2240" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(100 220) rotate(-6)">
+<path d="M0 30 L40 0 H190 V100 H40 L0 70 Z" fill="#ffe08a"/><circle cx="34" cy="50" r="11" fill="#fdf0f2"/>
+<text x="116" y="68" font-size="44" fill="#8a2240" text-anchor="middle">$3.00</text>
+</g>
+</g>
+<!-- box of a dozen -->
+<g transform="translate(800 300)">
+<ellipse cx="150" cy="250" rx="180" ry="16" fill="#8a2240" opacity=".12"/>
+<rect x="0" y="40" width="300" height="200" rx="16" fill="#fff" stroke="#c97a8c" stroke-width="6"/>
+<rect x="20" y="60" width="260" height="160" rx="10" fill="#fbe3e8"/>
+<g><circle cx="65" cy="95" r="20" fill="#f39bb4"/><circle cx="122" cy="95" r="20" fill="#6b3b26"/><circle cx="178" cy="95" r="20" fill="#fff3e6"/><circle cx="235" cy="95" r="20" fill="#f39bb4"/>
+<circle cx="65" cy="140" r="20" fill="#6b3b26"/><circle cx="122" cy="140" r="20" fill="#fff3e6"/><circle cx="178" cy="140" r="20" fill="#f39bb4"/><circle cx="235" cy="140" r="20" fill="#6b3b26"/>
+<circle cx="65" cy="185" r="20" fill="#fff3e6"/><circle cx="122" cy="185" r="20" fill="#f39bb4"/><circle cx="178" cy="185" r="20" fill="#6b3b26"/><circle cx="235" cy="185" r="20" fill="#fff3e6"/></g>
+<rect x="70" y="0" width="160" height="60" rx="14" fill="#8a2240"/>
+<text x="150" y="42" font-size="34" fill="#fff" text-anchor="middle">$36.50</text>
+</g>
+</g>
+</svg>

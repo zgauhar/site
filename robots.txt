@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.mintwavestudio.com/sitemap.xml
+Sitemap: https://www.mintwavestudio.com/sitemap-noindex.xml

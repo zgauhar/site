@@ -1,4 +1,5 @@
-// Pings IndexNow (Bing, Yandex and partners) with URLs from sitemap.xml.
+// Pings IndexNow (Bing, Yandex and partners) with URLs from sitemap.xml and sitemap-noindex.xml
+// (noindexed pages are sent too, so Bing recrawls them and sees the noindex).
 //
 //   node tools/indexnow.mjs            submit every sitemap URL
 //   node tools/indexnow.mjs --since 2026-11-05   only URLs with lastmod >= date
@@ -17,7 +18,9 @@ const dir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const since = args.includes("--since") ? args[args.indexOf("--since") + 1] : "";
 
-const sm = fs.readFileSync(path.join(dir, "sitemap.xml"), "utf8");
+const sm = ["sitemap.xml", "sitemap-noindex.xml"]
+  .filter(f => fs.existsSync(path.join(dir, f)))
+  .map(f => fs.readFileSync(path.join(dir, f), "utf8")).join("\n");
 const urls = [...sm.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => ({
   loc: m[1].match(/<loc>([^<]+)/)[1],
   lastmod: (m[1].match(/<lastmod>([^<]+)/) || [])[1] || ""

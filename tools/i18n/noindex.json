@@ -1,5 +1,6 @@
 {
- "_why": "Translated pages kept out of Google's index (2026-12-27, after the 21 Dec site-wide ranking drop). Rule: every page in ru, hu, sv, da, ja, lt, fi, ko, plus any other translated page with under 10 Search Console impressions in the 3 months to 2026-12-25. Pages stay published and in the language menu; they get <meta name=\"robots\" content=\"noindex, follow\">, leave the hreflang links and llms.txt, and leave sitemap.xml once drop_from_sitemap_after has passed (Google must recrawl them first to see the noindex). Remove a path here and run `python3 tools/i18n_pages.py noindex` to put it back.",
+ "_why": "Translated pages kept out of Google's index (2026-12-27, after the 21 Dec site-wide ranking drop). Rule: every page in ru, hu, sv, da, ja, lt, fi, ko, plus any other translated page with under 10 Search Console impressions in the 3 months to 2026-12-25. Pages stay published and in the language menu; they get <meta name=\"robots\" content=\"noindex, follow\">, leave the hreflang links and llms.txt, and move from sitemap.xml to sitemap-noindex.xml (lastmod = noindex_since, so Google recrawls them and Search Console can track them as one sitemap); that file and its robots.txt line go once drop_from_sitemap_after has passed. Remove a path here and run `python3 tools/i18n_pages.py noindex` to put it back.",
+ "noindex_since": "2026-12-27",
  "drop_from_sitemap_after": "2027-01-24",
  "pages": [
   "cs/dac7-vinted-limit.html",

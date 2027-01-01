@@ -227,7 +227,7 @@
   <!-- blog -->
   <url>
     <loc>https://www.mintwavestudio.com/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/electrical/</loc>
@@ -235,7 +235,7 @@
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/timers-focus/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/home-organization/</loc>
@@ -263,7 +263,15 @@
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/baking-business/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mintwavestudio.com/blog/52-17-rule-work-break-timer.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mintwavestudio.com/blog/how-to-price-cake-pops.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.mintwavestudio.com/blog/cake-tasting-consultation-fee.html</loc>
@@ -768,7 +776,6 @@
   </url>
   <url><loc>https://www.mintwavestudio.com/de/tage-bis-rechner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/calculadora-dias-hasta.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fi/paivia-jaljella-laskuri.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/calcul-jours-restants.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/calcolo-giorni-mancanti.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/dagen-tot-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -784,12 +791,9 @@
   <url><loc>https://www.mintwavestudio.com/fr/calcul-budget-journalier.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/id/kalkulator-anggaran-harian.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/calcolo-budget-giornaliero.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/daily-budget-calculator.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/daily-budget-calculator.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/dagbudget-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/kalkulator-budzetu-dziennego.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/calculadora-orcamento-diario.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/kalkulyator-dnevnogo-byudzheta.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/gunluk-butce-hesaplama.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/calculadora-incubacion-huevos.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/calcul-date-eclosion.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -806,10 +810,7 @@
   <url><loc>https://www.mintwavestudio.com/es/calculadora-seccion-cable.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/calcolo-sezione-cavo.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/kalkulator-przekroju-przewodu.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/calculadora-bitola-de-cabo.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/kablo-kesiti-hesaplama.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/kabeldikte-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/section-cable-borne-recharge.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/seccion-cable-cargador-coche-electrico.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/sezione-cavo-wallbox.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/przekroj-przewodu-ladowarka-ev.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -819,16 +820,12 @@
   <url><loc>https://www.mintwavestudio.com/fr/section-cable-pompe-a-chaleur.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/seccion-cable-bomba-de-calor.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/sezione-cavo-pompa-di-calore.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/przekroj-przewodu-pompa-ciepla.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/bitola-cabo-bomba-de-calor.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/isi-pompasi-kablo-kesiti.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/kabeldikte-warmtepomp.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/section-cable-poele-sauna.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/seccion-cable-calentador-sauna.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/sezione-cavo-stufa-sauna.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/przekroj-przewodu-piec-do-sauny.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/bitola-cabo-aquecedor-sauna.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/sauna-isitici-kablo-kesiti.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/kabeldikte-saunakachel.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/laeufigkeit-hund-rechner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/calcul-chaleurs-chienne.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -842,19 +839,12 @@
   <url><loc>https://www.mintwavestudio.com/es/calculadora-aumento-peso-cachorro.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/calcolo-crescita-peso-cucciolo.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/gewichtstoename-pup-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/kalkulator-przyrostu-wagi-szczeniat.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/calculadora-ganho-de-peso-filhote.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/kaninchen-tragzeit-rechner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/calcul-gestation-lapine.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/calculadora-gestacion-coneja.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/calcolo-gravidanza-coniglia.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/draagtijd-konijn-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/kalkulator-ciazy-krolicy.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/calculadora-gestacao-coelha.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/kalkulacka-brezosti-kralice.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/hu/nyul-vemhesseg-kalkulator.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/sv/kanin-draktighet-kalkylator.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/da/kanin-draegtighed-beregner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/kaninchenbaby-alter-rechner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/calcul-age-lapereau.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/calculadora-edad-gazapo.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -863,103 +853,41 @@
   <url><loc>https://www.mintwavestudio.com/pl/kalkulator-wieku-kroliczat.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/calculadora-idade-filhote-coelho.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/cs/kalkulacka-veku-kralicat.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/hu/nyuszi-kor-kalkulator.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/sv/kaninunge-alder-kalkylator.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/da/kaninunge-alder-beregner.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/vinted-kosten-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/cs/vinted-poplatky-kalkulacka.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/vinted-mokesciu-skaiciuokle.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/calculadora-taxas-vinted.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/kalkulator-oplat-ebay.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/ebay-kosten-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/cs/ebay-poplatky-kalkulacka.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/ebay-mokesciu-skaiciuokle.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/calculadora-taxas-ebay.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/wiederverkauf-gewinn-rechner.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/calcul-benefice-revente.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/calcolo-profitto-rivendita.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/calculadora-beneficio-reventa.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/kalkulator-zysku-odsprzedazy.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/doorverkoop-winst-berekenen.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/kalkulacka-zisku-z-prodeje.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/perpardavimo-pelno-skaiciuokle.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/calculadora-lucro-revenda.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fi/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/multitimer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/id/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/daily-budget.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fi/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/days-until.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/cable-calc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/hatch-day.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/eier-schieren-anleitung.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/mirage-des-oeufs-guide.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/guia-ovoscopia-huevos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/speratura-uova-guida.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/guia-ovoscopia-ovos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/eieren-schouwen-gids.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/przeswietlanie-jaj-poradnik.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/yumurta-isik-kontrolu-rehberi.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/id/panduan-candling-telur.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/luftfeuchtigkeit-brutmaschine.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/humidite-couveuse-guide.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/humedad-incubadora-guia.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/umidita-incubatrice-guida.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/umidade-chocadeira-guia.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/luchtvochtigheid-broedmachine.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/wilgotnosc-inkubatora-poradnik.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/kulucka-makinesi-nem-rehberi.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/panduan-kelembapan-inkubator.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/wachteleier-ausbrueten.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/incubation-oeufs-caille.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/incubacion-huevos-codorniz.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/incubazione-uova-quaglia.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/incubacao-ovos-codorna.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/kwarteleieren-uitbroeden.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/inkubacja-jaj-przepiorczych.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/bildircin-yumurtasi-kulucka.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/id/penetasan-telur-puyuh.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/bruttabelle.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -967,17 +895,11 @@
   <url><loc>https://www.mintwavestudio.com/es/tabla-incubacion.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/tabella-incubazione.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/tabela-incubacao.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/broedtabel.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/tabela-inkubacji.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/kulucka-tablosu.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/id/tabel-inkubasi.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/sire-dam.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/progesteronwerte-huendin-tabelle.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/taux-progesterone-chienne-tableau.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/niveles-progesterona-perra-tabla.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -986,126 +908,27 @@
   <url><loc>https://www.mintwavestudio.com/pl/poziom-progesteronu-suki-tabela.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/niveis-progesterona-cadela-tabela.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/hu/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/sv/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/da/nestbox.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/kaninchen-stammbaum-vorlage.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/modele-pedigree-lapin.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/plantilla-pedigri-conejo.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/modello-pedigree-coniglio.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/stamboom-konijn-sjabloon.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/rodowod-krolika-szablon.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/modelo-pedigree-coelho.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/cs/rodokmen-kralika-sablona.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/hu/nyul-torzskonyv-sablon.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/sv/kanin-stamtavla-mall.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/da/kanin-stamtavle-skabelon.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/nebari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/endly.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/endly.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/endly.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/endly.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/endometriose-tracker-apps-vergleich.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/comparatif-applis-suivi-endometriose.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/comparativa-apps-endometriosis.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/confronto-app-endometriosi.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/shadow-match.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fi/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/tr/rhythm-trainer.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/ungerade-taktarten.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/compases-irregulares.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fi/epasymmetriset-tahtilajit.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/fr/mesures-asymetriques.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/id/birama-ganjil.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/tempi-dispari.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ja/henshi-hyoshi.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ko/byeonbakja.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/oneven-maatsoorten.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/nieparzyste-metrum.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/compassos-irregulares.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/ru/nechetnye-razmery.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/tr/aksak-olculer.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/relisto.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/de/beste-zeit-vinted-einstellen.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/it/orario-migliore-pubblicare-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/es/mejor-hora-publicar-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/najlepsza-pora-wystawiania-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/nl/beste-tijd-vinted-plaatsen.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/cs/nejlepsi-cas-pridat-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/geriausias-laikas-kelti-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/melhor-hora-publicar-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/ebay-uk-hmrc-meldung.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/ebay-uk-declaration-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/ebay-uk-segnalazione-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/ebay-uk-informe-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/ebay-uk-zglaszanie-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/ebay-uk-hmrc-melding.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/ebay-uk-hlaseni-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/ebay-uk-hmrc-ataskaitos.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/ebay-uk-comunicacao-hmrc.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pl/dac7-vinted-limit.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/dac7-vinted-grens.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/dac7-vinted-limit.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/dac7-vinted-riba.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/dac7-vinted-limite.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/de/vinted-beschreibung-schreiben.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/fr/rediger-description-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/it/scrivere-descrizione-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/escribir-descripcion-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pl/jak-napisac-opis-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/nl/vinted-beschrijving-schrijven.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/jak-napsat-popis-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/lt/kaip-parasyti-vinted-aprasyma.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.mintwavestudio.com/pt/escrever-descricao-vinted.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/kalkulacka-lihnuti-vajec.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/hatch-day.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/prosvecovani-vajec-navod.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/vlhkost-v-lihni-navod.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/lihnuti-krepelcich-vajec.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/cs/tabulka-lihnuti.html</loc><lastmod>2026-12-14</lastmod></url>
   <url>
     <loc>https://www.mintwavestudio.com/embed-calculator.html</loc>
     <lastmod>2026-12-16</lastmod>
@@ -1138,20 +961,6 @@
     <loc>https://www.mintwavestudio.com/cake-order-form-template.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
-  <url><loc>https://www.mintwavestudio.com/es/sweet-ledger.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/sweet-ledger.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/calculadora-precio-pasteles.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/calculadora-preco-bolo.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/como-calcular-precio-pastel.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/como-precificar-bolo.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/calculadora-costo-receta.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/calculadora-custo-receita.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/tabla-porciones-pastel.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/tabela-fatias-bolo.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/conversion-tazas-gramos.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/conversao-xicara-gramas.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/es/formulario-pedido-pastel.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.mintwavestudio.com/pt/ficha-pedido-bolo.html</loc><lastmod>2026-12-20</lastmod></url>
   <url>
     <loc>https://www.mintwavestudio.com/bonsai-care-calendar.html</loc>
     <lastmod>2026-12-27</lastmod>
